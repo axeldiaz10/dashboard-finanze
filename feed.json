@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T11:40:00Z",
-  "updated_by": "Pre-apertura 30/11",
+  "updated_at": "2026-11-30T21:50:00Z",
+  "updated_by": "Cierre 30/11",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -11,13 +11,13 @@
   "profiles": {
     "Conservador": {
       "allocated": 4000,
-      "cash": 1092.91,
+      "cash": 99.27,
       "stop_pct": 8,
       "realized": 0
     },
     "Moderado": {
       "allocated": 3500,
-      "cash": 2813.63,
+      "cash": 2159.57,
       "stop_pct": 12,
       "realized": 0
     },
@@ -41,28 +41,28 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "Núcleo: PIB 4,3% y ganancias sostienen al S&P; en camino, con riesgo de tasas (empleo 4/12, Fed 9/12)."
+      "thesis": "Núcleo: PIB 4,3% y ganancias sostienen al S&P; en camino, trailing 8% (stop 676,88). Riesgos: empleo 4/12, Fed 9/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Cobertura ante inflación y riesgo geopolítico; limitada 335,52 enviada el 30/11 (oro ~3.680)."
+      "thesis": "Cobertura ante inflación y riesgo geopolítico; comprada 3 a 331,21 el 30/11, trailing 8% (stop 307,30)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA tras caer ~20% del máximo; 1 de 2 unidades enviada el 30/11 (limitada 654,06), la otra tras la Fed si no es halcón."
+      "thesis": "Rebote de IA: 1ª de 2 unidades comprada a 654,06 el 30/11 (trailing 12%); la 2ª tras la Fed si no es halcón."
     },
     "BTC/USD": {
       "profile": "Moderado",
       "market": "Cripto",
       "name": "Bitcoin",
       "conviction": "Baja",
-      "thesis": "En riesgo, no rota: la suba de la Fed pesa en la liquidez y no acompañó a las acciones."
+      "thesis": "En riesgo, no rota: tercera rueda sin acompañar a las acciones (−1,9% el 30/11); stop 53.537."
     },
     "ETH/USD": {
       "profile": "Agresivo",
@@ -83,10 +83,10 @@
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Baja",
-      "thesis": "Recorlev crece >90% y la ruptura de 17,30 se sostiene; limitada GTC 17,35 enviada (retesteo), vence el 4/12."
+      "thesis": "Recorlev crece >90% y la ruptura de 17,30 se sostiene; limitada GTC 17,35 sin ejecutar (mín. 17,51), vence el 4/12."
     }
   },
-  "headline": "Lunes de rebote: futuros Nasdaq +1% con Asia volando (Kospi +5%), pero la tasa a 10 años sube a ~4,94%. Hoy se firma Argentina LNG; GLD, QQQ (1 de 2) y XERS ya enviadas a Alpaca.",
+  "headline": "Firma de Argentina LNG hecha sin gatillos (YPF 33,10, VIST 51,90); el Nasdaq rebotó 1,5% pero BTC no acompaña. Mañana: ISM y Marvell; sin órdenes nuevas, XERS 17,35 sigue esperando.",
   "news": [
     {
       "title": "Futuros de Wall Street suben con las tecnológicas; Asia rebota fuerte",
@@ -151,11 +151,11 @@
     {
       "id": "C-004",
       "date": "2026-11-30",
-      "time": "09:00",
+      "time": "11:00",
       "event": "Argentina LNG: firma de la decisión final de inversión (YPF, Eni, XRG), USD 50.750M (hora 9:00 u 11:00 según la fuente)",
       "impact": "Medio",
       "assets": "VIST y YPF (candidatas), ARGT",
-      "scenario": "Se firma hoy: 85% (confirmado por Mejor Energía y Shale24 el 29/11; riesgo país 956-960)",
+      "scenario": "Se firmó (USD 50.750M): YPF +3,8% a 33,10, VIST devolvió la suba (51,90); gatillos sin cumplir",
       "scenarios": [
         {
           "label": "Se firma (bueno)",
@@ -174,7 +174,7 @@
         }
       ],
       "plan": "Si se firma: VIST >52 con Brent >85, o YPF >34 con volumen >3M, activan su gatillo (limitada Agresivo USD 300-400). ARGT se reevalúa el 4/12 si el riesgo país sigue <1.000.",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-005",
@@ -543,7 +543,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Limitada GTC de 20 a 17,35 enviada a Alpaca el 30/11 (retesteo); se cancela el 4/12 si no entra. Último 17,94. Participación en Piper Sandler 2026 sin confirmar."
+      "note": "Limitada GTC de 20 a 17,35 en Alpaca; el 30/11 cerró 17,94 con mínimo 17,51 (no entró). Se cancela el 4/12. Piper Sandler sin confirmar."
     },
     {
       "asset": "VIST",
@@ -557,7 +557,7 @@
       "conditions": [
         {
           "text": "Decisión final GNL (FID)",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 52",
@@ -569,7 +569,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 51,79 (27/11), a 0,4% del gatillo. Firma de Argentina LNG hoy (9:00-11:00); Brent ~92 (−20% en noviembre) sigue >85."
+      "note": "FID firmada el 30/11. Abrió 53,67 pero cerró 51,90 (vendió la noticia), a 0,2% del gatillo. Brent ~92."
     },
     {
       "asset": "PENG",
@@ -599,7 +599,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (29/11): memoria escasa, P/E fwd ~9x. Micron ~17/12 es la prueba. Invalida: cierre <36."
+      "note": "41,92 (+6,2% el 30/11) con el rebote de semis; gatillo 44,20 a 5%. Micron ~17/12 es la prueba. Invalida: cierre <36."
     },
     {
       "asset": "YPF",
@@ -614,7 +614,7 @@
       "conditions": [
         {
           "text": "Firma Argentina LNG",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 34",
@@ -625,7 +625,7 @@
           "met": false
         }
       ],
-      "note": "31,88 (27/11). Firma de Argentina LNG hoy (YPF 36%). Riesgo país 956-960. No VIST y YPF ambas en tamaño completo."
+      "note": "FID firmada (YPF 36%). Cerró 33,10 (+3,8%, máx. 33,83): falta el cierre >34. Riesgo país ~905-910 intradía."
     },
     {
       "asset": "FSLR",
@@ -655,7 +655,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (29/11): situación especial por arancel al polisilicio; ingresos −23% i.a. (no pasa el filtro de crecimiento). Invalida: cierre <136,70."
+      "note": "147,92 (−1,0% el 30/11). Arancel 232 vigente desde el 4/12. Invalida: cierre <136,70."
     },
     {
       "asset": "AMBA",
@@ -1059,7 +1059,7 @@
         }
       ]
     },
-    "note": "Miedo extremo en ambos, pero mejorando: CNN de 11 (24/11) a 25 (27/11) y cripto de 10 a 19. Históricamente zona de rebote; nuestros stops (SPY 670,79, BTC 53.537) quedan lejos."
+    "note": "Índices sin actualizar en este cierre (fuente no accesible). Miedo extremo mejorando; stops lejos: SPY 676,88, QQQ 582,35, BTC 53.537."
   },
   "news_date": "2026-11-30"
 }
