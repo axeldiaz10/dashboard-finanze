@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T22:40:00Z",
-  "updated_by": "Planificación 29/11",
+  "updated_at": "2026-11-30T11:40:00Z",
+  "updated_by": "Pre-apertura 30/11",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -48,14 +48,14 @@
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Cobertura ante inflación y riesgo geopolítico (Jazan, Brent ~97); limitada 335,52 el 30/11."
+      "thesis": "Cobertura ante inflación y riesgo geopolítico; limitada 335,52 enviada el 30/11 (oro ~3.680)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA tras caer ~20% del máximo; 1 de 2 unidades el 30/11, la otra tras la Fed del 9/12 si no es halcón."
+      "thesis": "Rebote de IA tras caer ~20% del máximo; 1 de 2 unidades enviada el 30/11 (limitada 654,06), la otra tras la Fed si no es halcón."
     },
     "BTC/USD": {
       "profile": "Moderado",
@@ -83,42 +83,45 @@
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Baja",
-      "thesis": "Recorlev crece >90% y la ruptura de 17,30 se sostiene; compra solo en retesteo (limitada 17,35)."
+      "thesis": "Recorlev crece >90% y la ruptura de 17,30 se sostiene; limitada GTC 17,35 enviada (retesteo), vence el 4/12."
     }
   },
-  "headline": "Semana de empleo (vie 4/12, +90k esperado) antes de la Fed del 9/12 (suba de 25 pb ~99% en precio): las compras de QQQ e IWM esperan al FOMC. Lunes: firma de Argentina LNG y riesgo país debajo de 1.000.",
+  "headline": "Lunes de rebote: futuros Nasdaq +1% con Asia volando (Kospi +5%), pero la tasa a 10 años sube a ~4,94%. Hoy se firma Argentina LNG; GLD, QQQ (1 de 2) y XERS ya enviadas a Alpaca.",
   "news": [
     {
-      "title": "Futuros de Wall Street suben fuerte: vuelve la compra de tecnológicas de IA",
-      "summary": "Para la media rueda de Black Friday, los futuros del S&P 500 suben ~1,8%, los del Nasdaq 100 ~2,4% y los del Dow ~1,3%. Nvidia sube cerca de 4% y Micron ~6% antes de la apertura; la VIX baja a ~25.",
-      "why": "Nuestras limitadas de SPY (720,25) quedan por debajo de una apertura estimada en ~729: probablemente no se ejecuten y no las vamos a perseguir. El apetito por riesgo sostiene a BTC, ETH y SOL.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+      "title": "Futuros de Wall Street suben con las tecnológicas; Asia rebota fuerte",
+      "summary": "Futuros del S&P 500 +0,5/0,6%, Nasdaq 100 +1,0/1,3% y Dow +0,2% tras la mejor semana del S&P desde abril de 2025. Kospi casi +5% (fondo de estabilización de USD 8.000M), Taiex ~+5%, Nikkei +2,3%. La tasa a 10 años sube ~9 pb a 4,94%.",
+      "why": "La limitada de QQQ (654,06) queda debajo de una apertura estimada en ~657-659: puede no ejecutarse y no la perseguimos. SPY (trailing 670,79) suma; la suba de tasas es el contrapeso para BIL (gana) y GLD.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
       "source": "Yahoo Finance",
       "assets": [
-        "SPY",
         "QQQ",
-        "BTC/USD"
+        "SPY",
+        "GLD"
       ]
     },
     {
-      "title": "Oro +2,6% y Brent arriba de USD 97 tras un ataque hutí a la refinería de Jazan",
-      "summary": "Un proyectil alcanzó la refinería de Aramco en Jazan el jueves. El oro rebota a ~3.660-3.700 desde el mínimo de 3.427 del miércoles, la plata +6,6% y el Brent supera USD 97. El dólar retrocede de su máximo de 19 meses.",
-      "why": "Refuerza la tesis de GLD (cobertura geopolítica), pero nuestra limitada a 329,10 queda debajo de una apertura estimada en ~336-340. Brent >85 es una de las condiciones de VIST.",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
-      "source": "Saxo Bank",
+      "title": "Argentina LNG: YPF, Eni y XRG firman hoy la decisión final de inversión por USD 50.750M",
+      "summary": "Firma en el Palacio Libertad (9:00 según Mejor Energía; 11:00 según Infobae). Dos barcos de licuefacción de 6 Mt/año en el golfo San Matías, primera unidad en junio de 2030, RIGI aprobado y 70% de financiación con deuda. El riesgo país cerró el viernes en 956-960 pb.",
+      "why": "Es la primera condición de los gatillos de VIST (cierre >52 con Brent >85; cerró 51,79) y de YPF (cierre >34 con volumen >3M). Riesgo de 'vender con la noticia'. ARGT se reevalúa el 4/12 si el riesgo país sigue <1.000.",
+      "url": "https://www.shale24.com/oil-gas/las-diez-claves-fid-argentina-lng-ypf-eni-xrg-firman-hoy-palacio-libertad-n2161",
+      "source": "Shale24",
       "assets": [
-        "GLD",
-        "VIST"
+        "VIST",
+        "YPF",
+        "ARGT"
       ]
     },
     {
-      "title": "Argentina LNG: YPF aprobó la inversión final y la firma sigue para el lunes 30/11",
-      "summary": "El directorio de YPF aprobó por unanimidad la decisión final de inversión de Argentina LNG (con Eni y XRG, unos USD 51.000M en el RIGI). La firma será el 30/11 en el Palacio Libertad. El riesgo país sigue en 1.067 y el CCL ~1.810.",
-      "why": "Es el catalizador de VIST (candidata): si se firma y VIST cierra arriba de 52 con Brent >85, se evalúa la entrada. Con el riesgo país arriba de 1.000, ARGT sigue afuera.",
-      "url": "https://www.lavanguardianoticias.com.ar/nota-ypf-aprobo-por-unanimidad-la-inversion-final-de-argentina-lng-la-firma-sera-el-30-de-noviembre-en-el-palacio-libertad-123465",
-      "source": "La Vanguardia Noticias",
+      "title": "Semana clave: Huang ante el Congreso, empleo el viernes y 98% de suba de la Fed el 9/12",
+      "summary": "Jensen Huang (Nvidia) declara a puertas cerradas en la Cámara el 1/12 y en audiencia pública del Senado el 3/12. El empleo de noviembre (viernes) espera +90k y desempleo 4,1%. El mercado descuenta 98% de suba de 25 pb el 9/12.",
+      "why": "Huang y Marvell (1/12) mueven a QQQ justo cuando entramos con la 1ª unidad; un empleo fuerte sube la chance de otra suba en enero, malo para QQQ, IWM y cripto (stops de BTC/ETH/SOL 10-20% abajo).",
+      "url": "https://www.xtb.com/en/market-analysis/the-week-ahead-57",
+      "source": "XTB",
       "assets": [
-        "VIST"
+        "QQQ",
+        "BTC/USD",
+        "BIL"
       ]
     }
   ],
@@ -148,25 +151,25 @@
     {
       "id": "C-004",
       "date": "2026-11-30",
-      "time": "11:00",
-      "event": "Argentina LNG: firma de la decisión final de inversión (YPF, Eni, XRG)",
+      "time": "09:00",
+      "event": "Argentina LNG: firma de la decisión final de inversión (YPF, Eni, XRG), USD 50.750M (hora 9:00 u 11:00 según la fuente)",
       "impact": "Medio",
       "assets": "VIST y YPF (candidatas), ARGT",
-      "scenario": "Se firma el 30/11: 80% (Infobae 29/11; riesgo país cerró <1.000 el 27/11)",
+      "scenario": "Se firma hoy: 85% (confirmado por Mejor Energía y Shale24 el 29/11; riesgo país 956-960)",
       "scenarios": [
         {
           "label": "Se firma (bueno)",
-          "prob": 0.8,
+          "prob": 0.85,
           "tone": "bueno"
         },
         {
           "label": "Se posterga (neutro)",
-          "prob": 0.15,
+          "prob": 0.12,
           "tone": "neutro"
         },
         {
           "label": "Se cae (malo)",
-          "prob": 0.05,
+          "prob": 0.03,
           "tone": "malo"
         }
       ],
@@ -198,7 +201,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "La limitada de 20 XERS a 17,35 sigue; se cancela el 4/12 si no entra o si cierra <15.",
+      "plan": "Limitada GTC de 20 XERS a 17,35 enviada el 30/11; se cancela el 4/12 si no entra o si cierra <15. Sin comunicado de participación 2026 (sí en 2024).",
       "status": "Próximo"
     },
     {
@@ -510,35 +513,7 @@
       ]
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-11-30",
-      "asset": "GLD",
-      "profile": "Conservador",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 3,
-      "limit": 335.52
-    },
-    {
-      "date": "2026-11-30",
-      "asset": "QQQ",
-      "profile": "Moderado",
-      "side": "Compra",
-      "type": "Limitada DAY (1 de 2 unidades, la otra tras la Fed)",
-      "qty": 1,
-      "limit": 654.06
-    },
-    {
-      "date": "2026-11-30",
-      "asset": "XERS",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada GTC (retesteo de la ruptura; se cancela el 4/12 si no entra)",
-      "qty": 20,
-      "limit": 17.35
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "XERS",
@@ -568,7 +543,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Limitada GTC de 20 a 17,35 (retesteo), se cancela el 4/12 si no entra. Participación en Piper Sandler 2026 sin confirmar."
+      "note": "Limitada GTC de 20 a 17,35 enviada a Alpaca el 30/11 (retesteo); se cancela el 4/12 si no entra. Último 17,94. Participación en Piper Sandler 2026 sin confirmar."
     },
     {
       "asset": "VIST",
@@ -594,7 +569,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 51,79 (27/11), a 0,4% del gatillo. Firma de Argentina LNG el lunes 30/11 11:00; riesgo país <1.000 desde el 27/11."
+      "note": "Cerró 51,79 (27/11), a 0,4% del gatillo. Firma de Argentina LNG hoy (9:00-11:00); Brent ~92 (−20% en noviembre) sigue >85."
     },
     {
       "asset": "PENG",
@@ -650,7 +625,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (29/11): cerca del mínimo de 52 sem. (30,70). Mismo factor que VIST: no ambas en tamaño completo."
+      "note": "31,88 (27/11). Firma de Argentina LNG hoy (YPF 36%). Riesgo país 956-960. No VIST y YPF ambas en tamaño completo."
     },
     {
       "asset": "FSLR",
@@ -833,11 +808,31 @@
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
   "sentiment": {
     "stocks": {
-      "value": 15.23,
+      "value": 24.89,
       "label": "Miedo extremo",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-11-25",
+      "as_of": "2026-11-27",
       "history": [
+        {
+          "date": "2026-10-20",
+          "value": 28.74
+        },
+        {
+          "date": "2026-10-21",
+          "value": 30.26
+        },
+        {
+          "date": "2026-10-22",
+          "value": 19.99
+        },
+        {
+          "date": "2026-10-23",
+          "value": 16.69
+        },
+        {
+          "date": "2026-10-26",
+          "value": 29.83
+        },
         {
           "date": "2026-10-27",
           "value": 32.89
@@ -924,17 +919,120 @@
         },
         {
           "date": "2026-11-25",
-          "value": 15.23
+          "value": 20.91
+        },
+        {
+          "date": "2026-11-26",
+          "value": 21.34
+        },
+        {
+          "date": "2026-11-27",
+          "value": 24.89
         }
       ]
     },
-    "note": "Último dato leído: miedo extremo en acciones (CNN 15, 25/11) y cripto (11, 26/11); hoy no se pudieron leer los índices. El rebote de acciones del 27/11 (S&P +1,7%) no llegó a cripto (BTC −1,7%); stops de cripto 10-20% debajo del precio.",
     "crypto": {
-      "value": 11,
+      "value": 19,
       "label": "Miedo extremo",
       "source": "alternative.me",
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-30",
       "history": [
+        {
+          "date": "2026-11-01",
+          "value": 34
+        },
+        {
+          "date": "2026-11-02",
+          "value": 37
+        },
+        {
+          "date": "2026-11-03",
+          "value": 26
+        },
+        {
+          "date": "2026-11-04",
+          "value": 34
+        },
+        {
+          "date": "2026-11-05",
+          "value": 50
+        },
+        {
+          "date": "2026-11-06",
+          "value": 28
+        },
+        {
+          "date": "2026-11-07",
+          "value": 25
+        },
+        {
+          "date": "2026-11-08",
+          "value": 28
+        },
+        {
+          "date": "2026-11-09",
+          "value": 29
+        },
+        {
+          "date": "2026-11-10",
+          "value": 32
+        },
+        {
+          "date": "2026-11-11",
+          "value": 29
+        },
+        {
+          "date": "2026-11-12",
+          "value": 28
+        },
+        {
+          "date": "2026-11-13",
+          "value": 20
+        },
+        {
+          "date": "2026-11-14",
+          "value": 13
+        },
+        {
+          "date": "2026-11-15",
+          "value": 10
+        },
+        {
+          "date": "2026-11-16",
+          "value": 10
+        },
+        {
+          "date": "2026-11-17",
+          "value": 12
+        },
+        {
+          "date": "2026-11-18",
+          "value": 11
+        },
+        {
+          "date": "2026-11-19",
+          "value": 10
+        },
+        {
+          "date": "2026-11-20",
+          "value": 12
+        },
+        {
+          "date": "2026-11-21",
+          "value": 12
+        },
+        {
+          "date": "2026-11-22",
+          "value": 11
+        },
+        {
+          "date": "2026-11-23",
+          "value": 11
+        },
+        {
+          "date": "2026-11-24",
+          "value": 11
+        },
         {
           "date": "2026-11-25",
           "value": 13
@@ -942,9 +1040,26 @@
         {
           "date": "2026-11-26",
           "value": 11
+        },
+        {
+          "date": "2026-11-27",
+          "value": 12
+        },
+        {
+          "date": "2026-11-28",
+          "value": 10
+        },
+        {
+          "date": "2026-11-29",
+          "value": 11
+        },
+        {
+          "date": "2026-11-30",
+          "value": 19
         }
       ]
-    }
+    },
+    "note": "Miedo extremo en ambos, pero mejorando: CNN de 11 (24/11) a 25 (27/11) y cripto de 10 a 19. Históricamente zona de rebote; nuestros stops (SPY 670,79, BTC 53.537) quedan lejos."
   },
-  "news_date": "2026-11-27"
+  "news_date": "2026-11-30"
 }
