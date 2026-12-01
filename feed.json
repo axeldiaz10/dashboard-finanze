@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T21:50:00Z",
-  "updated_by": "Cierre 30/11",
+  "updated_at": "2026-12-01T11:19:15Z",
+  "updated_by": "Pre-apertura 1/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -55,28 +55,28 @@
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA: 1ª de 2 unidades comprada a 654,06 el 30/11 (trailing 12%); la 2ª tras la Fed si no es halcón."
+      "thesis": "Rebote de IA: 1ª de 2 unidades a 654,06 (trailing 12%, stop 582,35). Hoy Marvell y Huang; la 2ª tras la Fed si no es halcón."
     },
     "BTC/USD": {
       "profile": "Moderado",
       "market": "Cripto",
       "name": "Bitcoin",
       "conviction": "Baja",
-      "thesis": "En riesgo, no rota: tercera rueda sin acompañar a las acciones (−1,9% el 30/11); stop 53.537."
+      "thesis": "En riesgo, no rota: salieron USD 5.800M de los ETF en noviembre, pero rebota a ~61.370 (+2,6% desde la entrada); stop 53.537."
     },
     "ETH/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Ethereum",
       "conviction": "Baja",
-      "thesis": "En riesgo: sigue rezagada frente a BTC; dos semanas más así y se evalúa rotar."
+      "thesis": "En riesgo: rezagada frente a BTC; rebota a ~1.717 (+2,3% desde la entrada). Dos semanas más rezagada y se evalúa rotar."
     },
     "SOL/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Solana",
       "conviction": "Media",
-      "thesis": "En camino: +3,3% desde la entrada con BTC plano, cumple el rol de beta alta."
+      "thesis": "En camino: ~73,50, +6% desde la entrada; cumple el rol de beta alta."
     },
     "XERS": {
       "profile": "Agresivo",
@@ -86,42 +86,39 @@
       "thesis": "Recorlev crece >90% y la ruptura de 17,30 se sostiene; limitada GTC 17,35 sin ejecutar (mín. 17,51), vence el 4/12."
     }
   },
-  "headline": "Firma de Argentina LNG hecha sin gatillos (YPF 33,10, VIST 51,90); el Nasdaq rebotó 1,5% pero BTC no acompaña. Mañana: ISM y Marvell; sin órdenes nuevas, XERS 17,35 sigue esperando.",
+  "headline": "Hoy Marvell después del cierre (opciones ±11-16%) y Huang ante el Congreso marcan a QQQ; futuros arriba, BTC rebota 3%. Sin órdenes nuevas: XERS 17,35 sigue esperando.",
   "news": [
     {
-      "title": "Futuros de Wall Street suben con las tecnológicas; Asia rebota fuerte",
-      "summary": "Futuros del S&P 500 +0,5/0,6%, Nasdaq 100 +1,0/1,3% y Dow +0,2% tras la mejor semana del S&P desde abril de 2025. Kospi casi +5% (fondo de estabilización de USD 8.000M), Taiex ~+5%, Nikkei +2,3%. La tasa a 10 años sube ~9 pb a 4,94%.",
-      "why": "La limitada de QQQ (654,06) queda debajo de una apertura estimada en ~657-659: puede no ejecutarse y no la perseguimos. SPY (trailing 670,79) suma; la suba de tasas es el contrapeso para BIL (gana) y GLD.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "title": "Marvell reporta hoy: se esperan ingresos de USD 3.150M (+52%) y las opciones descuentan un movimiento de 11-16%",
+      "summary": "Consenso: BPA ajustado USD 1,10 (vs 0,76 hace un año) e ingresos USD 3.150M. El mercado mira centros de datos, chips a medida (ASIC) y la compra de Lumentum. En los últimos cuatro balances la acción se movió −10%, +3%, +18% y +8%.",
+      "why": "Es el primer test de la demanda de IA desde que compramos la 1ª unidad de QQQ (654,06): una decepción en semis puede pegarle a QQQ (−1%) y a PENG, candidata que está a 5% de su gatillo.",
+      "url": "https://www.tipranks.com/news/marvell-stock-braces-for-16-move-after-q3-results-options-data-suggest",
+      "source": "TipRanks",
+      "assets": [
+        "QQQ",
+        "PENG"
+      ]
+    },
+    {
+      "title": "Jensen Huang declara hoy a puertas cerradas en la Cámara y el jueves en el Senado; EE.UU. advierte por China",
+      "summary": "El CEO de Nvidia responde sobre seguridad nacional y exportación de chips (hoy 11:00 ARG, Cámara; jueves 3/12, Comité Bancario del Senado). En paralelo, el gobierno advirtió a empresas de EE.UU. por un 'deterioro significativo' del clima de negocios en China. Futuros del Nasdaq igual suben.",
+      "why": "Nvidia pesa ~9% de QQQ: una revelación negativa o más tensión con China sobre chips golpea el pilar 'flujo de fondos/múltiplos' de nuestra tesis. Plan: si NVDA cae >5% no agregamos QQQ antes del FOMC; el trailing (582,35) queda igual.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
       "source": "Yahoo Finance",
       "assets": [
-        "QQQ",
-        "SPY",
-        "GLD"
+        "QQQ"
       ]
     },
     {
-      "title": "Argentina LNG: YPF, Eni y XRG firman hoy la decisión final de inversión por USD 50.750M",
-      "summary": "Firma en el Palacio Libertad (9:00 según Mejor Energía; 11:00 según Infobae). Dos barcos de licuefacción de 6 Mt/año en el golfo San Matías, primera unidad en junio de 2030, RIGI aprobado y 70% de financiación con deuda. El riesgo país cerró el viernes en 956-960 pb.",
-      "why": "Es la primera condición de los gatillos de VIST (cierre >52 con Brent >85; cerró 51,79) y de YPF (cierre >34 con volumen >3M). Riesgo de 'vender con la noticia'. ARGT se reevalúa el 4/12 si el riesgo país sigue <1.000.",
-      "url": "https://www.shale24.com/oil-gas/las-diez-claves-fid-argentina-lng-ypf-eni-xrg-firman-hoy-palacio-libertad-n2161",
-      "source": "Shale24",
+      "title": "Bitcoin rebota 3% a ~61.300, pero en noviembre salieron USD 5.800M de los ETF al contado",
+      "summary": "BTC recupera terreno tras tres ruedas de desacople de las acciones; ETH +2,8% y SOL +3%. El dato de fondo es negativo: fuerte salida de los ETF de bitcoin en noviembre, con el dólar en máximo de 19 meses y la Fed por subir el 9/12.",
+      "why": "Es el primer dato verificado del pilar 'flujos a ETFs' de nuestra tesis de BTC y va en contra: mantenemos con convicción Baja y stop 53.537 (−13%). Las tres cripto vuelven a terreno positivo desde la entrada.",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
+      "source": "Saxo",
       "assets": [
-        "VIST",
-        "YPF",
-        "ARGT"
-      ]
-    },
-    {
-      "title": "Semana clave: Huang ante el Congreso, empleo el viernes y 98% de suba de la Fed el 9/12",
-      "summary": "Jensen Huang (Nvidia) declara a puertas cerradas en la Cámara el 1/12 y en audiencia pública del Senado el 3/12. El empleo de noviembre (viernes) espera +90k y desempleo 4,1%. El mercado descuenta 98% de suba de 25 pb el 9/12.",
-      "why": "Huang y Marvell (1/12) mueven a QQQ justo cuando entramos con la 1ª unidad; un empleo fuerte sube la chance de otra suba en enero, malo para QQQ, IWM y cripto (stops de BTC/ETH/SOL 10-20% abajo).",
-      "url": "https://www.xtb.com/en/market-analysis/the-week-ahead-57",
-      "source": "XTB",
-      "assets": [
-        "QQQ",
         "BTC/USD",
-        "BIL"
+        "ETH/USD",
+        "SOL/USD"
       ]
     }
   ],
@@ -201,14 +198,14 @@
           "tone": "malo"
         }
       ],
-      "plan": "Limitada GTC de 20 XERS a 17,35 enviada el 30/11; se cancela el 4/12 si no entra o si cierra <15. Sin comunicado de participación 2026 (sí en 2024).",
+      "plan": "Limitada GTC de 20 XERS a 17,35 (no entró el 30/11, mín. 17,51); se cancela el 4/12 si no entra o si cierra <15. 1/12: sigue sin comunicado de participación 2026.",
       "status": "Próximo"
     },
     {
       "id": "C-011",
       "date": "2026-12-01",
       "time": "12:00",
-      "event": "ISM manufacturero (55,0-55,2 esperado) y JOLTS; ISM servicios el 3/12",
+      "event": "ISM manufacturero (54,9 esperado, previo 55,5) y JOLTS (7,33M); ISM servicios el 3/12",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BTC",
       "scenario": "En línea (53-57): 55%",
@@ -236,10 +233,10 @@
       "id": "C-012",
       "date": "2026-12-01",
       "time": "18:05",
-      "event": "Marvell: balance 3T (Salesforce y Snowflake el 2/12)",
+      "event": "Marvell: balance 3T (ingresos USD 3,15B y BPA 1,10 esperados; opciones ±11-16%)",
       "impact": "Medio",
       "assets": "QQQ, PENG",
-      "scenario": "Supera y sube guía: 45%",
+      "scenario": "Supera y sube guía: 45% (MRVL +10-15%, semis +2-3%)",
       "scenarios": [
         {
           "label": "Supera (bueno)",
@@ -263,8 +260,8 @@
     {
       "id": "C-013",
       "date": "2026-12-03",
-      "time": "12:00",
-      "event": "Jensen Huang (Nvidia) declara en el Senado (fecha inferida, a confirmar)",
+      "time": "A confirmar",
+      "event": "Jensen Huang (Nvidia): hoy 11:00 a puertas cerradas en la Cámara; jueves 3/12 en el Senado (Bancario)",
       "impact": "Medio",
       "assets": "QQQ, PENG",
       "scenario": "Sin novedades: 60%",
@@ -543,7 +540,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Limitada GTC de 20 a 17,35 en Alpaca; el 30/11 cerró 17,94 con mínimo 17,51 (no entró). Se cancela el 4/12. Piper Sandler sin confirmar."
+      "note": "Limitada GTC de 20 a 17,35 en Alpaca; 30/11 cerró 17,94 (mín. 17,51), no entró. Se cancela el 4/12. Piper Sandler 2026 sin confirmar."
     },
     {
       "asset": "VIST",
@@ -569,7 +566,7 @@
         }
       ],
       "state": "esperando",
-      "note": "FID firmada el 30/11. Abrió 53,67 pero cerró 51,90 (vendió la noticia), a 0,2% del gatillo. Brent ~92."
+      "note": "Cerró 51,90 tras abrir 53,67 (vendió la noticia), a 0,2% del gatillo. Brent ~92 (+1,3/2,5% hoy). Riesgo país 993."
     },
     {
       "asset": "PENG",
@@ -599,7 +596,7 @@
           "met": false
         }
       ],
-      "note": "41,92 (+6,2% el 30/11) con el rebote de semis; gatillo 44,20 a 5%. Micron ~17/12 es la prueba. Invalida: cierre <36."
+      "note": "41,92 (+6,2% el 30/11); gatillo 44,20 a 5%. Hoy Marvell (semis) puede moverla. Micron ~17/12 es la prueba. Invalida: cierre <36."
     },
     {
       "asset": "YPF",
@@ -625,7 +622,7 @@
           "met": false
         }
       ],
-      "note": "FID firmada (YPF 36%). Cerró 33,10 (+3,8%, máx. 33,83): falta el cierre >34. Riesgo país ~905-910 intradía."
+      "note": "FID firmada; cerró 33,10 (+3,8%, máx. 33,83), vol. 0,3M en IEX: falta el cierre >34. Riesgo país volvió a 993 (+33) tras tocar 904."
     },
     {
       "asset": "FSLR",
@@ -1059,7 +1056,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar en este cierre (fuente no accesible). Miedo extremo mejorando; stops lejos: SPY 676,88, QQQ 582,35, BTC 53.537."
+    "note": "Índices sin actualizar en esta pre-apertura (fuentes no accesibles); el de cripto se lee en vivo. Mercado aún en miedo; stops lejos: SPY 676,88, QQQ 582,35, BTC 53.537."
   },
-  "news_date": "2026-11-30"
+  "news_date": "2026-12-01"
 }
