@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T21:50:37Z",
-  "updated_by": "Cierre 1/12",
+  "updated_at": "2026-12-02T11:19:32Z",
+  "updated_by": "Pre-apertura 2/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -55,14 +55,14 @@
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA: 1ª de 2 unidades a 654,06, cierra 670,16 (+2,5%); Marvell sube guía pero −4% after-hours. Trailing 12% (stop 590,49)."
+      "thesis": "Rebote de IA en pausa: futuros Nasdaq −1% (MRVL −8%) y 10 años 5,07%; 1ª de 2 unidades a 654,06, trailing 12% (stop 590,49)."
     },
     "BTC/USD": {
       "profile": "Moderado",
       "market": "Cripto",
       "name": "Bitcoin",
       "conviction": "Baja",
-      "thesis": "En riesgo, no rota: 60.243 (+0,7% desde la entrada), salida de USD 5.800M de los ETF en noviembre; stop 53.537."
+      "thesis": "En riesgo, no rota: ~59.700 (−0,2% desde la entrada), salieron USD 6.200M de los ETF en noviembre; stop 53.537."
     },
     "ETH/USD": {
       "profile": "Agresivo",
@@ -90,56 +90,59 @@
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "Gatillo cumplido (cierre 34,49 con 6,8M) tras la FID de Argentina LNG: limitada 11 a 34,66 para el 2/12, luego trailing 20%."
+      "thesis": "Gatillo cumplido tras la FID: limitada 11 a 34,66 enviada para hoy; Brent ~95,5 y riesgo país 969 la sostienen. Luego trailing 20%."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "Gatillo cumplido (cierre 52,86, Brent ~91): limitada 4 a 53,12 para el 2/12, medio tamaño por correlación con YPF."
+      "thesis": "Gatillo cumplido (Brent ~95,5): limitada 4 a 53,04 enviada para hoy, medio tamaño por correlación con YPF. Luego trailing 20%."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "Gatillo cumplido (cierre 44,96 con 2,65M en rebote de semis): limitada 8 a 45,18 para el 2/12. Prueba: Micron ~17/12."
+      "thesis": "Gatillo cumplido (44,96): limitada 8 a 45,21 enviada, pero semis −4% pre-market por Marvell; alerta si cierra <44,20."
     }
   },
-  "headline": "Mañana entran 3 limitadas del Agresivo (YPF, VIST medio tamaño y PENG) por gatillos cumplidos; ojo con Marvell −4% after-hours y el 10 años en 5,05% antes del empleo del viernes.",
+  "headline": "Semis de IA en retroceso (Marvell −8% pre-market, futuros Nasdaq −1%) con el 10 años en 5,07%: hoy entran YPF, VIST y PENG; la de PENG puede ejecutarse en una rueda roja.",
   "news": [
     {
-      "title": "Marvell reporta hoy: se esperan ingresos de USD 3.150M (+52%) y las opciones descuentan un movimiento de 11-16%",
-      "summary": "Consenso: BPA ajustado USD 1,10 (vs 0,76 hace un año) e ingresos USD 3.150M. El mercado mira centros de datos, chips a medida (ASIC) y la compra de Lumentum. En los últimos cuatro balances la acción se movió −10%, +3%, +18% y +8%.",
-      "why": "Es el primer test de la demanda de IA desde que compramos la 1ª unidad de QQQ (654,06): una decepción en semis puede pegarle a QQQ (−1%) y a PENG, candidata que está a 5% de su gatillo.",
-      "url": "https://www.tipranks.com/news/marvell-stock-braces-for-16-move-after-q3-results-options-data-suggest",
-      "source": "TipRanks",
+      "title": "Marvell cae 8% en el pre-market pese a ingresos récord y arrastra al hardware de IA (−4% promedio)",
+      "summary": "Ingresos 3T USD 3.155M y guía USD 3.900M arriba del consenso, pero MRVL vuelve a 140,98, cerca del cierre del 27/11. Credo −10,9% y MongoDB −11,9% tras sus balances; Nvidia −2,5%. Futuros Nasdaq 100 −1,15%, S&P −0,3%.",
+      "why": "Golpea a QQQ (+1,4% desde la entrada, trailing 590,49) y a PENG, cuya compra se envió hoy: si PENG cierra <44,20 la ruptura falla. Plan: si QQQ cae >2% hoy, no se agrega antes de la Fed.",
+      "url": "https://www.techi.com/premarket-ai-hardware-stocks-wednesday-marvell-results-credo-mongodb-nvidia/",
+      "source": "TECHi",
       "assets": [
         "QQQ",
         "PENG"
       ]
     },
     {
-      "title": "Jensen Huang declara hoy a puertas cerradas en la Cámara y el jueves en el Senado; EE.UU. advierte por China",
-      "summary": "El CEO de Nvidia responde sobre seguridad nacional y exportación de chips (hoy 11:00 ARG, Cámara; jueves 3/12, Comité Bancario del Senado). En paralelo, el gobierno advirtió a empresas de EE.UU. por un 'deterioro significativo' del clima de negocios en China. Futuros del Nasdaq igual suben.",
-      "why": "Nvidia pesa ~9% de QQQ: una revelación negativa o más tensión con China sobre chips golpea el pilar 'flujo de fondos/múltiplos' de nuestra tesis. Plan: si NVDA cae >5% no agregamos QQQ antes del FOMC; el trailing (582,35) queda igual.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
-      "source": "Yahoo Finance",
+      "title": "Brent sube a ~USD 95,5 tras denuncias de minas en tanqueros en Ormuz; el 10 años pasa 5,07%",
+      "summary": "La Guardia Revolucionaria de Irán dijo que tres petroleros tocaron minas al salir de Ormuz (no verificado) y la coalición saudí interceptó misiles hacia Riad. Brent +5% en la semana; el dólar en máximo de 20 meses y la Fed por subir el 9/12.",
+      "why": "Refuerza el pilar 'Brent >85' de YPF y VIST (entran hoy) y sostiene la inflación, pero las tasas largas >5% presionan a QQQ, SPY y GLD (tasas reales). Oro plano ~3.600.",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+      "source": "Saxo",
       "assets": [
+        "YPF",
+        "VIST",
+        "GLD",
+        "SPY",
         "QQQ"
       ]
     },
     {
-      "title": "Bitcoin rebota 3% a ~61.300, pero en noviembre salieron USD 5.800M de los ETF al contado",
-      "summary": "BTC recupera terreno tras tres ruedas de desacople de las acciones; ETH +2,8% y SOL +3%. El dato de fondo es negativo: fuerte salida de los ETF de bitcoin en noviembre, con el dólar en máximo de 19 meses y la Fed por subir el 9/12.",
-      "why": "Es el primer dato verificado del pilar 'flujos a ETFs' de nuestra tesis de BTC y va en contra: mantenemos con convicción Baja y stop 53.537 (−13%). Las tres cripto vuelven a terreno positivo desde la entrada.",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
-      "source": "Saxo",
+      "title": "Riesgo país tocó 1.022 y cerró en 969; bancos argentinos hasta −7%, YPF +4,2%",
+      "summary": "Los bonos rebotaron al cierre por un programa del BID de USD 6.000M para 2027. Merval −2,1% en pesos; BBVA −7,3%, Galicia −6,7%. YPF +4,2% y Vista +1,8% por el petróleo. Mayorista récord $1.617, CCL ~$1.750, brecha 8,2%.",
+      "why": "El 'riesgo país <1.000' sostiene las tesis de YPF y VIST, pero mostró que es frágil con el 10 años de EE.UU. en 5%: si vuelve >1.000 sostenido, se activa un invalidador.",
+      "url": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
+      "source": "Ámbito",
       "assets": [
-        "BTC/USD",
-        "ETH/USD",
-        "SOL/USD"
+        "YPF",
+        "VIST"
       ]
     }
   ],
@@ -259,29 +262,29 @@
     {
       "id": "C-018",
       "date": "2026-12-02",
-      "time": "Después del cierre",
-      "event": "Salesforce y Snowflake: balances; semis digieren el −4% de Marvell",
+      "time": "18:05",
+      "event": "Salesforce (BPA est. 3,45) y Snowflake: balances; semis digieren el −8% pre-market de Marvell",
       "impact": "Medio",
       "assets": "QQQ, PENG (orden pendiente)",
-      "scenario": "Semis absorben la caída de MRVL: 50%",
+      "scenario": "Toma de ganancias en semis: 55%",
       "scenarios": [
         {
-          "label": "Absorben (neutro)",
-          "prob": 0.5,
-          "tone": "neutro"
-        },
-        {
           "label": "Toma de ganancias (malo)",
-          "prob": 0.35,
+          "prob": 0.55,
           "tone": "malo"
         },
         {
+          "label": "Absorben (neutro)",
+          "prob": 0.35,
+          "tone": "neutro"
+        },
+        {
           "label": "Rebote extendido (bueno)",
-          "prob": 0.15,
+          "prob": 0.1,
           "tone": "bueno"
         }
       ],
-      "plan": "La limitada de PENG no persigue. Si QQQ cae >2%, no agregar QQQ antes de la Fed. Stops sin cambios.",
+      "plan": "PENG se envió igual (45,21): si cierra <44,20, alerta de ruptura fallida para la revisión del 4/12. Si QQQ cae >2%, no agregar QQQ antes de la Fed. Stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -344,7 +347,7 @@
       "id": "C-006",
       "date": "2026-12-04",
       "time": "10:30",
-      "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%)",
+      "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%); hoy ADP 10:15",
       "impact": "Alto",
       "assets": "QQQ, IWM, SPY, GLD, BIL, BTC",
       "scenario": "En línea (50-150k): 50%",
@@ -548,35 +551,7 @@
       ]
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-02",
-      "asset": "YPF",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 11,
-      "limit": 34.66
-    },
-    {
-      "date": "2026-12-02",
-      "asset": "VIST",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 4,
-      "limit": 53.12
-    },
-    {
-      "date": "2026-12-02",
-      "asset": "PENG",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 8,
-      "limit": 45.18
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "XERS",
@@ -606,7 +581,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 18,66 (+4%, máx. 52 sem.) con 3,8M: volumen cumplido, pero la limitada 17,35 (retesteo) no entró (mín. 17,76). Decide la revisión del 4/12."
+      "note": "Cerró 18,66 (máx. 52 sem.) con 3,8M; la limitada 17,35 (retesteo) sigue sin tocarse. Decide la revisión del 4/12."
     },
     {
       "asset": "VIST",
@@ -632,7 +607,7 @@
         }
       ],
       "state": "activado",
-      "note": "Cerró 52,86 (+1,8%) con Brent ~91: gatillo cumplido. Limitada 4 a 53,12 para el 2/12 (medio tamaño por YPF)."
+      "note": "Gatillo cumplido; limitada 4 a 53,04 enviada para el 2/12 (medio tamaño). Brent ~95,5."
     },
     {
       "asset": "PENG",
@@ -662,7 +637,7 @@
           "met": false
         }
       ],
-      "note": "Cerró 44,96 (+7,2%) con 2,65M en rebote de semis: gatillo cumplido. Limitada 8 a 45,18 para el 2/12. Ojo: Marvell −4% after-hours."
+      "note": "Limitada 8 a 45,21 enviada para el 2/12. Semis −4% pre-market (MRVL −8%): si cierra <44,20 la ruptura falla."
     },
     {
       "asset": "YPF",
@@ -688,7 +663,7 @@
           "met": true
         }
       ],
-      "note": "Cerró 34,49 (+4,2%) con 6,76M: gatillo cumplido. Limitada 11 a 34,66 para el 2/12."
+      "note": "Gatillo cumplido; limitada 11 a 34,66 enviada para el 2/12 (Brent ~95,5, riesgo país 969)."
     },
     {
       "asset": "FSLR",
@@ -1149,7 +1124,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar en este cierre (fuentes no accesibles); el de cripto se lee en vivo. VIX bajó 12% a 19,3: el miedo afloja. Stops: SPY 681,02, QQQ 590,49, SOL 58,52."
+    "note": "Índices no actualizados (fuentes no accesibles hoy; el de cripto se lee en vivo). VIX 19,3, mínimo de 3 semanas, pero futuros Nasdaq −1% y 10 años 5,07%. Stops: SPY 681,02, QQQ 590,49, SOL 58,52."
   },
-  "news_date": "2026-12-01"
+  "news_date": "2026-12-02"
 }
