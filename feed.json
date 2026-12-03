@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T11:24:38Z",
-  "updated_by": "Pre-apertura 3/12",
+  "updated_at": "2026-12-03T21:49:41Z",
+  "updated_by": "Cierre 3/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -41,66 +41,66 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "Núcleo: futuros S&P −0,3/−0,5% (SPY ~733,7 pre-market) con 10 años 5,07% y DXY 105; trailing 8% (stop 682,01). Riesgos: empleo 4/12, Fed 9/12."
+      "thesis": "Núcleo: SPY 739,03 (0,0%), +2,6% desde la entrada; ISM servicios 55,8 fuerte pero precios en baja; 10 años 5,08%. Trailing 8% (stop 682,01). Riesgos: empleo 4/12, Fed 9/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Cobertura en camino: oro ~3.747 (+1,8%) con choques EE.UU.-Irán en Ormuz y cripto en pánico; GLD ~342,75 pre-market (+3,5% desde la entrada), stop 309,28."
+      "thesis": "Cobertura en camino: GLD 342,74 (+2,2%), +3,5% desde la entrada y a 0,7% del objetivo de P-005 (345), con Ormuz y pánico cripto. Stop 317,85 (lo subió Alpaca)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA en pausa: futuros Nasdaq −0,1/−0,4%; Huang (admitió desvíos de chips a China a puertas cerradas) declara en público hoy 12:00. 1ª de 2 unidades, stop 590,49."
+      "thesis": "QQQ 672,10 (+0,9%): Huang admitió en el Senado contrabando de chips, sin consecuencias (NVDA −0,9%). 1ª de 2 unidades; la 2ª después de la Fed. Stop 594,41."
     },
     "ETH/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Ethereum",
       "conviction": "Baja",
-      "thesis": "Golpeada: 1.516 (−7,8% en la noche, −9,7% desde la entrada) en la caída cripto; stop 1.364 a −10%. Alerta: la revisión del 4/12 evalúa salir antes."
+      "thesis": "1.632,60 (−1,6%), −2,7% desde la entrada: rebotó desde 1.516 y cae menos que BTC. Stop 1.364 a −16%. BTC no recuperó 54.000: la revisión del 4/12 evalúa salir."
     },
     "SOL/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Solana",
       "conviction": "Baja",
-      "thesis": "Golpeada: 64,38 (−8,6% en la noche, −7,1% desde la entrada); stop 58,52 a −9%. Convicción baja a Baja; alerta para la revisión del 4/12."
+      "thesis": "68,18 (−4,0%), −1,6% desde la entrada tras rebotar de 64,38; sector roto en el corto plazo (BTC −9,7%). Stop 58,52 a −14%; lo evalúa la revisión del 4/12."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Baja",
-      "thesis": "18,61 (−0,2%, mín. 18,05): la limitada 17,35 sigue sin tocarse. La revisión del 4/12 decide reemplazarla o cancelarla."
+      "thesis": "18,485 (−0,7%): la limitada 17,35 sigue sin tocarse. La revisión del 4/12 decide reemplazarla o cancelarla."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "11 a 34,65; ~34,15 (−1,4%). Riesgo país cerró 996 (+28) y roza el invalidador (>1.000 dos cierres seguidos); Brent ~91-95 a favor. Stop 27,80."
+      "thesis": "11 a 34,65; cierre 32,46 (−4,9%, −6,3% desde la entrada) por petróleo −3% (Brent ~90). Riesgo país tocó 1.054 y cerró 984. Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "4 a 53,00 (medio tamaño); ~53 (0%), dos cierres >52 con Brent >85. Riesgo país 996 a vigilar. Stop 43,16."
+      "thesis": "4 a 53,00 (medio tamaño); cierre 50,92 (−4,4%), vuelve debajo de 52 con Brent ~90. Invalida cierre <48; stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "8 a 44,00; ~45,29 pre-market (+2,9%). Samsung y SK Hynix fuertes en Seúl (Kospi +3,2%) a favor del pilar DRAM. Stop 36,40; próximos: Broadcom 9/12, Micron 17/12."
+      "thesis": "8 a 44,00; cierre 46,375 (+2,6%, +5,4% desde la entrada) con Micron +5,9%: pilar DRAM en camino. Stop 38,12 (lo subió Alpaca); próximos: Broadcom 9/12, Micron 17/12."
     }
   },
-  "headline": "El stop de Bitcoin se ejecutó de madrugada a 53.517 (−10,6% desde la entrada, −USD 74): cripto cae ~10% y ETH/SOL quedan a ~10% de sus stops. Hoy: Huang en el Senado e ISM servicios a las 12:00, futuros −0,3/−0,5%. Confianza media.",
+  "headline": "Mañana 10:30 el empleo (+90k esperado) tras tres datos de actividad fuertes (ISM servicios 55,8); la revisión del 4/12 decide si ETH/SOL salen antes del stop (BTC no recuperó 54.000) y qué hacer con XERS. Confianza media.",
   "news": [
     {
       "title": "Bitcoin rompe 54.000 y toca el mínimo desde septiembre de 2024: −10% en un día",
@@ -260,7 +260,7 @@
       "event": "Jensen Huang (Nvidia) en audiencia pública del Senado (Bancario); según legisladores admitió a puertas cerradas desvíos de chips a China",
       "impact": "Medio",
       "assets": "QQQ, PENG",
-      "scenario": "Sin novedades: 50%",
+      "scenario": "Preguntas duras (38%): Huang admitió contrabando de chips y 'debí ser más cuidadoso'; NVDA llegó a −3% y cerró −0,9%, QQQ +0,9%",
       "scenarios": [
         {
           "label": "Sin novedades (neutro)",
@@ -278,8 +278,8 @@
           "tone": "malo"
         }
       ],
-      "plan": "No hacer nada. Si NVDA cae >5% en el día, no agregar QQQ hasta la Fed.",
-      "status": "Próximo"
+      "plan": "Cumplido: no hacer nada (NVDA no cayó >5%). Stops sin cambios.",
+      "status": "Resuelto"
     },
     {
       "id": "C-020",
@@ -288,7 +288,7 @@
       "event": "ISM servicios de noviembre (54,7 esperado, previo 54,5); pedidos por desempleo 10:30",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL, BTC",
-      "scenario": "53-56, sin efecto: 55%",
+      "scenario": "ISM servicios 55,8 (vs 54,7), máximo desde febrero; precios pagados 68,5 (vs 73). En línea con el rango base: sin efecto en tasas (10 años 5,08%)",
       "scenarios": [
         {
           "label": "Fuerte, más tasas (malo)",
@@ -306,8 +306,8 @@
           "tone": "bueno"
         }
       ],
-      "plan": "No hacer nada: solo ajusta los escenarios del empleo del 4/12. Stops sin cambios.",
-      "status": "Próximo"
+      "plan": "Cumplido: no hacer nada. Sube algo el riesgo de un empleo 'fuerte' mañana.",
+      "status": "Resuelto"
     },
     {
       "id": "C-014",
@@ -341,7 +341,7 @@
       "id": "C-006",
       "date": "2026-12-04",
       "time": "10:30",
-      "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%); ADP real 76k (esperado 80k)",
+      "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%); ADP 76k débil, pero ISM servicios 55,8 fuerte",
       "impact": "Alto",
       "assets": "QQQ, IWM, SPY, GLD, BIL, BTC",
       "scenario": "En línea (50-150k): 50%",
@@ -575,7 +575,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 18,61 el 2/12: la limitada 17,35 (retesteo) sigue sin tocarse. Decide la revisión del 4/12 (mañana)."
+      "note": "Cerró 18,485 el 3/12 (mín. 18,395): la limitada 17,35 (retesteo) sigue sin tocarse. Decide la revisión del 4/12 (mañana)."
     },
     {
       "asset": "FSLR",
@@ -605,7 +605,7 @@
           "met": false
         }
       ],
-      "note": "151,77 al cierre del 2/12; falta cierre >160 con >3,5M. El arancel 232 entra en vigor esta medianoche (4/12 00:01 NY). Invalida: cierre <136,70."
+      "note": "153,27 al cierre del 3/12 (+1,0%, IEX); falta cierre >160 con >3,5M. El arancel 232 entra en vigor esta medianoche (4/12 00:01 NY). Invalida: cierre <136,70."
     },
     {
       "asset": "AMBA",
@@ -1036,7 +1036,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (fuentes no accesibles hoy; el de cripto se lee en vivo). Pánico en cripto: BTC −10% ejecutó su stop; ETH y SOL a ~10% de los suyos. Acciones: VIX ~20, futuros −0,3/−0,5%."
+    "note": "Índices sin actualizar (fuentes no accesibles en el cierre; el de cripto se lee en vivo). Pánico en cripto: BTC −9,7% en el día por la advertencia de la NSA; ETH a −16% y SOL a −14% de sus stops. Acciones planas (S&P ~0%)."
   },
   "news_date": "2026-12-03"
 }
