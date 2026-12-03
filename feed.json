@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T21:45:23Z",
-  "updated_by": "Cierre 2/12",
+  "updated_at": "2026-12-03T11:24:38Z",
+  "updated_by": "Pre-apertura 3/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -17,9 +17,9 @@
     },
     "Moderado": {
       "allocated": 3500,
-      "cash": 2159.57,
+      "cash": 2770.3,
       "stop_pct": 12,
-      "realized": 0
+      "realized": -73.93
     },
     "Agresivo": {
       "allocated": 2500,
@@ -41,42 +41,35 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "Núcleo: SPY 738,85 (0,0%) con rotación defensiva (Dow +0,8%) y 10 años 5,06%; trailing 8% (stop 682,01). Riesgos: empleo 4/12, Fed 9/12."
+      "thesis": "Núcleo: futuros S&P −0,3/−0,5% (SPY ~733,7 pre-market) con 10 años 5,07% y DXY 105; trailing 8% (stop 682,01). Riesgos: empleo 4/12, Fed 9/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Cobertura geopolítica en camino: 335,40 (+1,4%) con minas en tanqueros en Ormuz pese al 10 años 5,06%; +1,3% desde la entrada, stop 309,28."
+      "thesis": "Cobertura en camino: oro ~3.747 (+1,8%) con choques EE.UU.-Irán en Ormuz y cripto en pánico; GLD ~342,75 pre-market (+3,5% desde la entrada), stop 309,28."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "Rebote de IA en pausa: 666,21 (−0,6%), NVDA −3,1% por exportaciones a China; Salesforce −10% after-hours. 1ª de 2 unidades, stop 590,49."
-    },
-    "BTC/USD": {
-      "profile": "Moderado",
-      "market": "Cripto",
-      "name": "Bitcoin",
-      "conviction": "Baja",
-      "thesis": "En riesgo, no rota: 59.143 (−1,2% desde la entrada) con tecnológicas en baja y salida de ETF en noviembre; stop 53.537."
+      "thesis": "Rebote de IA en pausa: futuros Nasdaq −0,1/−0,4%; Huang (admitió desvíos de chips a China a puertas cerradas) declara en público hoy 12:00. 1ª de 2 unidades, stop 590,49."
     },
     "ETH/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Ethereum",
       "conviction": "Baja",
-      "thesis": "En riesgo: 1.659 (−1,2% desde la entrada), a la par de BTC; stop 1.364."
+      "thesis": "Golpeada: 1.516 (−7,8% en la noche, −9,7% desde la entrada) en la caída cripto; stop 1.364 a −10%. Alerta: la revisión del 4/12 evalúa salir antes."
     },
     "SOL/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Solana",
-      "conviction": "Media",
-      "thesis": "En camino: 72,24 (+4,3% desde la entrada), sin nuevo máximo de cierre; stop 58,52."
+      "conviction": "Baja",
+      "thesis": "Golpeada: 64,38 (−8,6% en la noche, −7,1% desde la entrada); stop 58,52 a −9%. Convicción baja a Baja; alerta para la revisión del 4/12."
     },
     "XERS": {
       "profile": "Agresivo",
@@ -90,59 +83,60 @@
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "Comprada 11 a 34,65; cerró 34,13 (−1,5%). Brent ~96 a favor, pero riesgo país ~995 roza el invalidador (>1.000 sostenido). Stop 27,80."
+      "thesis": "11 a 34,65; ~34,15 (−1,4%). Riesgo país cerró 996 (+28) y roza el invalidador (>1.000 dos cierres seguidos); Brent ~91-95 a favor. Stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "Comprada 4 a 53,00 (medio tamaño); cerró 53,24, segundo cierre >52 con Brent ~96. Stop 43,16."
+      "thesis": "4 a 53,00 (medio tamaño); ~53 (0%), dos cierres >52 con Brent >85. Riesgo país 996 a vigilar. Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "Comprada 8 a 44,00 (abrió abajo); cerró 45,18, sostuvo 44,20 aunque NVDA −3,1%. After-hours ~44,3. Stop 36,40; próximos: Broadcom 9/12, Micron 17/12."
+      "thesis": "8 a 44,00; ~45,29 pre-market (+2,9%). Samsung y SK Hynix fuertes en Seúl (Kospi +3,2%) a favor del pilar DRAM. Stop 36,40; próximos: Broadcom 9/12, Micron 17/12."
     }
   },
-  "headline": "Mañana: Huang en el Senado e ISM servicios, con Salesforce −10% after-hours y el 10 años en 5,06%; la cartera ya está armada (stops en todo) y no hay órdenes para la apertura. Confianza media.",
+  "headline": "El stop de Bitcoin se ejecutó de madrugada a 53.517 (−10,6% desde la entrada, −USD 74): cripto cae ~10% y ETH/SOL quedan a ~10% de sus stops. Hoy: Huang en el Senado e ISM servicios a las 12:00, futuros −0,3/−0,5%. Confianza media.",
   "news": [
     {
-      "title": "Marvell cae 8% en el pre-market pese a ingresos récord y arrastra al hardware de IA (−4% promedio)",
-      "summary": "Ingresos 3T USD 3.155M y guía USD 3.900M arriba del consenso, pero MRVL vuelve a 140,98, cerca del cierre del 27/11. Credo −10,9% y MongoDB −11,9% tras sus balances; Nvidia −2,5%. Futuros Nasdaq 100 −1,15%, S&P −0,3%.",
-      "why": "Golpea a QQQ (+1,4% desde la entrada, trailing 590,49) y a PENG, cuya compra se envió hoy: si PENG cierra <44,20 la ruptura falla. Plan: si QQQ cae >2% hoy, no se agrega antes de la Fed.",
-      "url": "https://www.techi.com/premarket-ai-hardware-stocks-wednesday-marvell-results-credo-mongodb-nvidia/",
-      "source": "TECHi",
+      "title": "Bitcoin rompe 54.000 y toca el mínimo desde septiembre de 2024: −10% en un día",
+      "summary": "Venta con liquidación de largos que llevó a BTC a ~52.700; coincidió con el pedido de 8 tecnológicas de acelerar la criptografía post-cuántica (el medio aclara que es coincidencia, no causa probada). Los ETF de BTC suman 4 semanas de salidas y sus activos bajaron de ~USD 110.000M a 71.350M.",
+      "why": "Ejecutó nuestro stop de BTC (Moderado) a 53.517: pérdida realizada ~USD 74 y el perfil vuelve a liquidez. ETH (−8%) y SOL (−9%) quedan a ~10% de sus stops.",
+      "url": "https://leprivatebanker.com/2026/12/03/bitcoin-breaks-below-54000-to-its-lowest-since-september-2024-down-about-10-in-a-day-as-big-tech-urges-quantum-safe-encryption/",
+      "source": "The Private Banker",
+      "assets": [
+        "BTC/USD",
+        "ETH/USD",
+        "SOL/USD"
+      ]
+    },
+    {
+      "title": "Huang declara en público ante el Senado; Salesforce cae ~10% y los futuros bajan",
+      "summary": "Según legisladores, Huang admitió a puertas cerradas que algunos chips de Nvidia se desviaron a China; hoy (12:00 ARG) se espera que niegue que la empresa los haya desviado y se comprometa a frenar el contrabando. Salesforce cae por una guía 4T debajo del consenso. Futuros S&P −0,3/−0,5%, Nasdaq −0,1/−0,4%.",
+      "why": "QQQ (+1,3% desde la entrada) y PENG dependen del sentimiento de IA/semis; si NVDA cae >5% en el día, el plan es no agregar QQQ hasta la Fed. Stops sin cambios.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+      "source": "Yahoo Finance",
       "assets": [
         "QQQ",
         "PENG"
       ]
     },
     {
-      "title": "Brent sube a ~USD 95,5 tras denuncias de minas en tanqueros en Ormuz; el 10 años pasa 5,07%",
-      "summary": "La Guardia Revolucionaria de Irán dijo que tres petroleros tocaron minas al salir de Ormuz (no verificado) y la coalición saudí interceptó misiles hacia Riad. Brent +5% en la semana; el dólar en máximo de 20 meses y la Fed por subir el 9/12.",
-      "why": "Refuerza el pilar 'Brent >85' de YPF y VIST (entran hoy) y sostiene la inflación, pero las tasas largas >5% presionan a QQQ, SPY y GLD (tasas reales). Oro plano ~3.600.",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+      "title": "El dólar toca 105 (máximo desde 2025) y choques EE.UU.-Irán en Ormuz sostienen al petróleo y al oro",
+      "summary": "DXY en 105, yen cerca de 161 (Bessent y Katayama se reúnen hoy) y 10 años en ~5,07%. Los choques en Ormuz son los más intensos desde el verano; Brent cerró 95,33 el 2/12, aunque la AIE ve exceso de oferta pronto. Oro sube a ~3.700+.",
+      "why": "Refuerza GLD (cobertura geopolítica) y el pilar Brent >85 de YPF y VIST; el dólar fuerte y las tasas largas presionan a QQQ, SPY y cripto. Argentina: riesgo país cerró 996, al borde del invalidador de YPF.",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026",
       "source": "Saxo",
       "assets": [
+        "GLD",
         "YPF",
         "VIST",
-        "GLD",
-        "SPY",
-        "QQQ"
-      ]
-    },
-    {
-      "title": "Riesgo país tocó 1.022 y cerró en 969; bancos argentinos hasta −7%, YPF +4,2%",
-      "summary": "Los bonos rebotaron al cierre por un programa del BID de USD 6.000M para 2027. Merval −2,1% en pesos; BBVA −7,3%, Galicia −6,7%. YPF +4,2% y Vista +1,8% por el petróleo. Mayorista récord $1.617, CCL ~$1.750, brecha 8,2%.",
-      "why": "El 'riesgo país <1.000' sostiene las tesis de YPF y VIST, pero mostró que es frágil con el 10 años de EE.UU. en 5%: si vuelve >1.000 sostenido, se activa un invalidador.",
-      "url": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162",
-      "source": "Ámbito",
-      "assets": [
-        "YPF",
-        "VIST"
+        "QQQ",
+        "SPY"
       ]
     }
   ],
@@ -262,25 +256,25 @@
     {
       "id": "C-013",
       "date": "2026-12-03",
-      "time": "A confirmar",
-      "event": "Jensen Huang (Nvidia) en el Senado (Bancario); el 1/12 declaró a puertas cerradas en la Cámara sin consecuencias",
+      "time": "12:00",
+      "event": "Jensen Huang (Nvidia) en audiencia pública del Senado (Bancario); según legisladores admitió a puertas cerradas desvíos de chips a China",
       "impact": "Medio",
       "assets": "QQQ, PENG",
-      "scenario": "Sin novedades: 60%",
+      "scenario": "Sin novedades: 50%",
       "scenarios": [
         {
           "label": "Sin novedades (neutro)",
-          "prob": 0.6,
+          "prob": 0.5,
           "tone": "neutro"
         },
         {
           "label": "Preguntas duras (malo)",
-          "prob": 0.3,
+          "prob": 0.38,
           "tone": "malo"
         },
         {
           "label": "Revelación negativa (malo)",
-          "prob": 0.1,
+          "prob": 0.12,
           "tone": "malo"
         }
       ],
@@ -291,7 +285,7 @@
       "id": "C-020",
       "date": "2026-12-03",
       "time": "12:00",
-      "event": "ISM servicios de noviembre (54,6 esperado, previo 54,5); pedidos por desempleo 10:30",
+      "event": "ISM servicios de noviembre (54,7 esperado, previo 54,5); pedidos por desempleo 10:30",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL, BTC",
       "scenario": "53-56, sin efecto: 55%",
@@ -368,7 +362,7 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Sin compras atadas al dato. Si débil e IWM cierra >280, queda lista 1 IWM para después de la Fed (si no es halcón). Stops sin cambios.",
+      "plan": "Sin compras atadas al dato. Si débil e IWM cierra >280, queda lista 1 IWM para después de la Fed (si no es halcón). Stops sin cambios (BTC ya salió por stop el 3/12).",
       "status": "Próximo"
     },
     {
@@ -581,7 +575,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 18,61 (mín. 18,05): la limitada 17,35 (retesteo) sigue sin tocarse. Decide la revisión del 4/12."
+      "note": "Cerró 18,61 el 2/12: la limitada 17,35 (retesteo) sigue sin tocarse. Decide la revisión del 4/12 (mañana)."
     },
     {
       "asset": "FSLR",
@@ -611,7 +605,7 @@
           "met": false
         }
       ],
-      "note": "151,77 (−2,5%); falta cierre >160 con >3,5M. Arancel 232 vigente desde el 4/12. Invalida: cierre <136,70."
+      "note": "151,77 al cierre del 2/12; falta cierre >160 con >3,5M. El arancel 232 entra en vigor esta medianoche (4/12 00:01 NY). Invalida: cierre <136,70."
     },
     {
       "asset": "AMBA",
@@ -1042,7 +1036,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (fuentes no accesibles hoy; el de cripto se lee en vivo). Rotación defensiva: Dow +0,8%, Nasdaq −0,6%, 10 años 5,06%. Stops: SPY 682,01, QQQ 590,49, PENG 36,40, SOL 58,52."
+    "note": "Índices sin actualizar (fuentes no accesibles hoy; el de cripto se lee en vivo). Pánico en cripto: BTC −10% ejecutó su stop; ETH y SOL a ~10% de los suyos. Acciones: VIX ~20, futuros −0,3/−0,5%."
   },
-  "news_date": "2026-12-02"
+  "news_date": "2026-12-03"
 }
