@@ -66,6 +66,7 @@ h2{font-size:14px;font-weight:600;margin:0}
 .r3{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;margin-top:14px}
 .side{display:grid;gap:14px;align-content:start}
 .mk .it{display:grid;grid-template-columns:34px minmax(0,1fr) 110px 80px 100px 130px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.mk .it:last-child{border:0}
+.mk .it.head{padding:0 0 8px;color:var(--muted);font-size:12px;font-weight:500}.mk .it.head>div{text-align:right}.mk .it.head>div.n{text-align:left}.mk .it.head>div.spk{text-align:left}
 .coin{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:700;color:#04110D}
 .mk .n b{display:block}.mk .n span{color:var(--muted);font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mk .p{text-align:right}.mk .c{text-align:right;font-weight:600}.mk .val{text-align:right;color:var(--muted)}
@@ -172,7 +173,7 @@ dialog input{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var
   </section>
 
   <section class="r3">
-    <div class="card mk" id="posiciones"><div class="hd"><h2>Posiciones</h2><span class="s">precio, cambio del día, valor y últimos 7 días</span></div><div id="pos"></div></div>
+    <div class="card mk" id="posiciones"><div class="hd"><h2>Posiciones</h2><span class="s" id="pos-count"></span></div><div id="pos"></div></div>
     <div class="side">
       <div class="card"><div class="hd"><h2>Distribución por perfil</h2></div><div class="alloc" id="alloc"></div></div>
       <div class="card rad" id="radar"><div class="hd"><h2>Radar de oportunidades</h2><span class="s">candidatas, todavía sin comprar</span></div>
@@ -638,7 +639,9 @@ dialog input{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var
     if (!rows.length) { box.innerHTML = '<div class="empty">Sin posiciones abiertas todavía.</div>'; return; }
     const order = [...PROFILES, 'Sin perfil'];
     rows = rows.slice().sort((a, b) => order.indexOf(a.profile) - order.indexOf(b.profile) || b.value - a.value);
-    box.innerHTML = rows.map((r, i) => {
+    $('pos-count').textContent = `${rows.length} ${rows.length === 1 ? 'activo' : 'activos'}`;
+    const head = '<div class="it head" aria-hidden="true"><div></div><div class="n">Activo</div><div>Precio</div><div>Hoy</div><div class="val">Valor USD</div><div class="spk">Últimos 7 días</div></div>';
+    box.innerHTML = head + rows.map((r, i) => {
       const prev = S.prevPrices[r.sym], fl = prev != null && prev !== r.px ? (r.px > prev ? 'flash-up' : 'flash-down') : '';
       const stop = r.stop && r.stop.price ? `Stop ${num(r.stop.price)} (a ${nf2.format(r.stopDist * 100)}%)` : (short(r.sym) === 'BIL' ? 'Sin stop (letras del Tesoro)' : 'Sin stop');
       const title = `${r.profile} · ${nfQty.format(r.qty)} a ${num(r.entry)} · resultado ${signed(r.pl)} USD · ${stop}`;
