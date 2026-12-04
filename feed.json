@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T21:50:52Z",
-  "updated_by": "Cierre 4/12",
+  "updated_at": "2026-12-04T22:26:08Z",
+  "updated_by": "Revisión semanal 4/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,73 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Liquidez que rinde tasa; con la Fed subiendo, el pilar se refuerza."
+      "thesis": "Liquidez que rinde tasa; la Fed sube el 9/12 (~93%): pilar en camino. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "728,16 (−1,5%) con la venta de IA, +1,1% desde la entrada. Empleo débil bajó tasas. Trailing 8% (stop 682,01). Próximo: Fed 9/12."
+      "thesis": "Semana −0,1%, +1,1% desde la entrada. Ganancias y amplitud en camino; tasas en riesgo pero aliviando tras el empleo débil. Trailing 8% (stop 682,01). Prueba: Fed 9/12 y CPI 10/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "346,93 (+1,2%), +4,7% desde la entrada: refugio con tasas en baja tras el empleo. Alpaca subió el stop a 319,41. P-005 ya pasó su objetivo (345)."
+      "thesis": "Mejor activo: +4,7% desde la entrada (346,93), P-005 ya arriba de 345. Cubre geopolítica e inflación; el riesgo es un FOMC halcón con dólar fuerte. Stop 319,41."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
-      "conviction": "Media",
-      "thesis": "654,57 (−2,6%) por OpenAI y Nvidia −7,9%: roza el invalidador 'retorno de la IA'. +0,1% desde la entrada; stop 594,41 (−9%). 2ª unidad solo después de la Fed."
+      "conviction": "Baja",
+      "thesis": "Baja de Media a Baja: OpenAI ~20% debajo de su meta pega en el pilar 'gasto en IA' (dato de demanda). +0,1% desde la entrada, stop 594,41. 2ª unidad solo con Fed no halcón y Broadcom sin decepción."
     },
     "ETH/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Ethereum",
       "conviction": "Baja",
-      "thesis": "1.511 (−7,4%), −10% desde la entrada; BTC ~48.100 (−10%, mínimo desde 2024). Stop 1.364 a −9,7%. La revisión de hoy evalúa salir antes del stop."
+      "thesis": "En riesgo, no rota: cae la mitad que BTC (−10% vs −19,6% en la semana). Se queda solo con el stop 1.364 (a −9%). Si BTC no recupera 54.000, se reevalúa el 11/12."
     },
     "SOL/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Solana",
       "conviction": "Baja",
-      "thesis": "61,28 (−10,1%), −11,5% desde la entrada. Stop 58,52 a solo −4,5%: probable que se ejecute si sigue la caída. Decide la revisión de hoy."
+      "thesis": "TESIS ROTA: se cumplió su invalidador 'caída del sector cripto' (−15,8% en la semana). Venta a mercado programada para el lunes 7/12, salvo que salte antes el stop 58,52."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
-      "conviction": "Baja",
-      "thesis": "18,92 (+2,4%): la limitada 17,35 (retesteo) sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
+      "conviction": "Media",
+      "thesis": "Máximo de 52 semanas (18,92) y sube contra la venta de IA. Se canceló la limitada 17,35; nueva limitada 20 a 18,50 (retroceso) desde el 7/12 hasta el 11/12. Invalida cierre <15."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "11 a 34,65; 33,25 (+2,4%), −4,0% desde la entrada. Riesgo país cerró 923 (−61). P-010 acertó por 6 centavos. Invalida cierre <30,70; stop 27,80."
+      "thesis": "−4,0% desde la entrada. Riesgo país 923 (todos los cierres <1.000) en camino; Brent ~91 con menos margen. Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "4 a 53,00; 50,23 (−1,4%), −5,2%, mínimo 48,89 con Brent ~91. Invalida cierre <48 (cerca); stop 43,16."
+      "thesis": "−5,2% desde la entrada, mínimo 48,89 a 4% del invalidador (cierre <48). Brent en riesgo (~91 y cayendo). Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "8 a 44,00; 43,78 (−5,6%): cerró <44,20, alerta de ruptura fallida (no invalida: <36). Stop 38,12. Decide la revisión de hoy; Oracle 8/12, Broadcom 9/12, Micron 17/12."
+      "thesis": "Ruptura fallida (cierre 43,78 <44,20) pero la tesis de DRAM no está rota: se mantiene con stop 38,12. Pruebas: Oracle 8/12, Broadcom 9/12, Micron 17/12."
     }
   },
-  "headline": "La venta de IA (OpenAI −20% vs meta, Nvidia −7,9%) tapó el empleo débil: QQQ −2,6%, BTC ~48.100 (−10%) y SOL a 4,5% de su stop; GLD +1,2% e YPF +2,4% con riesgo país 923. Hoy la revisión semanal decide PENG, ETH/SOL y XERS.",
+  "headline": "Semana −1,7% vs SPY −0,1%: la cripto (BTC −19,6%) explica todo el golpe y el oro (+4,7%) lo amortiguó. SOL tiene la tesis rota y se vende el lunes; QQQ baja a convicción Baja; XERS entra solo en retroceso a 18,50. Antes del FOMC del 9/12, sin compras a mercado.",
   "news": [
     {
       "title": "OpenAI facturaría ~20% menos que su meta y arrastra a todo el sector de IA",
@@ -414,7 +414,7 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Si base o paloma y QQQ cierra el 10/12 >640, la revisión del 11/12 programa la 2ª unidad de QQQ. Si halcón y QQQ cae >3%, se espera al CPI. IWM solo con paloma y cierre >280.",
+      "plan": "2ª unidad de QQQ solo si base/paloma, QQQ >640 el 10/12 y Broadcom no decepciona. Halcón: sin compras hasta el CPI. XERS 18,50 queda activa. SOL se vende el 7/12, antes del evento. Stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -547,42 +547,61 @@
       "event": "EE.UU.-China: vence la tregua comercial; audiencias 301 desde 25/1",
       "impact": "Alto",
       "assets": "QQQ, IWM, SPY, EEM, BTC",
-      "scenario": "Provisorio: prórroga o negociación 50%",
-      "plan": "A definir.",
+      "scenario": "Tregua extendida o negociación visible (50%)",
+      "plan": "EEM sin orden hasta el resultado; sin compras de QQQ ni emergentes esa semana si no hay acuerdo.",
       "status": "Próximo",
       "scenarios": [
         {
-          "label": "Prórroga/negociación (bueno)",
+          "label": "Tregua/negociación (bueno)",
           "prob": 0.5,
           "tone": "bueno"
         },
         {
-          "label": "Sin cambios (neutro)",
-          "prob": 0.25,
-          "tone": "neutro"
+          "label": "Avanzan aranceles (malo)",
+          "prob": 0.35,
+          "tone": "malo"
         },
         {
           "label": "Escalada (malo)",
-          "prob": 0.25,
+          "prob": 0.15,
           "tone": "malo"
         }
       ]
     }
   ],
-  "planned_orders": [],
+  "planned_orders": [
+    {
+      "date": "2026-12-07",
+      "asset": "SOL/USD",
+      "profile": "Agresivo",
+      "side": "Venta",
+      "type": "Mercado (cripto; antes cancelar el stop-limit)",
+      "qty": 5.647819792,
+      "limit": null
+    },
+    {
+      "date": "2026-12-07",
+      "asset": "XERS",
+      "profile": "Agresivo",
+      "side": "Compra",
+      "type": "Limitada GTC (hasta 11/12)",
+      "qty": 20,
+      "limit": 18.5
+    }
+  ],
   "watchlist": [
     {
       "asset": "XERS",
       "name": "Xeris Biopharma",
-      "trigger": "Pullback a USD 15-15,50 o cierre >17,30 con volumen",
+      "trigger": "Cierre >17,30 con volumen >3M (cumplido 1/12); compra en retroceso a 18,50",
       "status": "Observando",
       "levels": {
         "trigger": 17.3,
         "zone": [
-          15.0,
-          15.5
+          18.3,
+          18.6
         ],
-        "target": 19.5
+        "target": 21.0
       },
       "conditions": [
         {
@@ -594,12 +613,12 @@
           "met": true
         },
         {
-          "text": "o baja a 15–15,50",
+          "text": "retroceso a 18,50",
           "met": false
         }
       ],
-      "state": "esperando",
-      "note": "Cerró 18,92 (+2,4%) el 4/12, mínimo 18,49: la limitada 17,35 sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
+      "state": "activado",
+      "note": "Revisión 4/12: limitada 17,35 cancelada; nueva limitada 20 a 18,50 GTC desde el 7/12 hasta el 11/12. Predicción P-007 (objetivo 21)."
     },
     {
       "asset": "FSLR",
@@ -629,29 +648,7 @@
           "met": false
         }
       ],
-      "note": "Arancel 232 en vigor (sin postergación conocida). FSLR 149,62 (−2,4%) el 4/12 con la venta de tecnología: lejos de 160 y arriba de 142. Invalida: cierre <136,70."
-    },
-    {
-      "asset": "AMBA",
-      "name": "Ambarella",
-      "trigger": "Anuncio oficial de NXP o cierre sostenido >61",
-      "status": "Descartada",
-      "levels": {
-        "trigger": 61.0,
-        "target": 70.0
-      },
-      "conditions": [
-        {
-          "text": "Anuncio oficial de NXP",
-          "met": false
-        },
-        {
-          "text": "o cierre sostenido > 61",
-          "met": false
-        }
-      ],
-      "note": "Descartada tras el balance (35,29 el 27/11). Sale de la lista en la revisión del 4/12.",
-      "state": "descartada"
+      "note": "Revisión 4/12: 149,62, sin gatillo (lejos de 160 y arriba de 142). Arancel 232 vigente. Invalida cierre <136,70."
     }
   ],
   "predictions": {
