@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T11:24:47Z",
-  "updated_by": "Pre-apertura 4/12",
+  "updated_at": "2026-12-04T21:50:52Z",
+  "updated_by": "Cierre 4/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -41,66 +41,66 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "SPY ~734,7 en la indicación (−0,6%), +2,0% desde la entrada; futuros S&P −0,8/−1,2% por la venta de IA. Trailing 8% (stop 682,01). Riesgos: empleo hoy 10:30, Fed 9/12."
+      "thesis": "728,16 (−1,5%) con la venta de IA, +1,1% desde la entrada. Empleo débil bajó tasas. Trailing 8% (stop 682,01). Próximo: Fed 9/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Oro −2,3% (3.645) con el dólar en máximo de 21 meses: GLD ~334,4 (−2,5%), +1,0% desde la entrada. Stop 317,85 a ~5%. Un empleo fuerte es el riesgo."
+      "thesis": "346,93 (+1,2%), +4,7% desde la entrada: refugio con tasas en baja tras el empleo. Alpaca subió el stop a 319,41. P-005 ya pasó su objetivo (345)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "QQQ ~660 (−1,8%) por el informe de OpenAI: toca el invalidador 'retorno de la inversión en IA'. +0,9% desde la entrada; stop 594,41 (~10%). 2ª unidad solo después de la Fed."
+      "thesis": "654,57 (−2,6%) por OpenAI y Nvidia −7,9%: roza el invalidador 'retorno de la IA'. +0,1% desde la entrada; stop 594,41 (−9%). 2ª unidad solo después de la Fed."
     },
     "ETH/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Ethereum",
       "conviction": "Baja",
-      "thesis": "~1.564 (−2,9%), −6,8% desde la entrada; BTC ~51.200 sigue debajo de 54.000. Stop 1.364 a −13%. La revisión de hoy evalúa salir antes del stop."
+      "thesis": "1.511 (−7,4%), −10% desde la entrada; BTC ~48.100 (−10%, mínimo desde 2024). Stop 1.364 a −9,7%. La revisión de hoy evalúa salir antes del stop."
     },
     "SOL/USD": {
       "profile": "Agresivo",
       "market": "Cripto",
       "name": "Solana",
       "conviction": "Baja",
-      "thesis": "~66,7 (−2,8%), −3,7% desde la entrada; sector débil (BTC ~51.200). Stop 58,52 a −12%. La revisión de hoy evalúa salir antes del stop."
+      "thesis": "61,28 (−10,1%), −11,5% desde la entrada. Stop 58,52 a solo −4,5%: probable que se ejecute si sigue la caída. Decide la revisión de hoy."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Baja",
-      "thesis": "18,485 al cierre: la limitada 17,35 (retesteo) sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
+      "thesis": "18,92 (+2,4%): la limitada 17,35 (retesteo) sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "11 a 34,65; ~32,3 (−6,9% desde la entrada). Riesgo país abrió 1.030 y cerró 979; Brent 90,9 (−2,2%). P-010 vence hoy (necesita ≥33,19). Invalida cierre <30,70; stop 27,80."
+      "thesis": "11 a 34,65; 33,25 (+2,4%), −4,0% desde la entrada. Riesgo país cerró 923 (−61). P-010 acertó por 6 centavos. Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "4 a 53,00 (medio tamaño); 50,95 (−3,9%), debajo de 52 con Brent 90,9. Invalida cierre <48; stop 43,16."
+      "thesis": "4 a 53,00; 50,23 (−1,4%), −5,2%, mínimo 48,89 con Brent ~91. Invalida cierre <48 (cerca); stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "8 a 44,00; ~43,6 en la indicación (−6%) con Micron −3,6% por la venta de IA. Alerta si cierra <44,20 (ruptura fallida). Stop 38,12; Broadcom 9/12, Micron 17/12."
+      "thesis": "8 a 44,00; 43,78 (−5,6%): cerró <44,20, alerta de ruptura fallida (no invalida: <36). Stop 38,12. Decide la revisión de hoy; Oracle 8/12, Broadcom 9/12, Micron 17/12."
     }
   },
-  "headline": "Venta global de IA por un informe del WSJ (ingresos de OpenAI ~20% debajo de su meta): futuros Nasdaq −1,9/−2,4%, oro −2,3% por el dólar; a las 10:30 el empleo (+86-93k esperado) define el tono antes de la Fed. Confianza media.",
+  "headline": "La venta de IA (OpenAI −20% vs meta, Nvidia −7,9%) tapó el empleo débil: QQQ −2,6%, BTC ~48.100 (−10%) y SOL a 4,5% de su stop; GLD +1,2% e YPF +2,4% con riesgo país 923. Hoy la revisión semanal decide PENG, ETH/SOL y XERS.",
   "news": [
     {
       "title": "OpenAI facturaría ~20% menos que su meta y arrastra a todo el sector de IA",
@@ -312,7 +312,7 @@
       "event": "Entran en vigor los aranceles 232 al polisilicio (15% + precio mínimo)",
       "impact": "Medio",
       "assets": "FSLR (candidata)",
-      "scenario": "Entra sin cambios: 75% (sin noticias de postergación al 4/12)",
+      "scenario": "En vigor sin cambios conocidos; FSLR 149,62 (−2,4%) arrastrada por tecnología, sin gatillo",
       "scenarios": [
         {
           "label": "Sin cambios (bueno)",
@@ -330,8 +330,8 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Gatillo FSLR: cierre >160 con volumen >3,5M o pullback 138-142 que aguante. Si se posterga, no entrar.",
-      "status": "Próximo"
+      "plan": "Sin entrada: falta cierre >160 con >3,5M o pullback 138-142.",
+      "status": "Resuelto"
     },
     {
       "id": "C-006",
@@ -340,7 +340,7 @@
       "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%); ADP 76k débil, pero ISM servicios 55,8 fuerte",
       "impact": "Alto",
       "assets": "QQQ, IWM, SPY, GLD, BIL, BTC",
-      "scenario": "En línea (50-150k, desempleo 4,1%): 50%. Consenso +86-93k; mercado ya en modo aversión por la IA",
+      "scenario": "Mixto: nóminas −6k (vs +80/90k) y revisiones −78k, pero desempleo 4,0%. 10 años −10 pb; igual QQQ −2,6% por la venta de IA, IWM −0,3%",
       "scenarios": [
         {
           "label": "Fuerte, más subas (malo)",
@@ -358,7 +358,35 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Sin compras atadas al dato. QQQ ya viene −1,8%: una caída >2% hoy no cambia nada (stop ~10% abajo); no comprar la caída antes de la Fed. Si débil e IWM cierra >280: la revisión deja 1 IWM para después del FOMC (si no es halcón).",
+      "plan": "Cumplido: sin compras; QQQ cayó >2% y se mantiene la espera a la Fed. IWM no llegó a 280: no se prepara entrada.",
+      "status": "Resuelto"
+    },
+    {
+      "id": "C-021",
+      "date": "2026-12-08",
+      "time": "Después del cierre",
+      "event": "Oracle: balance 2T FY27 (fecha a confirmar; ORCL −8,5% el 4/12 por dudas sobre OpenAI)",
+      "impact": "Medio",
+      "assets": "QQQ, PENG",
+      "scenario": "A completar en la planificación del domingo",
+      "scenarios": [
+        {
+          "label": "Tranquiliza (bueno)",
+          "prob": 0.35,
+          "tone": "bueno"
+        },
+        {
+          "label": "En línea (neutro)",
+          "prob": 0.4,
+          "tone": "neutro"
+        },
+        {
+          "label": "Decepciona (malo)",
+          "prob": 0.25,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Sin posición directa. Si decepciona y QQQ cae >2% el 9/12: no agregar QQQ. Stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -571,7 +599,7 @@
         }
       ],
       "state": "esperando",
-      "note": "Cerró 18,485 el 3/12: la limitada 17,35 sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
+      "note": "Cerró 18,92 (+2,4%) el 4/12, mínimo 18,49: la limitada 17,35 sigue sin tocarse. La revisión de hoy decide reemplazarla o cancelarla."
     },
     {
       "asset": "FSLR",
@@ -601,7 +629,7 @@
           "met": false
         }
       ],
-      "note": "Arancel 232 en vigor desde hoy (sin noticias de postergación). FSLR 153,27 al cierre del 3/12: falta cierre >160 con >3,5M. Invalida: cierre <136,70."
+      "note": "Arancel 232 en vigor (sin postergación conocida). FSLR 149,62 (−2,4%) el 4/12 con la venta de tecnología: lejos de 160 y arriba de 142. Invalida: cierre <136,70."
     },
     {
       "asset": "AMBA",
@@ -710,15 +738,6 @@
         "probability": 0.5
       },
       {
-        "id": "P-010",
-        "asset": "YPF",
-        "direction": "Sube",
-        "entry": 31.88,
-        "target": 34.5,
-        "due": "2026-12-04",
-        "probability": 0.45
-      },
-      {
         "id": "P-011",
         "asset": "PENG",
         "direction": "Sube",
@@ -773,9 +792,9 @@
         "probability": 0.4
       }
     ],
-    "closed": 0,
-    "hits": 0,
-    "brier": null
+    "closed": 1,
+    "hits": 1,
+    "brier": 0.3025
   },
   "phase1": "Fase 1 (simulada en planilla, 17 al 24/11): cartera -3,31% · S&P 500 -2,39% · BTC -8,04%",
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
@@ -1032,7 +1051,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (fuentes no accesibles desde la tarea; el de cripto se lee en vivo). Hoy domina la aversión: venta de IA (Nasdaq −2%), oro −2% y BTC ~51.200. Ningún stop está a menos de 5%; el más cercano es GLD."
+    "note": "Índices sin actualizar (fuentes no accesibles desde la tarea; el de cripto se lee en vivo). Aversión fuerte en IA y cripto: SOL está a 4,5% de su stop y ETH a 9,7%; el resto de los stops está a más de 9%."
   },
   "news_date": "2026-12-04"
 }
