@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T22:26:08Z",
-  "updated_by": "Revisión semanal 4/12",
+  "updated_at": "2026-12-06T21:49:05Z",
+  "updated_by": "Planificación 6/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -23,9 +23,9 @@
     },
     "Agresivo": {
       "allocated": 2500,
-      "cash": 672.12,
+      "cash": 1398.92,
       "stop_pct": 20,
-      "realized": 0
+      "realized": -153.73
     }
   },
   "assets": {
@@ -41,66 +41,52 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "Semana −0,1%, +1,1% desde la entrada. Ganancias y amplitud en camino; tasas en riesgo pero aliviando tras el empleo débil. Trailing 8% (stop 682,01). Prueba: Fed 9/12 y CPI 10/12."
+      "thesis": "+1,1% desde la entrada. Ganancias y amplitud en camino; tasas en riesgo. Semana: Fed 9/12 (dots 2027) y CPI 10/12. Trailing 8% (stop 682,01)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "Mejor activo: +4,7% desde la entrada (346,93), P-005 ya arriba de 345. Cubre geopolítica e inflación; el riesgo es un FOMC halcón con dólar fuerte. Stop 319,41."
+      "thesis": "+4,7% desde la entrada (346,93), P-005 arriba de 345. Riesgo de la semana: un FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "Baja de Media a Baja: OpenAI ~20% debajo de su meta pega en el pilar 'gasto en IA' (dato de demanda). +0,1% desde la entrada, stop 594,41. 2ª unidad solo con Fed no halcón y Broadcom sin decepción."
-    },
-    "ETH/USD": {
-      "profile": "Agresivo",
-      "market": "Cripto",
-      "name": "Ethereum",
-      "conviction": "Baja",
-      "thesis": "En riesgo, no rota: cae la mitad que BTC (−10% vs −19,6% en la semana). Se queda solo con el stop 1.364 (a −9%). Si BTC no recupera 54.000, se reevalúa el 11/12."
-    },
-    "SOL/USD": {
-      "profile": "Agresivo",
-      "market": "Cripto",
-      "name": "Solana",
-      "conviction": "Baja",
-      "thesis": "TESIS ROTA: se cumplió su invalidador 'caída del sector cripto' (−15,8% en la semana). Venta a mercado programada para el lunes 7/12, salvo que salte antes el stop 58,52."
+      "thesis": "Convicción Baja: OpenAI ~20% debajo de su meta pega en 'gasto en IA'. Semana de prueba: Broadcom y Fed el 9/12, CPI 10/12, Oracle ~14/12. 2ª unidad solo si los tres salen bien. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "Máximo de 52 semanas (18,92) y sube contra la venta de IA. Se canceló la limitada 17,35; nueva limitada 20 a 18,50 (retroceso) desde el 7/12 hasta el 11/12. Invalida cierre <15."
+      "thesis": "Máximo de 52 semanas (18,92). Limitada 20 a 18,50 GTC desde el lunes 7/12 hasta el 11/12; entra solo en retroceso. Invalida cierre <15."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−4,0% desde la entrada. Riesgo país 923 (todos los cierres <1.000) en camino; Brent ~91 con menos margen. Invalida cierre <30,70; stop 27,80."
+      "thesis": "−4,0% desde la entrada. Riesgo país 923 en camino; Brent ~91. Próximo: INDEC IPC 15/12 (REM 1,8%). Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−5,2% desde la entrada, mínimo 48,89 a 4% del invalidador (cierre <48). Brent en riesgo (~91 y cayendo). Stop 43,16."
+      "thesis": "−5,2% desde la entrada, a 4% del invalidador (cierre <48). Brent en riesgo (alerta: 2 días <85). IPC 15/12. Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "Ruptura fallida (cierre 43,78 <44,20) pero la tesis de DRAM no está rota: se mantiene con stop 38,12. Pruebas: Oracle 8/12, Broadcom 9/12, Micron 17/12."
+      "thesis": "Ruptura fallida pero tesis de DRAM no rota. Alerta: DDR5 spot −21% en noviembre. Micron 17/12 decide (si habla de normalización, se vende). Stop 38,12."
     }
   },
-  "headline": "Semana −1,7% vs SPY −0,1%: la cripto (BTC −19,6%) explica todo el golpe y el oro (+4,7%) lo amortiguó. SOL tiene la tesis rota y se vende el lunes; QQQ baja a convicción Baja; XERS entra solo en retroceso a 18,50. Antes del FOMC del 9/12, sin compras a mercado.",
+  "headline": "Semana binaria: Fed (9/12, 16:00) y Broadcom esa misma noche, CPI el 10/12. QQQ y PENG son lo más expuesto; no hay compras a mercado antes de la Fed. Cuatro candidatas nuevas (AVAV, LULU, RIVN, IAG) se miden con los cierres desde el 10/12.",
   "news": [
     {
       "title": "OpenAI facturaría ~20% menos que su meta y arrastra a todo el sector de IA",
@@ -138,209 +124,13 @@
   ],
   "catalysts": [
     {
-      "id": "C-005",
-      "date": "2026-12-01",
-      "time": "A confirmar",
-      "event": "Xeris (XERS) en Piper Sandler (participación 2026 a confirmar)",
-      "impact": "Medio",
-      "assets": "XERS (limitada 17,35)",
-      "scenario": "No presentó (sin comunicado), pero XERS +4% a 18,66 con 3,8M: no tocó 17,35",
-      "scenarios": [
-        {
-          "label": "Positivo (bueno)",
-          "prob": 0.35,
-          "tone": "bueno"
-        },
-        {
-          "label": "Neutro (neutro)",
-          "prob": 0.5,
-          "tone": "neutro"
-        },
-        {
-          "label": "Negativo (malo)",
-          "prob": 0.15,
-          "tone": "malo"
-        }
-      ],
-      "plan": "Limitada 17,35 sigue hasta el 4/12; la revisión decide reemplazarla o cancelarla.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-011",
-      "date": "2026-12-01",
-      "time": "12:00",
-      "event": "ISM manufacturero (54,9 esperado, previo 55,5) y JOLTS (7,33M); ISM servicios el 3/12",
-      "impact": "Medio",
-      "assets": "SPY, QQQ, IWM, GLD, BTC",
-      "scenario": "ISM 55,4 (vs 54,9) y JOLTS 7,7M (vs ~7,4M): levemente fuerte; 10 años 5,05%, S&P igual +0,8%",
-      "scenarios": [
-        {
-          "label": "Fuerte, más tasas (malo)",
-          "prob": 0.25,
-          "tone": "malo"
-        },
-        {
-          "label": "En línea (neutro)",
-          "prob": 0.55,
-          "tone": "neutro"
-        },
-        {
-          "label": "Débil, alivio (bueno)",
-          "prob": 0.2,
-          "tone": "bueno"
-        }
-      ],
-      "plan": "No hacer nada: solo ajusta los escenarios del empleo.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-012",
-      "date": "2026-12-01",
-      "time": "18:05",
-      "event": "Marvell: balance 3T (ingresos USD 3,15B y BPA 1,10 esperados; opciones ±11-16%)",
-      "impact": "Medio",
-      "assets": "QQQ, PENG",
-      "scenario": "Guía 4T USD 3.900M vs 3.750M y BPA 1,47 vs 1,37, pero MRVL −4,3% after-hours tras +6% en el día",
-      "scenarios": [
-        {
-          "label": "Supera (bueno)",
-          "prob": 0.45,
-          "tone": "bueno"
-        },
-        {
-          "label": "En línea (neutro)",
-          "prob": 0.35,
-          "tone": "neutro"
-        },
-        {
-          "label": "Decepciona (malo)",
-          "prob": 0.2,
-          "tone": "malo"
-        }
-      ],
-      "plan": "PENG activó su gatillo (cierre 44,96 con 2,65M): limitada 8 a 45,18 para el 2/12.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-018",
-      "date": "2026-12-02",
-      "time": "18:05",
-      "event": "Salesforce (BPA est. 3,45) y Snowflake: balances; semis digieren el −8% pre-market de Marvell",
-      "impact": "Medio",
-      "assets": "QQQ, PENG",
-      "scenario": "Absorbieron (35%): MRVL de −8% a +0,1%, PENG 45,18 (+0,5%), QQQ −0,6%. Después del cierre: CRM −10% (guía 4T baja), SNOW +8%",
-      "scenarios": [
-        {
-          "label": "Toma de ganancias (malo)",
-          "prob": 0.55,
-          "tone": "malo"
-        },
-        {
-          "label": "Absorben (neutro)",
-          "prob": 0.35,
-          "tone": "neutro"
-        },
-        {
-          "label": "Rebote extendido (bueno)",
-          "prob": 0.1,
-          "tone": "bueno"
-        }
-      ],
-      "plan": "Cumplido: PENG entró a 44,00 (gap bajista, mejor que el límite 45,21) y cerró >44,20; QQQ no cayó >2%. Stops sin cambios.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-013",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "event": "Jensen Huang (Nvidia) en audiencia pública del Senado (Bancario); según legisladores admitió a puertas cerradas desvíos de chips a China",
-      "impact": "Medio",
-      "assets": "QQQ, PENG",
-      "scenario": "Preguntas duras (38%): Huang admitió contrabando de chips y 'debí ser más cuidadoso'; NVDA llegó a −3% y cerró −0,9%, QQQ +0,9%",
-      "scenarios": [
-        {
-          "label": "Sin novedades (neutro)",
-          "prob": 0.5,
-          "tone": "neutro"
-        },
-        {
-          "label": "Preguntas duras (malo)",
-          "prob": 0.38,
-          "tone": "malo"
-        },
-        {
-          "label": "Revelación negativa (malo)",
-          "prob": 0.12,
-          "tone": "malo"
-        }
-      ],
-      "plan": "Cumplido: no hacer nada (NVDA no cayó >5%). Stops sin cambios.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-020",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "event": "ISM servicios de noviembre (54,7 esperado, previo 54,5); pedidos por desempleo 10:30",
-      "impact": "Medio",
-      "assets": "SPY, QQQ, IWM, GLD, BIL, BTC",
-      "scenario": "ISM servicios 55,8 (vs 54,7), máximo desde febrero; precios pagados 68,5 (vs 73). En línea con el rango base: sin efecto en tasas (10 años 5,08%)",
-      "scenarios": [
-        {
-          "label": "Fuerte, más tasas (malo)",
-          "prob": 0.25,
-          "tone": "malo"
-        },
-        {
-          "label": "En línea (neutro)",
-          "prob": 0.55,
-          "tone": "neutro"
-        },
-        {
-          "label": "Débil, alivio (bueno)",
-          "prob": 0.2,
-          "tone": "bueno"
-        }
-      ],
-      "plan": "Cumplido: no hacer nada. Sube algo el riesgo de un empleo 'fuerte' mañana.",
-      "status": "Resuelto"
-    },
-    {
-      "id": "C-014",
-      "date": "2026-12-04",
-      "time": "02:01",
-      "event": "Entran en vigor los aranceles 232 al polisilicio (15% + precio mínimo)",
-      "impact": "Medio",
-      "assets": "FSLR (candidata)",
-      "scenario": "En vigor sin cambios conocidos; FSLR 149,62 (−2,4%) arrastrada por tecnología, sin gatillo",
-      "scenarios": [
-        {
-          "label": "Sin cambios (bueno)",
-          "prob": 0.75,
-          "tone": "bueno"
-        },
-        {
-          "label": "Se posterga (malo)",
-          "prob": 0.2,
-          "tone": "malo"
-        },
-        {
-          "label": "Se amplía (bueno)",
-          "prob": 0.05,
-          "tone": "bueno"
-        }
-      ],
-      "plan": "Sin entrada: falta cierre >160 con >3,5M o pullback 138-142.",
-      "status": "Resuelto"
-    },
-    {
       "id": "C-006",
       "date": "2026-12-04",
       "time": "10:30",
-      "event": "Empleo de noviembre (+90k, desempleo 4,1%, salarios +0,3%); ADP 76k débil, pero ISM servicios 55,8 fuerte",
+      "event": "Empleo de noviembre",
       "impact": "Alto",
-      "assets": "QQQ, IWM, SPY, GLD, BIL, BTC",
-      "scenario": "Mixto: nóminas −6k (vs +80/90k) y revisiones −78k, pero desempleo 4,0%. 10 años −10 pb; igual QQQ −2,6% por la venta de IA, IWM −0,3%",
+      "assets": "QQQ, IWM, SPY, GLD, BIL",
+      "scenario": "Mixto: nóminas −6k pero desempleo 4,0%; 10 años −10 pb; QQQ −2,6% por la venta de IA",
       "scenarios": [
         {
           "label": "Fuerte, más subas (malo)",
@@ -358,20 +148,60 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Cumplido: sin compras; QQQ cayó >2% y se mantiene la espera a la Fed. IWM no llegó a 280: no se prepara entrada.",
+      "plan": "Cumplido: sin compras antes de la Fed.",
       "status": "Resuelto"
     },
     {
-      "id": "C-021",
+      "id": "C-028",
+      "date": "2026-12-07",
+      "time": "Toda la semana",
+      "event": "Cripto: salidas récord de ETF de BTC (−1.800M en la semana); BTC ~46.600",
+      "impact": "Bajo",
+      "assets": "BTC (sin posición)",
+      "scenario": "—",
+      "scenarios": [],
+      "plan": "Sin reentrada hasta 2 cierres semanales al alza y flujos de ETF positivos.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-022",
       "date": "2026-12-08",
-      "time": "Después del cierre",
-      "event": "Oracle: balance 2T FY27 (fecha a confirmar; ORCL −8,5% el 4/12 por dudas sobre OpenAI)",
+      "time": "18:05",
+      "event": "AeroVironment: balance 2T FY27 (BPA 0,46, ingresos 504,7M; guía FY27 2.125-2.225M)",
       "impact": "Medio",
-      "assets": "QQQ, PENG",
-      "scenario": "A completar en la planificación del domingo",
+      "assets": "AVAV (candidata)",
+      "scenario": "Supera y reafirma guía 40% (rebote +10-15%)",
       "scenarios": [
         {
-          "label": "Tranquiliza (bueno)",
+          "label": "Supera (bueno)",
+          "prob": 0.4,
+          "tone": "bueno"
+        },
+        {
+          "label": "En línea (neutro)",
+          "prob": 0.35,
+          "tone": "neutro"
+        },
+        {
+          "label": "Recorta guía (malo)",
+          "prob": 0.25,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Sin posición. Gatillo: cierre >112 el 9 o 10/12 con volumen ≥1,5x y guía mantenida → limitada 3 acciones en la revisión del 11/12. Si recorta guía o cierra <85: descartada.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-024",
+      "date": "2026-12-08",
+      "time": "18:05",
+      "event": "Lululemon: balance 3T, primero de la nueva CEO (BPA 0,98, ingresos 2.310M)",
+      "impact": "Medio",
+      "assets": "LULU (candidata)",
+      "scenario": "En línea 40% (±5%)",
+      "scenarios": [
+        {
+          "label": "Supera y sostiene guía (bueno)",
           "prob": 0.35,
           "tone": "bueno"
         },
@@ -381,54 +211,54 @@
           "tone": "neutro"
         },
         {
-          "label": "Decepciona (malo)",
+          "label": "Cuarto recorte (malo)",
           "prob": 0.25,
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición directa. Si decepciona y QQQ cae >2% el 9/12: no agregar QQQ. Stops sin cambios.",
+      "plan": "Sin posición. Gatillo: cierre >110 con guía anual mantenida o subida → limitada 3 acciones en la revisión del 11/12. Si recorta o cierra <90: descartada.",
       "status": "Próximo"
     },
     {
       "id": "C-007",
       "date": "2026-12-09",
       "time": "16:00",
-      "event": "Fed: decisión de tasas y proyecciones (suba de 25 pb esperada)",
+      "event": "Fed: decisión, dots y conferencia de Warsh 16:30 (suba de 25 pb a 4,00-4,25% al 92-97%)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "Sube 25 pb con guía 'dependiente de datos': 50%",
+      "scenario": "Base 50%: 25 pb y dots con 1-2 subas más en 2027 → ±1%",
       "scenarios": [
         {
-          "label": "Halcón (malo)",
-          "prob": 0.35,
-          "tone": "malo"
-        },
-        {
-          "label": "Base: sube 25 (neutro)",
+          "label": "Base (neutro)",
           "prob": 0.5,
           "tone": "neutro"
         },
         {
-          "label": "Paloma: pausa (bueno)",
-          "prob": 0.15,
+          "label": "Halcón (malo)",
+          "prob": 0.32,
+          "tone": "malo"
+        },
+        {
+          "label": "Paloma (bueno)",
+          "prob": 0.18,
           "tone": "bueno"
         }
       ],
-      "plan": "2ª unidad de QQQ solo si base/paloma, QQQ >640 el 10/12 y Broadcom no decepciona. Halcón: sin compras hasta el CPI. XERS 18,50 queda activa. SOL se vende el 7/12, antes del evento. Stops sin cambios.",
+      "plan": "Nada antes del anuncio. Base/paloma + QQQ >640 el 10/12 + Broadcom sin decepción → 2ª unidad de QQQ en la revisión del 11/12. Halcón y QQQ −3%: sin 2ª unidad hasta enero. IWM solo con paloma y cierre >280. Stops sin cambios.",
       "status": "Próximo"
     },
     {
       "id": "C-015",
       "date": "2026-12-09",
-      "time": "Después del cierre",
-      "event": "Broadcom: balance 4T (confirmado 9/12, mismo día que la Fed)",
+      "time": "18:05",
+      "event": "Broadcom: balance 4T (BPA 3,82, ingresos 34,86B, IA ~21,7B, margen ~73%)",
       "impact": "Medio",
       "assets": "QQQ, PENG",
-      "scenario": "Supera con guía de IA arriba: 50%",
+      "scenario": "Supera con guía de IA fuerte 45% (AVGO +5-10%)",
       "scenarios": [
         {
           "label": "Supera (bueno)",
-          "prob": 0.5,
+          "prob": 0.45,
           "tone": "bueno"
         },
         {
@@ -438,121 +268,232 @@
         },
         {
           "label": "Decepciona (malo)",
-          "prob": 0.15,
+          "prob": 0.2,
           "tone": "malo"
         }
       ],
-      "plan": "Si decepciona y QQQ cae >2% el 10-11/12, se pospone la 2ª unidad de QQQ.",
+      "plan": "Si decepciona y QQQ cae >2% el 10/12: posponer la 2ª unidad de QQQ. PENG se queda con su stop salvo cierre <36.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-023",
+      "date": "2026-12-09",
+      "time": "15:00",
+      "event": "Rivian: Autonomy & AI Day (livestream; hora no confirmada por Rivian)",
+      "impact": "Medio",
+      "assets": "RIVN (candidata)",
+      "scenario": "Sin novedades concretas 45% (vender con la noticia, −3/−6%)",
+      "scenarios": [
+        {
+          "label": "Producto con fechas (bueno)",
+          "prob": 0.35,
+          "tone": "bueno"
+        },
+        {
+          "label": "Sin novedades (malo)",
+          "prob": 0.45,
+          "tone": "malo"
+        },
+        {
+          "label": "Decepción (malo)",
+          "prob": 0.2,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Sin posición. Gatillo: cierre >13,00 con volumen ≥1,5x → limitada 28 acciones. Si cierra <10,28: descartada.",
       "status": "Próximo"
     },
     {
       "id": "C-008",
       "date": "2026-12-10",
       "time": "10:30",
-      "event": "Inflación CPI de noviembre (consenso a confirmar)",
+      "event": "CPI de noviembre (nowcast Cleveland: general −0,06%, núcleo +0,21% m/m; 3,7% i.a.)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "Núcleo 0,3% en línea: 50%",
+      "scenario": "En línea 45% (núcleo 0,2-0,3%): neutro",
       "scenarios": [
         {
-          "label": "Caliente (malo)",
+          "label": "En línea (neutro)",
+          "prob": 0.45,
+          "tone": "neutro"
+        },
+        {
+          "label": "Frío, alivio (bueno)",
           "prob": 0.3,
+          "tone": "bueno"
+        },
+        {
+          "label": "Caliente (malo)",
+          "prob": 0.25,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Caliente y QQQ −2%: 2ª unidad de QQQ pasa al 18/12. En línea o frío (con Fed no halcón): la revisión del 11/12 la confirma. Stops sin cambios.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-027",
+      "date": "2026-12-11",
+      "time": "Fin del día",
+      "event": "Vence el financiamiento del gobierno de EE.UU. (~16% de cierre)",
+      "impact": "Bajo",
+      "assets": "SPY, QQQ, BIL",
+      "scenario": "—",
+      "scenarios": [],
+      "plan": "No hacer nada; si cierra, pueden demorarse datos.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-021",
+      "date": "2026-12-14",
+      "time": "Después del cierre (a confirmar)",
+      "event": "Oracle: balance 2T FY27 (fecha sin confirmar; CDS récord ~385 pb, ORCL −9,5% el 4/12)",
+      "impact": "Medio",
+      "assets": "QQQ, PENG",
+      "scenario": "En línea 40% (ORCL ±6%)",
+      "scenarios": [
+        {
+          "label": "Tranquiliza (bueno)",
+          "prob": 0.3,
+          "tone": "bueno"
+        },
+        {
+          "label": "En línea (neutro)",
+          "prob": 0.4,
+          "tone": "neutro"
+        },
+        {
+          "label": "Decepciona (malo)",
+          "prob": 0.3,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Si decepciona y QQQ cae >2%: no agregar QQQ esa semana; si recorta capex, revisar 'gasto en IA' (QQQ) y PENG. Stops sin cambios.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-025",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "event": "PPI (15/12) y ventas minoristas (16/12) de noviembre (hora y consenso a confirmar)",
+      "impact": "Medio",
+      "assets": "SPY, QQQ, IWM, GLD",
+      "scenario": "En línea 55%: sin efecto",
+      "scenarios": [
+        {
+          "label": "Fuerte (malo)",
+          "prob": 0.25,
           "tone": "malo"
         },
         {
           "label": "En línea (neutro)",
-          "prob": 0.5,
+          "prob": 0.55,
           "tone": "neutro"
         },
         {
-          "label": "Frío (bueno)",
+          "label": "Débil, alivio (bueno)",
           "prob": 0.2,
           "tone": "bueno"
         }
       ],
-      "plan": "Si caliente y QQQ cae >2%, la 2ª unidad de QQQ pasa al 18/12. Si en línea o frío, se confirma el 11/12.",
+      "plan": "No hacer nada: calibra la Fed de enero.",
       "status": "Próximo"
     },
     {
       "id": "C-016",
       "date": "2026-12-15",
       "time": "16:00",
-      "event": "Argentina: inflación de noviembre (INDEC; hora a confirmar)",
+      "event": "Argentina: INDEC publica la inflación de noviembre (REM 1,8%; octubre 2,2%)",
       "impact": "Medio",
-      "assets": "ARGT, YPF, VIST",
-      "scenario": "En línea o menor: 50%",
+      "assets": "YPF, VIST, ARGT",
+      "scenario": "En línea o menor (≤1,9%) 50%",
       "scenarios": [
         {
-          "label": "En línea (bueno)",
+          "label": "≤1,9% (bueno)",
           "prob": 0.5,
           "tone": "bueno"
         },
         {
-          "label": "Acelera (malo)",
+          "label": "2,0-2,2% (neutro)",
           "prob": 0.35,
+          "tone": "neutro"
+        },
+        {
+          "label": ">2,2% (malo)",
+          "prob": 0.15,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Si >2,2% y riesgo país >1.000: sin ARGT y alerta en YPF/VIST. Si ≤1,9% y riesgo país <1.000: sin acción.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-026",
+      "date": "2026-12-17",
+      "time": "09:00",
+      "event": "BoE y BCE (17/12); Banco de Japón 18/12 (suba esperada a 1,5%)",
+      "impact": "Medio",
+      "assets": "GLD, QQQ, EEM",
+      "scenario": "BoJ sube como se espera 60%: efecto acotado",
+      "scenarios": [
+        {
+          "label": "BoJ en línea (neutro)",
+          "prob": 0.6,
+          "tone": "neutro"
+        },
+        {
+          "label": "BoJ duro, yen +2% (malo)",
+          "prob": 0.2,
           "tone": "malo"
         },
         {
-          "label": "Baja fuerte (bueno)",
-          "prob": 0.15,
-          "tone": "bueno"
+          "label": "BoJ no sube (neutro)",
+          "prob": 0.2,
+          "tone": "neutro"
         }
       ],
-      "plan": "Si acelera y el riesgo país vuelve >1.000, sin entradas argentinas ese día.",
+      "plan": "Si el yen sube >2% y QQQ cae >2% el 18/12: ninguna entrada del radar ese día.",
       "status": "Próximo"
     },
     {
       "id": "C-017",
       "date": "2026-12-17",
-      "time": "Después del cierre",
-      "event": "Micron: balance 1T (confirmado 17/12; ciclo de memoria)",
+      "time": "18:05",
+      "event": "Micron: balance 1T FY27 (guía 61.500M, BPA 38,15); DDR5 spot −21% en noviembre",
       "impact": "Medio",
       "assets": "PENG, QQQ",
-      "scenario": "Precios altos y guía fuerte: 55%",
+      "scenario": "Guía fuerte 45% (PENG +5-10%)",
       "scenarios": [
         {
           "label": "Guía fuerte (bueno)",
-          "prob": 0.55,
+          "prob": 0.45,
           "tone": "bueno"
         },
         {
           "label": "Neutro (neutro)",
-          "prob": 0.3,
+          "prob": 0.35,
           "tone": "neutro"
         },
         {
           "label": "Normalización (malo)",
-          "prob": 0.15,
+          "prob": 0.2,
           "tone": "malo"
         }
       ],
-      "plan": "Si habla de normalización de precios DRAM: PENG se vende si está comprada, o se descarta.",
-      "status": "Próximo"
-    },
-    {
-      "id": "C-019",
-      "date": "2027-01-07",
-      "time": "A confirmar",
-      "event": "Penguin Solutions: balance 1T FY27 (fecha a confirmar)",
-      "impact": "Alto",
-      "assets": "PENG",
-      "scenario": "A completar cuando se confirme la fecha",
-      "plan": "Si hay posición: revisar tesis antes del evento.",
+      "plan": "Si habla de normalización de DRAM o guía 2T menor: venta de PENG por tesis rota (cierre 17/12). Si guía fuerte: mantener.",
       "status": "Próximo"
     },
     {
       "id": "C-010",
       "date": "2027-01-10",
       "time": "A confirmar",
-      "event": "EE.UU.-China: vence la tregua comercial; audiencias 301 desde 25/1",
+      "event": "Vence la tregua EE.UU.-China; aranceles 301 en consulta",
       "impact": "Alto",
-      "assets": "QQQ, IWM, SPY, EEM, BTC",
-      "scenario": "Tregua extendida o negociación visible (50%)",
-      "plan": "EEM sin orden hasta el resultado; sin compras de QQQ ni emergentes esa semana si no hay acuerdo.",
-      "status": "Próximo",
+      "assets": "QQQ, EEM, SPY",
+      "scenario": "Extensión o negociación 50%",
       "scenarios": [
         {
-          "label": "Tregua/negociación (bueno)",
+          "label": "Extensión (bueno)",
           "prob": 0.5,
           "tone": "bueno"
         },
@@ -566,19 +507,12 @@
           "prob": 0.15,
           "tone": "malo"
         }
-      ]
+      ],
+      "plan": "Sin compras de QQQ ni emergentes esa semana si no hay acuerdo. Stops sin cambios.",
+      "status": "Próximo"
     }
   ],
   "planned_orders": [
-    {
-      "date": "2026-12-07",
-      "asset": "SOL/USD",
-      "profile": "Agresivo",
-      "side": "Venta",
-      "type": "Mercado (cripto; antes cancelar el stop-limit)",
-      "qty": 5.647819792,
-      "limit": null
-    },
     {
       "date": "2026-12-07",
       "asset": "XERS",
@@ -618,7 +552,7 @@
         }
       ],
       "state": "activado",
-      "note": "Revisión 4/12: limitada 17,35 cancelada; nueva limitada 20 a 18,50 GTC desde el 7/12 hasta el 11/12. Predicción P-007 (objetivo 21)."
+      "note": "Limitada 20 a 18,50 GTC se envía el lunes 7/12 (vigente hasta el 11/12). Cerró 18,92, máximo de 52 semanas. P-007 objetivo 21."
     },
     {
       "asset": "FSLR",
@@ -648,7 +582,111 @@
           "met": false
         }
       ],
-      "note": "Revisión 4/12: 149,62, sin gatillo (lejos de 160 y arriba de 142). Arancel 232 vigente. Invalida cierre <136,70."
+      "note": "149,62 (4/12): sin gatillo. Arancel 232 vigente desde el 4/12. Invalida cierre <136,70."
+    },
+    {
+      "asset": "AVAV",
+      "name": "AeroVironment",
+      "trigger": "Cierre >112 el 9 o 10/12 con volumen ≥1,5x y guía FY27 mantenida (balance 8/12)",
+      "status": "Observando",
+      "state": "esperando",
+      "levels": {
+        "trigger": 112.0,
+        "target": 130.0
+      },
+      "conditions": [
+        {
+          "text": "Balance 8/12 sin recorte de guía",
+          "met": false
+        },
+        {
+          "text": "Cierre > 112",
+          "met": false
+        },
+        {
+          "text": "con volumen ≥1,5x",
+          "met": false
+        }
+      ],
+      "note": "Nueva (6/12): −40% desde 168, backlog récord USD 1.500M. Invalida recorte de guía o cierre <85. P-020."
+    },
+    {
+      "asset": "LULU",
+      "name": "Lululemon",
+      "trigger": "Cierre >110 con guía anual mantenida o subida (balance 8/12)",
+      "status": "Observando",
+      "state": "esperando",
+      "levels": {
+        "trigger": 110.0,
+        "target": 125.0
+      },
+      "conditions": [
+        {
+          "text": "Balance 8/12 sin recorte de guía",
+          "met": false
+        },
+        {
+          "text": "Cierre > 110",
+          "met": false
+        }
+      ],
+      "note": "Nueva (6/12): ~10,7x ganancias, primer balance de la nueva CEO. Invalida 4º recorte o cierre <90. P-022."
+    },
+    {
+      "asset": "RIVN",
+      "name": "Rivian",
+      "trigger": "Cierre >13,00 con volumen ≥1,5x después del Autonomy Day (9/12)",
+      "status": "Observando",
+      "state": "esperando",
+      "levels": {
+        "trigger": 13.0,
+        "target": 15.5
+      },
+      "conditions": [
+        {
+          "text": "Autonomy Day 9/12",
+          "met": false
+        },
+        {
+          "text": "Cierre > 13,00",
+          "met": false
+        },
+        {
+          "text": "con volumen ≥1,5x",
+          "met": false
+        }
+      ],
+      "note": "Nueva (6/12): ingresos +38% con la R2. Invalida cierre <10,28. P-021."
+    },
+    {
+      "asset": "IAG",
+      "name": "IAMGOLD",
+      "trigger": "Cierre >20,00 o retroceso a 17,00-17,50 que aguante",
+      "status": "Observando",
+      "state": "esperando",
+      "levels": {
+        "trigger": 20.0,
+        "zone": [
+          17.0,
+          17.5
+        ],
+        "target": 23.0
+      },
+      "conditions": [
+        {
+          "text": "Cierre > 20,00",
+          "met": false
+        },
+        {
+          "text": "o aguanta 17,00-17,50",
+          "met": false
+        },
+        {
+          "text": "Oro > 3.400",
+          "met": true
+        }
+      ],
+      "note": "Nueva (6/12): refugio frente a la venta de IA; regalía de Côté baja desde enero. Invalida cierre <15,50. P-023."
     }
   ],
   "predictions": {
@@ -667,7 +705,7 @@
         "asset": "VIST",
         "direction": "Sube",
         "entry": 49.58,
-        "target": 58.0,
+        "target": 58,
         "due": "2027-02-12",
         "probability": 0.35
       },
@@ -676,7 +714,7 @@
         "asset": "AMBA",
         "direction": "Sube",
         "entry": 59.75,
-        "target": 70.0,
+        "target": 70,
         "due": "2027-01-08",
         "probability": 0.35
       },
@@ -685,7 +723,7 @@
         "asset": "SPY",
         "direction": "Sube",
         "entry": 717.59,
-        "target": 750.0,
+        "target": 750,
         "due": "2027-02-26",
         "probability": 0.5
       },
@@ -694,7 +732,7 @@
         "asset": "GLD",
         "direction": "Sube",
         "entry": 325.46,
-        "target": 345.0,
+        "target": 345,
         "due": "2027-02-26",
         "probability": 0.45
       },
@@ -703,7 +741,7 @@
         "asset": "QQQ",
         "direction": "Sube",
         "entry": 650.81,
-        "target": 690.0,
+        "target": 690,
         "due": "2027-02-26",
         "probability": 0.5
       },
@@ -712,7 +750,7 @@
         "asset": "XERS",
         "direction": "Sube",
         "entry": 17.93,
-        "target": 21.0,
+        "target": 21,
         "due": "2027-02-26",
         "probability": 0.45
       },
@@ -785,6 +823,69 @@
         "direction": "Sube",
         "entry": 44.96,
         "target": 54,
+        "due": "2027-02-26",
+        "probability": 0.4
+      },
+      {
+        "id": "P-017",
+        "asset": "SPY",
+        "direction": "Sube",
+        "entry": 728.16,
+        "target": 745,
+        "due": "2026-12-16",
+        "probability": 0.5
+      },
+      {
+        "id": "P-018",
+        "asset": "AVGO",
+        "direction": "Sube",
+        "entry": 317.05,
+        "target": 345,
+        "due": "2026-12-16",
+        "probability": 0.5
+      },
+      {
+        "id": "P-019",
+        "asset": "PENG",
+        "direction": "Sube",
+        "entry": 43.775,
+        "target": 49,
+        "due": "2026-12-23",
+        "probability": 0.4
+      },
+      {
+        "id": "P-020",
+        "asset": "AVAV",
+        "direction": "Sube",
+        "entry": 104.07,
+        "target": 130,
+        "due": "2027-02-26",
+        "probability": 0.4
+      },
+      {
+        "id": "P-021",
+        "asset": "RIVN",
+        "direction": "Sube",
+        "entry": 12.3,
+        "target": 15.5,
+        "due": "2027-02-26",
+        "probability": 0.35
+      },
+      {
+        "id": "P-022",
+        "asset": "LULU",
+        "direction": "Sube",
+        "entry": 102.61,
+        "target": 125,
+        "due": "2027-02-26",
+        "probability": 0.35
+      },
+      {
+        "id": "P-023",
+        "asset": "IAG",
+        "direction": "Sube",
+        "entry": 18.48,
+        "target": 23,
         "due": "2027-02-26",
         "probability": 0.4
       }
