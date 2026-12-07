@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T21:49:05Z",
-  "updated_by": "Planificación 6/12",
+  "updated_at": "2026-12-07T11:19:43Z",
+  "updated_by": "Pre-apertura 7/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -48,21 +48,21 @@
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+4,7% desde la entrada (346,93), P-005 arriba de 345. Riesgo de la semana: un FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
+      "thesis": "+4,2% desde la entrada; oro ~3.775 (−0,6%) antes de la Fed. Riesgo de la semana: FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "Convicción Baja: OpenAI ~20% debajo de su meta pega en 'gasto en IA'. Semana de prueba: Broadcom y Fed el 9/12, CPI 10/12, Oracle ~14/12. 2ª unidad solo si los tres salen bien. Stop 594,41."
+      "thesis": "Convicción Baja: OpenAI pega en \"gasto en IA\" y Nvidia demora su 10-Q. Semana de prueba: Fed, Broadcom y 10-Q de Nvidia el 9/12, CPI 10/12, Oracle 14/12. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "Máximo de 52 semanas (18,92). Limitada 20 a 18,50 GTC desde el lunes 7/12 hasta el 11/12; entra solo en retroceso. Invalida cierre <15."
+      "thesis": "Limitada 20 a 18,50 GTC enviada el 7/12 (vigente hasta el 11/12); entra solo si retrocede ~2% desde 18,92. Invalida cierre <15."
     },
     "YPF": {
       "profile": "Agresivo",
@@ -76,24 +76,24 @@
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−5,2% desde la entrada, a 4% del invalidador (cierre <48). Brent en riesgo (alerta: 2 días <85). IPC 15/12. Stop 43,16."
+      "thesis": "−4,7% desde la entrada, a ~5% del invalidador (cierre <48). Brent ~93 le da aire (alerta: 2 días <85). IPC 15/12. Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "Ruptura fallida pero tesis de DRAM no rota. Alerta: DDR5 spot −21% en noviembre. Micron 17/12 decide (si habla de normalización, se vende). Stop 38,12."
+      "thesis": "Ruptura fallida (42,66 overnight, −3% desde la entrada) pero tesis de DRAM no rota. Pruebas: Broadcom 9/12, Oracle 14/12, Micron 17/12. Stop 38,12."
     }
   },
-  "headline": "Semana binaria: Fed (9/12, 16:00) y Broadcom esa misma noche, CPI el 10/12. QQQ y PENG son lo más expuesto; no hay compras a mercado antes de la Fed. Cuatro candidatas nuevas (AVAV, LULU, RIVN, IAG) se miden con los cierres desde el 10/12.",
+  "headline": "Nvidia demora su 10-Q por fallas en controles internos (plazo 9/12, el mismo día que la Fed y Broadcom): más presión sobre QQQ y PENG. Futuros planos; se envió la limitada de XERS a 18,50.",
   "news": [
     {
-      "title": "OpenAI facturaría ~20% menos que su meta y arrastra a todo el sector de IA",
-      "summary": "Según el WSJ, OpenAI terminó noviembre con ingresos anualizados de ~USD 50.000M, planos en dos meses y casi 20% debajo de su objetivo interno del trimestre. Kospi −5%, Nikkei −2,7%; en el pre-market Nvidia −3,7%, Micron −3,6% y SanDisk −4,2%; futuros Nasdaq 100 −1,9%.",
-      "why": "Toca el invalidador de QQQ ('dudas sobre el retorno de la inversión en IA') y el pilar de PENG (rebote de semis/memoria): PENG ~−6% en la indicación, debajo de su entrada (44). Sin ventas: stops a −10% (QQQ) y −12% (PENG).",
-      "url": "https://forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes",
-      "source": "Forbes (sobre WSJ)",
+      "title": "Nvidia presenta tarde su 10-Q por 'debilidades materiales' en controles internos",
+      "summary": "Nvidia avisó el viernes después del cierre que no llega con el informe trimestral a la SEC y que lo presentará dentro de la prórroga de cinco días (hasta el miércoles 9/12). Retiró evaluaciones previas de sus controles, aunque dice que no hay errores en resultados publicados. NVDA −7,8% el viernes y ~−2% en el overnight.",
+      "why": "Es la mayor posición de QQQ y arrastra a los semis (PENG). Suma un riesgo de gobernanza el mismo día del FOMC y Broadcom. Sin ventas: stops a ~9% (QQQ) y ~11% (PENG); la 2ª unidad de QQQ ahora también exige un 10-Q limpio.",
+      "url": "https://www.tradingview.com/news/tradingview:8a8d12cf8094b:0-nvda-nvidia-stock-extends-selloff-after-8-plunge-on-delayed-sec-filing/",
+      "source": "TradingView",
       "assets": [
         "QQQ",
         "PENG",
@@ -101,24 +101,28 @@
       ]
     },
     {
-      "title": "El oro cae más de 2% con el dólar en máximo de 21 meses antes del empleo",
-      "summary": "Oro spot −2,3% a USD 3.645 y plata −5,6%. FedWatch: 91% de suba de 25 pb el 9/12 y 9% de 50 pb. El oro devuelve la suba de refugio del jueves, cuando BTC se desplomaba.",
-      "why": "GLD (Conservador) vuelve a ~334 (+1% desde la entrada) y su stop 317,85 queda a ~5%. Un empleo fuerte reforzaría el invalidador 'dólar fuerte y tasas reales en alza'.",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/gold-drops-over-2-as-resilient-dollar-drags-prices-ahead-of-us-payrolls",
-      "source": "The Star (Reuters)",
+      "title": "Semana de Fed y CPI: suba de 25 pb descontada y 10 años cerca de 5%",
+      "summary": "El mercado da por hecha una suba de 25 pb el miércoles 9/12; el foco está en los dots de 2027 y en el CPI del jueves 10/12. El 10 años sigue apenas arriba de 5% tras bajar 8 pb el viernes por el empleo débil (−6k). Futuros mixtos: S&P −0,1%, Nasdaq 100 −0,2/−0,5%, Dow +0,2%.",
+      "why": "Es el evento binario de la cartera: un FOMC halcón con dólar fuerte es el invalidador de GLD y frena QQQ/IWM; BIL gana con tasas altas. No hay compras a mercado antes del anuncio.",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "source": "CNBC",
       "assets": [
-        "GLD"
+        "SPY",
+        "QQQ",
+        "GLD",
+        "BIL"
       ]
     },
     {
-      "title": "El riesgo país abrió en 1.030 y cerró en 979; Merval −2,4% y ADRs hasta −6,5%",
-      "summary": "Jueves volátil: el riesgo país superó otra vez los 1.000 puntos en la apertura y terminó en 979 (−17). Merval −2,4%. Oficial BNA 1.645, MEP 1.655,81, CCL 1.752,96.",
-      "why": "YPF y VIST (Agresivo) tienen 'riesgo país >1.000 sostenido' como invalidador: van varios toques intradiarios sin cierre arriba. Con Brent 90,9 (−2,2%), el margen sobre 85 se achica.",
-      "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-vuelve-a-superar-los-1-000-puntos-y-sube-el-dolar_a6b1179147b3c238227c5bf38",
-      "source": "Noticias Argentinas",
+      "title": "El petróleo sube ~1,4% por incidentes cerca de Ormuz: Brent ~93",
+      "summary": "Brent ~92,95 y WTI ~84,34 (+1,4%) en Asia por nuevos incidentes marítimos cerca de Ormuz y el golfo de Omán. Pesan en contra la mejora de oferta y el recorte de precios de Aramco para Asia. El oro cede ~0,6% (~3.773) antes de la Fed.",
+      "why": "Le devuelve margen al pilar 'Brent >85' de VIST y YPF (VIST está a 4% de su invalidador, cierre <48). El oro flojo pre-Fed es el riesgo de GLD, que igual está +4% desde la entrada.",
+      "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/",
+      "source": "Profile News",
       "assets": [
+        "VIST",
         "YPF",
-        "VIST"
+        "GLD"
       ]
     }
   ],
@@ -155,7 +159,7 @@
       "id": "C-028",
       "date": "2026-12-07",
       "time": "Toda la semana",
-      "event": "Cripto: salidas récord de ETF de BTC (−1.800M en la semana); BTC ~46.600",
+      "event": "Cripto: miedo extremo 20 días seguidos; BTC ~47.600 (+2,6%) tras salidas de ETF",
       "impact": "Bajo",
       "assets": "BTC (sin posición)",
       "scenario": "—",
@@ -272,7 +276,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Si decepciona y QQQ cae >2% el 10/12: posponer la 2ª unidad de QQQ. PENG se queda con su stop salvo cierre <36.",
+      "plan": "Si decepciona y QQQ cae >2% el 10/12: posponer la 2ª unidad de QQQ. PENG se queda con su stop salvo cierre <36. Misma fecha: plazo del 10-Q de Nvidia.",
       "status": "Próximo"
     },
     {
@@ -307,7 +311,7 @@
       "id": "C-008",
       "date": "2026-12-10",
       "time": "10:30",
-      "event": "CPI de noviembre (nowcast Cleveland: general −0,06%, núcleo +0,21% m/m; 3,7% i.a.)",
+      "event": "CPI de noviembre (nowcast Cleveland núcleo +0,21%; Continuum núcleo 0,3% y general ~0,0% m/m)",
       "impact": "Alto",
       "assets": "Toda la cartera",
       "scenario": "En línea 45% (núcleo 0,2-0,3%): neutro",
@@ -346,8 +350,8 @@
     {
       "id": "C-021",
       "date": "2026-12-14",
-      "time": "Después del cierre (a confirmar)",
-      "event": "Oracle: balance 2T FY27 (fecha sin confirmar; CDS récord ~385 pb, ORCL −9,5% el 4/12)",
+      "time": "Después del cierre (fecha confirmada)",
+      "event": "Oracle: balance 2T FY27 (confirmado 14/12; BPA 1,93, ingresos 21.750M; CDS récord ~385 pb)",
       "impact": "Medio",
       "assets": "QQQ, PENG",
       "scenario": "En línea 40% (ORCL ±6%)",
@@ -512,17 +516,7 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-07",
-      "asset": "XERS",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada GTC (hasta 11/12)",
-      "qty": 20,
-      "limit": 18.5
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "XERS",
@@ -552,7 +546,7 @@
         }
       ],
       "state": "activado",
-      "note": "Limitada 20 a 18,50 GTC se envía el lunes 7/12 (vigente hasta el 11/12). Cerró 18,92, máximo de 52 semanas. P-007 objetivo 21."
+      "note": "Limitada 20 a 18,50 GTC ENVIADA el 7/12 (vigente hasta el 11/12). Último 18,92, máximo de 52 semanas. P-007 objetivo 21."
     },
     {
       "asset": "FSLR",
@@ -1149,7 +1143,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (fuentes no accesibles desde la tarea; el de cripto se lee en vivo). Aversión fuerte en IA y cripto: SOL está a 4,5% de su stop y ETH a 9,7%; el resto de los stops está a más de 9%."
+    "note": "CNN sin actualizar (fuente no accesible desde la tarea). Cripto en miedo extremo 20 días seguidos (CoinGecko: 19). Con miedo alto, los stops a ~9-11% de QQQ y PENG son la defensa; no se compra la caída antes de la Fed."
   },
-  "news_date": "2026-12-04"
+  "news_date": "2026-12-07"
 }
