@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T11:19:43Z",
-  "updated_by": "Pre-apertura 7/12",
+  "updated_at": "2026-12-07T21:55:00Z",
+  "updated_by": "Cierre 7/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -23,7 +23,7 @@
     },
     "Agresivo": {
       "allocated": 2500,
-      "cash": 1398.92,
+      "cash": 1029.12,
       "stop_pct": 20,
       "realized": -153.73
     }
@@ -41,52 +41,52 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+1,1% desde la entrada. Ganancias y amplitud en camino; tasas en riesgo. Semana: Fed 9/12 (dots 2027) y CPI 10/12. Trailing 8% (stop 682,01)."
+      "thesis": "+0,1% desde la entrada (721,09, −1,0% hoy por chips). Semana: Fed 9/12 (dots 2027) y CPI 10/12. Trailing 8% (stop 682,01)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+4,2% desde la entrada; oro ~3.775 (−0,6%) antes de la Fed. Riesgo de la semana: FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
+      "thesis": "+4,6% desde la entrada (346,39). Riesgo de la semana: FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "Convicción Baja: OpenAI pega en \"gasto en IA\" y Nvidia demora su 10-Q. Semana de prueba: Fed, Broadcom y 10-Q de Nvidia el 9/12, CPI 10/12, Oracle 14/12. Stop 594,41."
+      "thesis": "−1,5% desde la entrada (644,13; NVDA −5,7% tras presentar el NT 10-Q). 2ª unidad exige QQQ >640 el 10/12, FOMC no halcón, Broadcom ok y 10-Q limpio. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "Limitada 20 a 18,50 GTC enviada el 7/12 (vigente hasta el 11/12); entra solo si retrocede ~2% desde 18,92. Invalida cierre <15."
+      "thesis": "Entró 20 a 18,49 (7/12); cierre 18,85 (+1,9%) en un día rojo para tecnología. Trailing 20% (stop 14,95 = invalidador <15). P-007 objetivo 21."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−4,0% desde la entrada. Riesgo país 923 en camino; Brent ~91. Próximo: INDEC IPC 15/12 (REM 1,8%). Invalida cierre <30,70; stop 27,80."
+      "thesis": "−6,1% desde la entrada (32,55). Riesgo país 942 (+19), Brent ~90. Próximo: INDEC IPC 15/12. Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−4,7% desde la entrada, a ~5% del invalidador (cierre <48). Brent ~93 le da aire (alerta: 2 días <85). IPC 15/12. Stop 43,16."
+      "thesis": "−7,0% desde la entrada (49,28). Brent ~90 con poco margen sobre 85; invalida cierre <48 (a −2,6%). Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "Ruptura fallida (42,66 overnight, −3% desde la entrada) pero tesis de DRAM no rota. Pruebas: Broadcom 9/12, Oracle 14/12, Micron 17/12. Stop 38,12."
+      "thesis": "−7,5% desde la entrada (40,70, −7% hoy): Bernstein rebajó a Micron y Nvidia demora su 10-Q. Stop 38,12 a −6%; invalida cierre <36 o Micron 17/12 con normalización."
     }
   },
-  "headline": "Nvidia demora su 10-Q por fallas en controles internos (plazo 9/12, el mismo día que la Fed y Broadcom): más presión sobre QQQ y PENG. Futuros planos; se envió la limitada de XERS a 18,50.",
+  "headline": "Tercera rueda de venta de chips (NVDA −5,7% con el 10-Q demorado, Micron rebajada): PENG queda a 6% de su stop. Entró XERS a 18,49 y cerró arriba. Mañana sin órdenes; el foco es la Fed del miércoles.",
   "news": [
     {
       "title": "Nvidia presenta tarde su 10-Q por 'debilidades materiales' en controles internos",
@@ -162,10 +162,10 @@
       "event": "Cripto: miedo extremo 20 días seguidos; BTC ~47.600 (+2,6%) tras salidas de ETF",
       "impact": "Bajo",
       "assets": "BTC (sin posición)",
-      "scenario": "—",
+      "scenario": "BTC 47.590 (+2,6%) sin reentrada; regla respetada",
       "scenarios": [],
-      "plan": "Sin reentrada hasta 2 cierres semanales al alza y flujos de ETF positivos.",
-      "status": "Próximo"
+      "plan": "Cumplido: sin reentrada.",
+      "status": "Resuelto"
     },
     {
       "id": "C-022",
@@ -305,6 +305,34 @@
         }
       ],
       "plan": "Sin posición. Gatillo: cierre >13,00 con volumen ≥1,5x → limitada 28 acciones. Si cierra <10,28: descartada.",
+      "status": "Próximo"
+    },
+    {
+      "id": "C-030",
+      "date": "2026-12-09",
+      "time": "Fin del día",
+      "event": "Nvidia: plazo del 10-Q demorado (NT 10-Q por debilidades materiales) y testimonio de Huang en la Cámara (fecha a confirmar)",
+      "impact": "Alto",
+      "assets": "QQQ, PENG, SPY",
+      "scenario": "Presenta en plazo y sin reexpresión 60% (alivio, NVDA +3-6%)",
+      "scenarios": [
+        {
+          "label": "Presenta limpio (bueno)",
+          "prob": 0.6,
+          "tone": "bueno"
+        },
+        {
+          "label": "Con salvedades (malo)",
+          "prob": 0.25,
+          "tone": "malo"
+        },
+        {
+          "label": "No presenta o reexpresa (malo)",
+          "prob": 0.15,
+          "tone": "malo"
+        }
+      ],
+      "plan": "Sin 2ª unidad de QQQ si no presenta o reexpresa; PENG solo stop o invalidador; stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -519,36 +547,6 @@
   "planned_orders": [],
   "watchlist": [
     {
-      "asset": "XERS",
-      "name": "Xeris Biopharma",
-      "trigger": "Cierre >17,30 con volumen >3M (cumplido 1/12); compra en retroceso a 18,50",
-      "status": "Observando",
-      "levels": {
-        "trigger": 17.3,
-        "zone": [
-          18.3,
-          18.6
-        ],
-        "target": 21.0
-      },
-      "conditions": [
-        {
-          "text": "Cierre > 17,30",
-          "met": true
-        },
-        {
-          "text": "con volumen > 3M",
-          "met": true
-        },
-        {
-          "text": "retroceso a 18,50",
-          "met": false
-        }
-      ],
-      "state": "activado",
-      "note": "Limitada 20 a 18,50 GTC ENVIADA el 7/12 (vigente hasta el 11/12). Último 18,92, máximo de 52 semanas. P-007 objetivo 21."
-    },
-    {
       "asset": "FSLR",
       "name": "First Solar",
       "trigger": "Cierre >160 con volumen >3,5M, o pullback a 138-142 que aguante",
@@ -576,7 +574,7 @@
           "met": false
         }
       ],
-      "note": "149,62 (4/12): sin gatillo. Arancel 232 vigente desde el 4/12. Invalida cierre <136,70."
+      "note": "147,14 (7/12): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
     },
     {
       "asset": "AVAV",
@@ -602,7 +600,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (6/12): −40% desde 168, backlog récord USD 1.500M. Invalida recorte de guía o cierre <85. P-020."
+      "note": "99,55 (7/12, −4,3%) en la previa del balance de mañana 8/12. Gatillo >112 tras el balance. Invalida recorte de guía o cierre <85. P-020."
     },
     {
       "asset": "LULU",
@@ -624,7 +622,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (6/12): ~10,7x ganancias, primer balance de la nueva CEO. Invalida 4º recorte o cierre <90. P-022."
+      "note": "96,89 (7/12, −5,6%) en la previa del balance de mañana 8/12. Gatillo >110 con guía mantenida. Invalida 4º recorte o cierre <90. P-022."
     },
     {
       "asset": "RIVN",
@@ -650,7 +648,7 @@
           "met": false
         }
       ],
-      "note": "Nueva (6/12): ingresos +38% con la R2. Invalida cierre <10,28. P-021."
+      "note": "11,84 (7/12, −3,7%, Tesla −10%). Autonomy Day 9/12. Gatillo >13,00 con volumen. Invalida cierre <10,28. P-021."
     },
     {
       "asset": "IAG",
@@ -680,7 +678,7 @@
           "met": true
         }
       ],
-      "note": "Nueva (6/12): refugio frente a la venta de IA; regalía de Côté baja desde enero. Invalida cierre <15,50. P-023."
+      "note": "18,45 (7/12, −0,2%), oro firme. Gatillo >20 o rebote desde 17,00-17,50. Invalida cierre <15,50. P-023."
     }
   ],
   "predictions": {
@@ -1143,7 +1141,7 @@
         }
       ]
     },
-    "note": "CNN sin actualizar (fuente no accesible desde la tarea). Cripto en miedo extremo 20 días seguidos (CoinGecko: 19). Con miedo alto, los stops a ~9-11% de QQQ y PENG son la defensa; no se compra la caída antes de la Fed."
+    "note": "Índices sin actualizar (fuentes no accesibles desde la tarea). Tercera rueda de venta de chips: PENG a 6% de su stop y QQQ a 8%; no se compra la caída antes de la Fed."
   },
   "news_date": "2026-12-07"
 }
