@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T21:55:00Z",
-  "updated_by": "Cierre 7/12",
+  "updated_at": "2026-12-08T11:45:00Z",
+  "updated_by": "Pre-apertura 8/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -55,7 +55,7 @@
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−1,5% desde la entrada (644,13; NVDA −5,7% tras presentar el NT 10-Q). 2ª unidad exige QQQ >640 el 10/12, FOMC no halcón, Broadcom ok y 10-Q limpio. Stop 594,41."
+      "thesis": "−1% desde la entrada (647,75 after-hours; futuros Nasdaq +0,9%). 2ª unidad exige QQQ >640 el 10/12, FOMC no halcón, Broadcom ok y 10-Q de Nvidia limpio. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
@@ -69,31 +69,31 @@
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−6,1% desde la entrada (32,55). Riesgo país 942 (+19), Brent ~90. Próximo: INDEC IPC 15/12. Invalida cierre <30,70; stop 27,80."
+      "thesis": "−5,5% desde la entrada (32,75 after-hours). Riesgo país 942 (+19). Próximo: INDEC IPC 15/12. Invalida cierre <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−7,0% desde la entrada (49,28). Brent ~90 con poco margen sobre 85; invalida cierre <48 (a −2,6%). Stop 43,16."
+      "thesis": "−7,0% desde la entrada (49,28). Brent ~89 (4ª rueda en baja) y riesgo país 942: invalida cierre <48 (a −2,6%). Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "−7,5% desde la entrada (40,70, −7% hoy): Bernstein rebajó a Micron y Nvidia demora su 10-Q. Stop 38,12 a −6%; invalida cierre <36 o Micron 17/12 con normalización."
+      "thesis": "−4% desde la entrada (42,24 en el after-hours, +3,8%, con el rebote de chips). Stop 38,12; invalida cierre <36 o Micron 17/12 con normalización."
     }
   },
-  "headline": "Tercera rueda de venta de chips (NVDA −5,7% con el 10-Q demorado, Micron rebajada): PENG queda a 6% de su stop. Entró XERS a 18,49 y cerró arriba. Mañana sin órdenes; el foco es la Fed del miércoles.",
+  "headline": "Rebote de chips en los futuros (Nasdaq 100 +0,9%) mientras empieza la Fed. Sin órdenes para hoy; a la noche balances de LULU y AVAV (candidatas). PENG +3,8% en el after-hours se aleja del stop.",
   "news": [
     {
-      "title": "Nvidia presenta tarde su 10-Q por 'debilidades materiales' en controles internos",
-      "summary": "Nvidia avisó el viernes después del cierre que no llega con el informe trimestral a la SEC y que lo presentará dentro de la prórroga de cinco días (hasta el miércoles 9/12). Retiró evaluaciones previas de sus controles, aunque dice que no hay errores en resultados publicados. NVDA −7,8% el viernes y ~−2% en el overnight.",
-      "why": "Es la mayor posición de QQQ y arrastra a los semis (PENG). Suma un riesgo de gobernanza el mismo día del FOMC y Broadcom. Sin ventas: stops a ~9% (QQQ) y ~11% (PENG); la 2ª unidad de QQQ ahora también exige un 10-Q limpio.",
-      "url": "https://www.tradingview.com/news/tradingview:8a8d12cf8094b:0-nvda-nvidia-stock-extends-selloff-after-8-plunge-on-delayed-sec-filing/",
-      "source": "TradingView",
+      "title": "Futuros rebotan con los chips tras dos ruedas de venta; Nvidia tiene hasta el miércoles para su 10-Q",
+      "summary": "Futuros S&P 500 +0,55%, Nasdaq 100 +0,9% y Dow +0,3% después de que el Nasdaq cayera 1,5% el lunes. Nvidia (−5,7% el lunes) debe presentar el 10-Q demorado por debilidades de control interno antes del cierre del 9/12; suma una demanda de accionistas. Tesla −10% tras caerse la fusión con SpaceX.",
+      "why": "QQQ (−1% desde la entrada) y PENG (−4%) dependen del ánimo con los semis. Un 10-Q limpio el miércoles es condición para la 2ª unidad de QQQ; si no llega, se revisa el pilar.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      "source": "Yahoo Finance",
       "assets": [
         "QQQ",
         "PENG",
@@ -101,11 +101,11 @@
       ]
     },
     {
-      "title": "Semana de Fed y CPI: suba de 25 pb descontada y 10 años cerca de 5%",
-      "summary": "El mercado da por hecha una suba de 25 pb el miércoles 9/12; el foco está en los dots de 2027 y en el CPI del jueves 10/12. El 10 años sigue apenas arriba de 5% tras bajar 8 pb el viernes por el empleo débil (−6k). Futuros mixtos: S&P −0,1%, Nasdaq 100 −0,2/−0,5%, Dow +0,2%.",
-      "why": "Es el evento binario de la cartera: un FOMC halcón con dólar fuerte es el invalidador de GLD y frena QQQ/IWM; BIL gana con tasas altas. No hay compras a mercado antes del anuncio.",
-      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-      "source": "CNBC",
+      "title": "Arranca la reunión de la Fed: suba de 25 pb descontada (~95%) con el 10 años en 5%",
+      "summary": "La Fed decide mañana 9/12 (16:00 ARG, conferencia de Warsh 16:30). El mercado da por hecha la suba a 4,00-4,25%; el tono y los dots de 2027 pesan más que el movimiento. Dólar (DXY) 104,7 cerca de máximos de 21 meses; oro ~3.785-3.800.",
+      "why": "Evento binario para toda la cartera: un tono halcón con dólar fuerte es el invalidador de GLD y frena QQQ; BIL gana con tasas más altas. Nada se compra antes del anuncio.",
+      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-8-2026-08122026",
+      "source": "Saxo",
       "assets": [
         "SPY",
         "QQQ",
@@ -114,15 +114,14 @@
       ]
     },
     {
-      "title": "El petróleo sube ~1,4% por incidentes cerca de Ormuz: Brent ~93",
-      "summary": "Brent ~92,95 y WTI ~84,34 (+1,4%) en Asia por nuevos incidentes marítimos cerca de Ormuz y el golfo de Omán. Pesan en contra la mejora de oferta y el recorte de precios de Aramco para Asia. El oro cede ~0,6% (~3.773) antes de la Fed.",
-      "why": "Le devuelve margen al pilar 'Brent >85' de VIST y YPF (VIST está a 4% de su invalidador, cierre <48). El oro flojo pre-Fed es el riesgo de GLD, que igual está +4% desde la entrada.",
-      "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/",
-      "source": "Profile News",
+      "title": "Riesgo país sube a 942 pb y el Brent cae por cuarta rueda (~89)",
+      "summary": "El riesgo país subió 19 pb a 942 y el Merval cayó 1,8% el lunes; MEP 1.662 y CCL 1.769 con leves subas. El Brent baja por cuarta rueda a ~89 por expectativa de exceso de oferta.",
+      "why": "Golpea los dos pilares de YPF y VIST (riesgo país en baja y Brent >85). VIST está a 2,6% de su invalidador (cierre <48) y YPF a 6% del suyo (<30,70).",
+      "url": "https://www.elonce.com/economia/el-riesgo-pais-subio-a-942-puntos-y-los-dolares-bursatiles-registraron-leves-alzas.htm",
+      "source": "Elonce",
       "assets": [
-        "VIST",
         "YPF",
-        "GLD"
+        "VIST"
       ]
     }
   ],
@@ -171,7 +170,7 @@
       "id": "C-022",
       "date": "2026-12-08",
       "time": "18:05",
-      "event": "AeroVironment: balance 2T FY27 (BPA 0,46, ingresos 504,7M; guía FY27 2.125-2.225M)",
+      "event": "AeroVironment: balance 2T FY27 (BPA 0,46, ingresos 504,7M; guía FY27 2.125-2.225M). RBC bajó objetivo a 150",
       "impact": "Medio",
       "assets": "AVAV (candidata)",
       "scenario": "Supera y reafirma guía 40% (rebote +10-15%)",
@@ -199,7 +198,7 @@
       "id": "C-024",
       "date": "2026-12-08",
       "time": "18:05",
-      "event": "Lululemon: balance 3T, primero de la nueva CEO (BPA 0,98, ingresos 2.310M)",
+      "event": "Lululemon: balance 3T, primero de la nueva CEO (BPA 1,01, ingresos 2.310M; opciones ±11%)",
       "impact": "Medio",
       "assets": "LULU (candidata)",
       "scenario": "En línea 40% (±5%)",
@@ -220,7 +219,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición. Gatillo: cierre >110 con guía anual mantenida o subida → limitada 3 acciones en la revisión del 11/12. Si recorta o cierra <90: descartada.",
+      "plan": "Sin posición. Gatillo: cierre >110 con guía anual mantenida o subida → limitada 3 acciones en la revisión del 11/12. Ojo: 110 está fuera del rango que descuentan las opciones (86-108). Si recorta o cierra <90: descartada.",
       "status": "Próximo"
     },
     {
@@ -600,7 +599,7 @@
           "met": false
         }
       ],
-      "note": "99,55 (7/12, −4,3%) en la previa del balance de mañana 8/12. Gatillo >112 tras el balance. Invalida recorte de guía o cierre <85. P-020."
+      "note": "99,55 (7/12). Balance hoy después del cierre (RBC bajó objetivo a 150; contrato láser USD 12,9M). Gatillo >112 tras el balance. Invalida recorte de guía o cierre <85. P-020."
     },
     {
       "asset": "LULU",
@@ -622,7 +621,7 @@
           "met": false
         }
       ],
-      "note": "96,89 (7/12, −5,6%) en la previa del balance de mañana 8/12. Gatillo >110 con guía mantenida. Invalida 4º recorte o cierre <90. P-022."
+      "note": "96,89 (7/12). Balance hoy después del cierre; opciones descuentan ±11% (86-108). Gatillo >110. Invalida 4º recorte o cierre <90. P-022."
     },
     {
       "asset": "RIVN",
@@ -1141,7 +1140,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (fuentes no accesibles desde la tarea). Tercera rueda de venta de chips: PENG a 6% de su stop y QQQ a 8%; no se compra la caída antes de la Fed."
+    "note": "Índices sin actualizar hoy (las fuentes no fueron accesibles desde la tarea). El rebote de futuros da aire a PENG y QQQ, pero con la Fed mañana no se persigue."
   },
-  "news_date": "2026-12-07"
+  "news_date": "2026-12-08"
 }
