@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T11:45:00Z",
-  "updated_by": "Pre-apertura 8/12",
+  "updated_at": "2026-12-08T21:55:00Z",
+  "updated_by": "Cierre 8/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,59 +34,59 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Liquidez que rinde tasa; la Fed sube el 9/12 (~93%): pilar en camino. Sin stop por regla."
+      "thesis": "Liquidez que rinde tasa; la Fed sube mañana 9/12 (~93-97%): pilar en camino. 91,46. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+0,1% desde la entrada (721,09, −1,0% hoy por chips). Semana: Fed 9/12 (dots 2027) y CPI 10/12. Trailing 8% (stop 682,01)."
+      "thesis": "+0,6% desde la entrada (724,57, +0,5% hoy en la previa de la Fed). Mañana FOMC (dots 2027) y el jueves CPI. Trailing 8% (stop 682,01)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+4,6% desde la entrada (346,39). Riesgo de la semana: FOMC halcón con dólar fuerte (su invalidador). Stop 319,41."
+      "thesis": "+4,0% desde la entrada (344,62, −0,5%). Riesgo de mañana: FOMC halcón con dólar fuerte (su invalidador). Stop 320,33."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−1% desde la entrada (647,75 after-hours; futuros Nasdaq +0,9%). 2ª unidad exige QQQ >640 el 10/12, FOMC no halcón, Broadcom ok y 10-Q de Nvidia limpio. Stop 594,41."
+      "thesis": "−0,6% desde la entrada (649,90, +0,9%), otra vez sobre 640. 2ª unidad exige cierre >640 el 10/12, FOMC no halcón, Broadcom ok y 10-Q de Nvidia limpio. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "Entró 20 a 18,49 (7/12); cierre 18,85 (+1,9%) en un día rojo para tecnología. Trailing 20% (stop 14,95 = invalidador <15). P-007 objetivo 21."
+      "thesis": "+0,2% desde la entrada (18,52, −1,7%), sin noticias. Trailing 20% (stop 15,00 = invalidador <15). P-007 objetivo 21."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−5,5% desde la entrada (32,75 after-hours). Riesgo país 942 (+19). Próximo: INDEC IPC 15/12. Invalida cierre <30,70; stop 27,80."
+      "thesis": "−6,0% desde la entrada (32,57, plano). Próximo: INDEC IPC 15/12. Invalida cierre <30,70 (a −5,7%); stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−7,0% desde la entrada (49,28). Brent ~89 (4ª rueda en baja) y riesgo país 942: invalida cierre <48 (a −2,6%). Stop 43,16."
+      "thesis": "−7,1% desde la entrada (49,25; mínimo 48,55). Invalida cierre <48 (a −2,5%). Acuerdo con Emvolon (gas a metanol), menor. Stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "−4% desde la entrada (42,24 en el after-hours, +3,8%, con el rebote de chips). Stop 38,12; invalida cierre <36 o Micron 17/12 con normalización."
+      "thesis": "−9,3% desde la entrada (39,89, −2,0%). Stop 38,12 a −4,4%: probable salida por regla si sigue la venta de chips. Invalida <36 o Micron 17/12 con normalización."
     }
   },
-  "headline": "Rebote de chips en los futuros (Nasdaq 100 +0,9%) mientras empieza la Fed. Sin órdenes para hoy; a la noche balances de LULU y AVAV (candidatas). PENG +3,8% en el after-hours se aleja del stop.",
+  "headline": "Mañana decide la Fed (16:00) con Broadcom y el 10-Q de Nvidia a la noche. Sin órdenes para mañana; PENG a 4,4% del stop y VIST a 2,5% de su invalidador. AVAV superó y subió guía (+10% after-hours); LULU recortó y queda descartada.",
   "news": [
     {
       "title": "Futuros rebotan con los chips tras dos ruedas de venta; Nvidia tiene hasta el miércoles para su 10-Q",
@@ -173,7 +173,7 @@
       "event": "AeroVironment: balance 2T FY27 (BPA 0,46, ingresos 504,7M; guía FY27 2.125-2.225M). RBC bajó objetivo a 150",
       "impact": "Medio",
       "assets": "AVAV (candidata)",
-      "scenario": "Supera y reafirma guía 40% (rebote +10-15%)",
+      "scenario": "Supera y SUBE guía: ingresos 549,5M (+16%) vs ~510M, BPA aj. 0,89 vs 0,42-0,46; guía FY27 2.175-2.275M y BPA 3,50-3,82; ~+10% after-hours. Anticipamos bien (Sí).",
       "scenarios": [
         {
           "label": "Supera (bueno)",
@@ -191,8 +191,8 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición. Gatillo: cierre >112 el 9 o 10/12 con volumen ≥1,5x y guía mantenida → limitada 3 acciones en la revisión del 11/12. Si recorta guía o cierra <85: descartada.",
-      "status": "Próximo"
+      "plan": "Gatillo pendiente: cierre >112 el 9 o 10/12 con volumen ≥1,5x → limitada 3 acciones en la revisión del 11/12. No se persigue el after-hours.",
+      "status": "Resuelto"
     },
     {
       "id": "C-024",
@@ -201,7 +201,7 @@
       "event": "Lululemon: balance 3T, primero de la nueva CEO (BPA 1,01, ingresos 2.310M; opciones ±11%)",
       "impact": "Medio",
       "assets": "LULU (candidata)",
-      "scenario": "En línea 40% (±5%)",
+      "scenario": "Cuarto recorte: trimestre arriba (2.340M; BPA 1,74 con 0,56 de reintegros) pero guía anual de ingresos baja a 10.260-10.360M y sale de calzado; −7% after-hours (89,30). Parcial.",
       "scenarios": [
         {
           "label": "Supera y sostiene guía (bueno)",
@@ -219,8 +219,8 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición. Gatillo: cierre >110 con guía anual mantenida o subida → limitada 3 acciones en la revisión del 11/12. Ojo: 110 está fuera del rango que descuentan las opciones (86-108). Si recorta o cierra <90: descartada.",
-      "status": "Próximo"
+      "plan": "Cumplido: sin posición. LULU pasa a Descartada (recorte de guía).",
+      "status": "Resuelto"
     },
     {
       "id": "C-007",
@@ -573,7 +573,7 @@
           "met": false
         }
       ],
-      "note": "147,14 (7/12): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
+      "note": "145,08 (8/12, −1,4%): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
     },
     {
       "asset": "AVAV",
@@ -588,7 +588,7 @@
       "conditions": [
         {
           "text": "Balance 8/12 sin recorte de guía",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 112",
@@ -599,14 +599,14 @@
           "met": false
         }
       ],
-      "note": "99,55 (7/12). Balance hoy después del cierre (RBC bajó objetivo a 150; contrato láser USD 12,9M). Gatillo >112 tras el balance. Invalida recorte de guía o cierre <85. P-020."
+      "note": "104,71 (+5,2%) antes del balance. Superó (BPA 0,89 vs 0,46) y SUBIÓ guía FY27; ~+10% after-hours (~115). Falta cierre >112 con volumen el 9 o 10/12. P-020."
     },
     {
       "asset": "LULU",
       "name": "Lululemon",
       "trigger": "Cierre >110 con guía anual mantenida o subida (balance 8/12)",
-      "status": "Observando",
-      "state": "esperando",
+      "status": "Descartada",
+      "state": "descartada",
       "levels": {
         "trigger": 110.0,
         "target": 125.0
@@ -621,7 +621,7 @@
           "met": false
         }
       ],
-      "note": "96,89 (7/12). Balance hoy después del cierre; opciones descuentan ±11% (86-108). Gatillo >110. Invalida 4º recorte o cierre <90. P-022."
+      "note": "Descartada 8/12: cuarto recorte de la guía de ingresos (10.260-10.360M) y el BPA 'subido' depende de reintegros de aranceles; 89,30 after-hours (−7%). P-022 sigue abierta hasta su vencimiento."
     },
     {
       "asset": "RIVN",
@@ -647,7 +647,7 @@
           "met": false
         }
       ],
-      "note": "11,84 (7/12, −3,7%, Tesla −10%). Autonomy Day 9/12. Gatillo >13,00 con volumen. Invalida cierre <10,28. P-021."
+      "note": "11,85 (8/12, plano). Autonomy Day mañana 9/12. Gatillo >13,00 con volumen. Invalida cierre <10,28. P-021."
     },
     {
       "asset": "IAG",
@@ -677,7 +677,7 @@
           "met": true
         }
       ],
-      "note": "18,45 (7/12, −0,2%), oro firme. Gatillo >20 o rebote desde 17,00-17,50. Invalida cierre <15,50. P-023."
+      "note": "18,24 (8/12, −1,2%). Gatillo >20 o rebote desde 17,00-17,50. Riesgo mañana: Fed halcón. Invalida cierre <15,50. P-023."
     }
   ],
   "predictions": {
@@ -1140,7 +1140,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar hoy (las fuentes no fueron accesibles desde la tarea). El rebote de futuros da aire a PENG y QQQ, pero con la Fed mañana no se persigue."
+    "note": "Índices sin actualizar (las fuentes no son accesibles desde la tarea). Con miedo alto y la Fed mañana, PENG (stop a −4,4%) es la posición más expuesta."
   },
   "news_date": "2026-12-08"
 }
