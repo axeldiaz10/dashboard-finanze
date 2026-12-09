@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T11:40:00Z",
-  "updated_by": "Pre-apertura 9/12",
+  "updated_at": "2026-12-09T21:50:47Z",
+  "updated_by": "Cierre 9/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,59 +34,59 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Liquidez que rinde tasa; la Fed sube hoy 25 pb (95%): pilar en camino. 91,46. Sin stop por regla."
+      "thesis": "La Fed subió 25 pb (4,00-4,25%) y proyecta 2 subas más en 2027: pilar 'tasa corta alta' reforzado. 91,465. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+0,6% desde la entrada (724,57; futuros −0,3/−0,5% hoy). FOMC hoy 16:00 y CPI mañana. Trailing 8% (stop 682,01)."
+      "thesis": "+0,6% desde la entrada (724,61, plano). FOMC base sin sorpresa; mañana CPI 10:30. Trailing 8% (stop 682,01, a −5,9%)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+4,0% desde la entrada (344,62; oro ~3.800, +0,2% hoy). Riesgo de hoy: FOMC halcón con dólar fuerte (su invalidador). Stop 320,33."
+      "thesis": "+6,5% desde la entrada (352,75, +2,4%, nuevo máximo). El FOMC no fue halcón: el invalidador no se cumplió. Alpaca subió el stop a 324,67."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−0,6% desde la entrada (649,90; futuros Nasdaq −0,3/−0,8% hoy). 2ª unidad exige FOMC no halcón, cierre >640 el 10/12, Broadcom ok y 10-Q de Nvidia limpio (vence hoy). Stop 594,41."
+      "thesis": "−0,1% desde la entrada (653,61, +0,6%). FOMC base y Broadcom supera: 2ª unidad con 2 de 5 condiciones; faltan cierre 10/12 >640, CPI no caliente y 10-Q de Nvidia. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+0,2% desde la entrada (18,52, −1,7%), sin noticias. Trailing 20% (stop 15,00 = invalidador <15). P-007 objetivo 21."
+      "thesis": "+1,8% desde la entrada (18,825, +1,6%), sin noticias. Trailing 20% (stop 15,19 ≈ invalidador <15). P-007 objetivo 21."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−6,0% desde la entrada (32,57, plano). Próximo: INDEC IPC 15/12. Invalida cierre <30,70 (a −5,7%); stop 27,80."
+      "thesis": "−3,9% desde la entrada (33,29, +2,2%). Próximo: INDEC IPC 15/12. Invalida cierre <30,70 (a −7,8%); stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−7,1% desde la entrada (49,25; mínimo 48,55). Invalida cierre <48 (a −2,5%). Acuerdo con Emvolon (gas a metanol), menor. Stop 43,16."
+      "thesis": "−4,5% desde la entrada (50,61, +2,8%). Invalida cierre <48 (a −5,2%); stop 43,16. Brent sin dato verificado hoy."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "−9,3% desde la entrada (39,89, −2,0%). Stop 38,12 a −4,4%: probable salida por regla si sigue la venta de chips. Invalida <36 o Micron 17/12 con normalización."
+      "thesis": "−7,0% desde la entrada (40,90, +2,5%; mínimo 38,86, rozó el stop). MU +11% y Broadcom supera. Stop 38,12 (a −6,8%); invalida <36; prueba de fondo: Micron 17/12."
     }
   },
-  "headline": "Hoy decide la Fed (16:00; suba de 25 pb al 95%, importan los dots 2027) con futuros −0,3/−0,8%; a la noche Broadcom y vence el plazo del 10-Q de Nvidia. Sin órdenes: nada se compra antes del anuncio. PENG a 4,4% del stop y VIST a 2,5% de su invalidador.",
+  "headline": "Fed en el escenario base (+25 pb, 2 subas en 2027) y Broadcom supera: mañana CPI 10:30 y el 10-Q de Nvidia (sin confirmar) deciden la 2ª unidad de QQQ. AVAV activó su gatillo (+34%): decide la revisión del 11/12. PENG a 6,8% del stop.",
   "news": [
     {
       "title": "Futuros caen antes de la Fed: suba de 25 pb descontada al 95%, la clave son los dots de 2027",
@@ -191,7 +191,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Gatillo pendiente: cierre >112 el 9 o 10/12 con volumen ≥1,5x → limitada 3 acciones en la revisión del 11/12. No se persigue el after-hours.",
+      "plan": "GATILLO CUMPLIDO 9/12: cierre 139,98 (+33,7%) con volumen 7,9x. La revisión del 11/12 decide la limitada de 3 acciones (~USD 420; riesgo de entrar tras +34%).",
       "status": "Resuelto"
     },
     {
@@ -229,7 +229,7 @@
       "event": "Fed: decisión, dots y conferencia de Warsh 16:30 (suba de 25 pb a 4,00-4,25% al 95%)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "Base 50%: 25 pb y dots con 1-2 subas más en 2027 → ±1%",
+      "scenario": "Base (Sí): +25 pb a 4,00-4,25%, dots 2027 en 4,6% (2 subas más; 9 ven dos y 8 ven tres). S&P tocó −0,8% y cerró plano, Nasdaq +0,2%, GLD +2,4%.",
       "scenarios": [
         {
           "label": "Base (neutro)",
@@ -247,8 +247,8 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Nada antes del anuncio. Base/paloma + QQQ >640 el 10/12 + Broadcom sin decepción → 2ª unidad de QQQ en la revisión del 11/12. Halcón y QQQ −3%: sin 2ª unidad hasta enero. IWM solo con paloma y cierre >280. Stops sin cambios.",
-      "status": "Próximo"
+      "plan": "Cumplido: sin operaciones. 2ª unidad de QQQ: FOMC base ✓; falta cierre 10/12 >640, CPI y 10-Q de Nvidia. IWM sin reapertura (no fue paloma). ARGT: revisión 11/12.",
+      "status": "Resuelto"
     },
     {
       "id": "C-015",
@@ -257,7 +257,7 @@
       "event": "Broadcom: balance 4T (BPA 3,82, ingresos 34,86B, IA ~21,7B, margen ~73%)",
       "impact": "Medio",
       "assets": "QQQ, PENG",
-      "scenario": "Supera con guía de IA fuerte 45% (AVGO +5-10%)",
+      "scenario": "Supera (Parcial): ingresos 35.400M vs 34.890M, BPA 3,91 vs 3,83, IA ~22.300M vs 21.700M, guía 1T ~38.700M arriba del consenso; dividendo +11%. After-hours ~plano (−0,4%).",
       "scenarios": [
         {
           "label": "Supera (bueno)",
@@ -275,8 +275,8 @@
           "tone": "malo"
         }
       ],
-      "plan": "Si decepciona y QQQ cae >2% el 10/12: posponer la 2ª unidad de QQQ. PENG se queda con su stop salvo cierre <36. Misma fecha: plazo del 10-Q de Nvidia.",
-      "status": "Próximo"
+      "plan": "Broadcom no decepcionó: cumple esa condición de la 2ª unidad de QQQ. No se persigue. La reacción se confirma el 10/12.",
+      "status": "Resuelto"
     },
     {
       "id": "C-023",
@@ -285,7 +285,7 @@
       "event": "Rivian: Autonomy & AI Day (livestream ~15:00; ya anticipó Point to Point manos libres el 8/12)",
       "impact": "Medio",
       "assets": "RIVN (candidata)",
-      "scenario": "Sin novedades concretas 45% (vender con la noticia, −3/−6%)",
+      "scenario": "Vender con la noticia (Parcial): robotaxi D2 para Uber desde 2028 (hasta USD 1.250M de Uber, hasta 50.000 vehículos). RIVN 10,805 (−8,8%), más que lo previsto.",
       "scenarios": [
         {
           "label": "Producto con fechas (bueno)",
@@ -303,8 +303,8 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición. Gatillo: cierre >13,00 con volumen ≥1,5x → limitada 28 acciones. Si cierra <10,28: descartada.",
-      "status": "Próximo"
+      "plan": "Sin posición. Gatillo >13 lejos; invalida <10,28 (a −4,9%).",
+      "status": "Resuelto"
     },
     {
       "id": "C-030",
@@ -313,7 +313,7 @@
       "event": "Nvidia: hoy vence el plazo del 10-Q demorado (si no presenta, aviso de Nasdaq); DOJ acusó a 3 personas por desviar chips a China",
       "impact": "Alto",
       "assets": "QQQ, PENG, SPY",
-      "scenario": "Presenta en plazo y sin reexpresión 60% (alivio, NVDA +3-6%)",
+      "scenario": "Al cierre sin confirmación de que presentó el 10-Q. NVDA 132,89 (+2,4%), ~130,7 after-hours (−1,6%). Se resuelve en la pre-apertura del 10/12.",
       "scenarios": [
         {
           "label": "Presenta limpio (bueno)",
@@ -573,14 +573,14 @@
           "met": false
         }
       ],
-      "note": "145,08 (8/12, −1,4%): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
+      "note": "146,37 (9/12, +0,9%): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
     },
     {
       "asset": "AVAV",
       "name": "AeroVironment",
       "trigger": "Cierre >112 el 9 o 10/12 con volumen ≥1,5x y guía FY27 mantenida (balance 8/12)",
       "status": "Observando",
-      "state": "esperando",
+      "state": "activado",
       "levels": {
         "trigger": 112.0,
         "target": 130.0
@@ -592,14 +592,14 @@
         },
         {
           "text": "Cierre > 112",
-          "met": false
+          "met": true
         },
         {
           "text": "con volumen ≥1,5x",
-          "met": false
+          "met": true
         }
       ],
-      "note": "104,71 al cierre del 8/12. Superó (BPA 0,89 vs 0,46) y SUBIÓ guía FY27 (ingresos 2.175-2.275M, BPA 3,50-3,82); ~+10% after-hours. Gatillo: cierre >112 con volumen ≥1,5x hoy o mañana; no se persigue. P-020."
+      "note": "Gatillo cumplido 9/12: cierre 139,98 (+33,7%) con volumen IEX 7,9x el promedio. La revisión del 11/12 decide la limitada de 3 acciones (~USD 420). Ojo: ya superó el objetivo de P-020 (130); no se persigue. Invalida <85."
     },
     {
       "asset": "LULU",
@@ -621,7 +621,7 @@
           "met": false
         }
       ],
-      "note": "Descartada 8/12: cuarto recorte de la guía de ingresos (10.260-10.360M) y el BPA 'subido' depende de reintegros de aranceles; 89,30 after-hours (−7%). P-022 sigue abierta hasta su vencimiento."
+      "note": "Descartada 8/12: cuarto recorte de la guía de ingresos. 9/12: 99,65 (+3,8%), rebote sin cambio de tesis. P-022 sigue abierta hasta su vencimiento."
     },
     {
       "asset": "RIVN",
@@ -636,7 +636,7 @@
       "conditions": [
         {
           "text": "Autonomy Day 9/12",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 13,00",
@@ -647,7 +647,7 @@
           "met": false
         }
       ],
-      "note": "11,85 (8/12). Autonomy Day hoy; el 8/12 ya anticipó Point to Point manos libres (riesgo de vender con la noticia). Gatillo >13,00 con volumen. Invalida <10,28. P-021."
+      "note": "10,805 (9/12, −8,8%): el Autonomy Day (robotaxi D2 para Uber desde 2028) se vendió. Gatillo >13 lejos; invalida <10,28 (a −4,9%). P-021."
     },
     {
       "asset": "IAG",
@@ -677,7 +677,7 @@
           "met": true
         }
       ],
-      "note": "18,24 (8/12). Oro ~3.800 (+0,2%). Riesgo hoy: Fed halcón con dólar fuerte. Gatillo >20 o rebote desde 17,00-17,50. Invalida <15,50. P-023."
+      "note": "18,72 (9/12, +2,7%) con el oro firme tras un FOMC sin halconazo (GLD +2,4%). Gatillo >20 o rebote desde 17,00-17,50. Invalida <15,50. P-023."
     }
   ],
   "predictions": {
@@ -1140,7 +1140,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (CNN y alternative.me no accesibles desde la tarea). VIX 22,6 (+3,5%) antes de la Fed: PENG (stop a −4,4%) es la posición más expuesta."
+    "note": "Índices sin actualizar (CNN y alternative.me no accesibles desde la tarea). FOMC sin sorpresa: el S&P se recuperó de −0,8% a plano; PENG rozó su stop (mínimo 38,86 vs 38,12)."
   },
   "news_date": "2026-12-09"
 }
