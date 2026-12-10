@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T21:50:47Z",
-  "updated_by": "Cierre 9/12",
+  "updated_at": "2026-12-10T11:24:24Z",
+  "updated_by": "Pre-apertura 10/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -41,21 +41,21 @@
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+0,6% desde la entrada (724,61, plano). FOMC base sin sorpresa; mañana CPI 10:30. Trailing 8% (stop 682,01, a −5,9%)."
+      "thesis": "+0,6% desde la entrada (724,61). Futuros −0,6% antes del CPI 10:30. Trailing 8% (stop 682,01, a −5,9%)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+6,5% desde la entrada (352,75, +2,4%, nuevo máximo). El FOMC no fue halcón: el invalidador no se cumplió. Alpaca subió el stop a 324,67."
+      "thesis": "+6,5% desde la entrada (352,75, máximo). Oro −1,5% en la noche (~3.760) antes del CPI. Stop 324,67 (a −8%)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−0,1% desde la entrada (653,61, +0,6%). FOMC base y Broadcom supera: 2ª unidad con 2 de 5 condiciones; faltan cierre 10/12 >640, CPI no caliente y 10-Q de Nvidia. Stop 594,41."
+      "thesis": "−0,1% desde la entrada (653,61). Nvidia presentó el 10-Q en plazo: 3 de 5 condiciones para la 2ª unidad; faltan CPI no caliente y cierre hoy >640 (futuros −1%). Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
@@ -69,44 +69,31 @@
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−3,9% desde la entrada (33,29, +2,2%). Próximo: INDEC IPC 15/12. Invalida cierre <30,70 (a −7,8%); stop 27,80."
+      "thesis": "−3,9% desde la entrada (33,29, +2,2%). Riesgo país 911 pb tras la Fed. Próximo: IPC INDEC 15/12. Invalida <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−4,5% desde la entrada (50,61, +2,8%). Invalida cierre <48 (a −5,2%); stop 43,16. Brent sin dato verificado hoy."
+      "thesis": "−4,5% desde la entrada (50,61, +2,8%). Riesgo país 911 y Brent ~89-90. Invalida cierre <48 (a −5,2%); stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "−7,0% desde la entrada (40,90, +2,5%; mínimo 38,86, rozó el stop). MU +11% y Broadcom supera. Stop 38,12 (a −6,8%); invalida <36; prueba de fondo: Micron 17/12."
+      "thesis": "−7,0% desde la entrada (40,90). RBC destaca la durabilidad del ciclo DRAM y Samsung/SK Hynix +3%, pero Nasdaq −1% pre-market. Stop 38,12 (a −6,8%); invalida <36; Micron 17/12."
     }
   },
-  "headline": "Fed en el escenario base (+25 pb, 2 subas en 2027) y Broadcom supera: mañana CPI 10:30 y el 10-Q de Nvidia (sin confirmar) deciden la 2ª unidad de QQQ. AVAV activó su gatillo (+34%): decide la revisión del 11/12. PENG a 6,8% del stop.",
+  "headline": "CPI hoy 10:30 con futuros ya en baja (Nasdaq 100 −1%, oro −1,5%): núcleo esperado 0,2%. Nvidia presentó su 10-Q en plazo (con advertencias de multas): suma la 3ª de 5 condiciones para la 2ª unidad de QQQ.",
   "news": [
     {
-      "title": "Futuros caen antes de la Fed: suba de 25 pb descontada al 95%, la clave son los dots de 2027",
-      "summary": "Futuros S&P 500 −0,3/−0,5%, Nasdaq 100 −0,3/−0,8% y Dow −0,2/−0,35% antes de la última reunión del año (decisión 16:00 ARG, conferencia de Warsh 16:30). 10 años en 5,00%, VIX 22,6, oro ~3.800 y Brent ~90,8. Asia cerró en baja (Nikkei −1,1%, Hang Seng −1%).",
-      "why": "Evento binario para toda la cartera: dots con 3+ subas en 2027 sería el invalidador de GLD y frenaría la 2ª unidad de QQQ; BIL gana con tasas más altas. No se opera antes del anuncio.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "source": "Yahoo Finance",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "GLD",
-        "BIL"
-      ]
-    },
-    {
-      "title": "Nvidia: hoy vence el plazo del 10-Q demorado; el DOJ acusa a tres personas por desviar sus chips a China",
-      "summary": "Nvidia tiene hasta hoy para presentar el 10-Q que demoró por debilidades materiales de control interno; si no lo hace, Nasdaq le envía un aviso y tiene hasta 180 días para regularizar. Ayer el DOJ acusó a tres personas por desviar tecnología de Nvidia a China y la empresa dijo que coopera.",
-      "why": "Un 10-Q limpio es condición para la 2ª unidad de QQQ. Si no se presenta o reexpresa, se revisa el pilar de QQQ y presiona a los semis (PENG, cerca de su stop).",
-      "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/",
-      "source": "Motley Fool",
+      "title": "Nvidia presentó el 10-Q en plazo: advierte multas por exportaciones e investigaciones; Huang cobra USD 1",
+      "summary": "Nvidia presentó el 10-Q demorado el 9/12 después del cierre, dentro del plazo de gracia. Mantiene las debilidades materiales de control interno, advierte posibles multas materiales por envíos a Taiwán sujetos a controles de exportación y varias investigaciones. Sin reexpresión reportada. NVDA +0,5% en el pre-market.",
+      "why": "Era condición para la 2ª unidad de QQQ y queda cumplida (3 de 5). Las multas siguen como riesgo del pilar 'flujo/múltiplos' de QQQ y pesan sobre semis (PENG, a 7% de su stop).",
+      "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
+      "source": "MarketWatch",
       "assets": [
         "QQQ",
         "PENG",
@@ -114,11 +101,24 @@
       ]
     },
     {
-      "title": "Riesgo país sube a 942 pb y el Merval cae 1,5% antes del feriado; YPF −2,2%",
-      "summary": "En la rueda del lunes 7/12 (el 8 fue feriado) el riesgo país subió 19 pb a 942, el Merval cayó 1,5% y el ADR de YPF 2,2%. MEP ~1.659 y CCL ~1.758 con oficial en 1.645. Hoy Argentina vuelve a operar con el Brent ~90,8.",
-      "why": "Riesgo país en suba y Brent en baja golpean los dos pilares de YPF y VIST. VIST está a 2,5% de su invalidador (cierre <48) e YPF a 5,7% del suyo (<30,70).",
-      "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-sube-otra-vez-en-un-dia-de-actividad-financiera-reducida/",
-      "source": "El Cronista",
+      "title": "Futuros en baja antes del CPI: Adobe −5%, Broadcom sube y el oro cae 1,5%",
+      "summary": "Futuros S&P −0,6%, Nasdaq 100 −1% y Dow −0,5/−0,7% antes del CPI de noviembre (10:30 ARG; núcleo esperado +0,2% m/m tras tres 0,3%). Adobe −5,3% por guía anual debajo; Broadcom +1,5/4% tras subir su guía de IA. Oro −1,5% (~3.755-3.775), 10 años 4,94%, Brent ~89-90.",
+      "why": "El CPI decide la 2ª unidad de QQQ: si sale caliente y QQQ cierra <640,5 se pospone al 18/12. GLD (mayor posición de riesgo del Conservador) arranca −1,5% después de su máximo de ayer.",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026",
+      "source": "Saxo",
+      "assets": [
+        "QQQ",
+        "SPY",
+        "GLD",
+        "BIL"
+      ]
+    },
+    {
+      "title": "Bonos argentinos resisten la Fed: riesgo país 911 pb y Merval +2,3%",
+      "summary": "Tras la suba de la Fed, el Merval ganó 2,3% en pesos (3% en dólares) y el riesgo país cerró en 911 pb (942 el 7/12). Mayorista 1.625, MEP ~1.658 y CCL ~1.737. YPF cerró 33,29 (+2,2%) y VIST 50,61 (+2,8%).",
+      "why": "El riesgo país bajo 1.000 sostiene el pilar de YPF y VIST, que se alejan de sus invalidadores (<30,70 y <48). Próximo test: IPC de INDEC el 15/12.",
+      "url": "https://diarioneuquino.com.ar/los-bonos-argentinos-resistieron-la-suba-de-tasas-de-la-fed-el-merval-gano-23-y-el-riesgo-pais-cerro-en-911-puntos/",
+      "source": "Diario Neuquino",
       "assets": [
         "YPF",
         "VIST"
@@ -310,10 +310,10 @@
       "id": "C-030",
       "date": "2026-12-09",
       "time": "Fin del día",
-      "event": "Nvidia: hoy vence el plazo del 10-Q demorado (si no presenta, aviso de Nasdaq); DOJ acusó a 3 personas por desviar chips a China",
+      "event": "Nvidia: 10-Q demorado (plazo 9/12)",
       "impact": "Alto",
       "assets": "QQQ, PENG, SPY",
-      "scenario": "Al cierre sin confirmación de que presentó el 10-Q. NVDA 132,89 (+2,4%), ~130,7 after-hours (−1,6%). Se resuelve en la pre-apertura del 10/12.",
+      "scenario": "Presentó en plazo (Parcial): sin reexpresión reportada, pero advierte multas por exportaciones a Taiwán e investigaciones; Huang a USD 1. NVDA +0,5% pre-market.",
       "scenarios": [
         {
           "label": "Presenta limpio (bueno)",
@@ -331,17 +331,17 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin 2ª unidad de QQQ si no presenta o reexpresa; PENG solo stop o invalidador; stops sin cambios.",
-      "status": "Próximo"
+      "plan": "Cumple la condición de la 2ª unidad de QQQ. Multas: riesgo abierto del pilar 'flujo/múltiplos'. Stops sin cambios.",
+      "status": "Resuelto"
     },
     {
       "id": "C-008",
       "date": "2026-12-10",
       "time": "10:30",
-      "event": "CPI de noviembre (nowcast Cleveland núcleo +0,21%; Continuum núcleo 0,3% y general ~0,0% m/m)",
+      "event": "CPI de noviembre (consenso: general −0,1% m/m y 3,7% i.a.; núcleo +0,2% m/m y 2,9% i.a.)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "En línea 45% (núcleo 0,2-0,3%): neutro",
+      "scenario": "En línea 45% (núcleo 0,2%): neutro",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -349,17 +349,17 @@
           "tone": "neutro"
         },
         {
-          "label": "Frío, alivio (bueno)",
+          "label": "Caliente (malo)",
           "prob": 0.3,
-          "tone": "bueno"
+          "tone": "malo"
         },
         {
-          "label": "Caliente (malo)",
+          "label": "Frío, alivio (bueno)",
           "prob": 0.25,
-          "tone": "malo"
+          "tone": "bueno"
         }
       ],
-      "plan": "Caliente y QQQ −2%: 2ª unidad de QQQ pasa al 18/12. En línea o frío (con Fed no halcón): la revisión del 11/12 la confirma. Stops sin cambios.",
+      "plan": "Caliente y QQQ cierra <640,5 (−2%): 2ª unidad de QQQ pasa al 18/12. En línea o frío: la revisión del 11/12 la confirma si QQQ cierra >640. Stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -599,7 +599,7 @@
           "met": true
         }
       ],
-      "note": "Gatillo cumplido 9/12: cierre 139,98 (+33,7%) con volumen IEX 7,9x el promedio. La revisión del 11/12 decide la limitada de 3 acciones (~USD 420). Ojo: ya superó el objetivo de P-020 (130); no se persigue. Invalida <85."
+      "note": "Gatillo cumplido 9/12: 139,98 (+33,7%) con volumen 7,9x. Decide la revisión del 11/12 (3 acciones ~USD 420); no se persigue, ya superó el objetivo 130 de P-020. Invalida <85."
     },
     {
       "asset": "LULU",
@@ -677,7 +677,7 @@
           "met": true
         }
       ],
-      "note": "18,72 (9/12, +2,7%) con el oro firme tras un FOMC sin halconazo (GLD +2,4%). Gatillo >20 o rebote desde 17,00-17,50. Invalida <15,50. P-023."
+      "note": "18,72 (9/12, +2,7%). Oro −1,5% en la noche antes del CPI: gatillo >20 o rebote desde 17,00-17,50. Invalida <15,50. P-023."
     }
   ],
   "predictions": {
@@ -1140,7 +1140,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar (CNN y alternative.me no accesibles desde la tarea). FOMC sin sorpresa: el S&P se recuperó de −0,8% a plano; PENG rozó su stop (mínimo 38,86 vs 38,12)."
+    "note": "Índices sin actualizar: CNN y alternative.me siguen bloqueados para la tarea (último dato 27/11 y 30/11). Hoy: VIX 20,7 y BTC −4% en 24 h (~48.200) indican que el miedo sigue alto."
   },
-  "news_date": "2026-12-09"
+  "news_date": "2026-12-10"
 }
