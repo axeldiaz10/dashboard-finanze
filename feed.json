@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T11:24:24Z",
-  "updated_by": "Pre-apertura 10/12",
+  "updated_at": "2026-12-10T21:44:39Z",
+  "updated_by": "Cierre 10/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,59 +34,59 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "La Fed subió 25 pb (4,00-4,25%) y proyecta 2 subas más en 2027: pilar 'tasa corta alta' reforzado. 91,465. Sin stop por regla."
+      "thesis": "CPI en línea y 10 años ~4,92%: 'tasa corta alta' intacta. 91,475 (0,0%) en un día de S&P −2,9%. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+0,6% desde la entrada (724,61). Futuros −0,6% antes del CPI 10:30. Trailing 8% (stop 682,01, a −5,9%)."
+      "thesis": "−2,3% desde la entrada (703,47, −2,9%): venta amplia pese al CPI en línea. Trailing 8% (stop 682,01, a −3,1%)."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+6,5% desde la entrada (352,75, máximo). Oro −1,5% en la noche (~3.760) antes del CPI. Stop 324,67 (a −8%)."
+      "thesis": "+2,1% desde la entrada (338,21, −4,1%, cerró en el mínimo). Causa no verificada (toma de ganancias). Stop 324,67 (a −4,0%)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−0,1% desde la entrada (653,61). Nvidia presentó el 10-Q en plazo: 3 de 5 condiciones para la 2ª unidad; faltan CPI no caliente y cierre hoy >640 (futuros −1%). Stop 594,41."
+      "thesis": "−3,3% desde la entrada (632,21). Cierre <640: la 2ª unidad no se confirma; se reevalúa el 18/12 (después de Oracle y Micron). Stop 594,41 (a −6%)."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+1,8% desde la entrada (18,825, +1,6%), sin noticias. Trailing 20% (stop 15,19 ≈ invalidador <15). P-007 objetivo 21."
+      "thesis": "+0,1% desde la entrada (18,51, −1,7%), sin noticias. Trailing 20% (stop 15,19 ≈ invalidador <15). P-007 objetivo 21."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−3,9% desde la entrada (33,29, +2,2%). Riesgo país 911 pb tras la Fed. Próximo: IPC INDEC 15/12. Invalida <30,70; stop 27,80."
+      "thesis": "−3,8% desde la entrada (33,35, +0,2%): aguantó la venta de EE.UU. Próximo: IPC INDEC 15/12. Invalida <30,70; stop 27,80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−4,5% desde la entrada (50,61, +2,8%). Riesgo país 911 y Brent ~89-90. Invalida cierre <48 (a −5,2%); stop 43,16."
+      "thesis": "−4,3% desde la entrada (50,74, +0,3%). Invalida cierre <48 (a −5,4%); stop 43,16."
     },
     "PENG": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Penguin Solutions",
       "conviction": "Baja",
-      "thesis": "−7,0% desde la entrada (40,90). RBC destaca la durabilidad del ciclo DRAM y Samsung/SK Hynix +3%, pero Nasdaq −1% pre-market. Stop 38,12 (a −6,8%); invalida <36; Micron 17/12."
+      "thesis": "−11,3% desde la entrada (39,02, −4,6%; mínimo 38,915). Stop 38,12 a −2,3%: probable salida por regla si sigue la venta de semis. Invalida <36; Micron 17/12."
     }
   },
-  "headline": "CPI hoy 10:30 con futuros ya en baja (Nasdaq 100 −1%, oro −1,5%): núcleo esperado 0,2%. Nvidia presentó su 10-Q en plazo (con advertencias de multas): suma la 3ª de 5 condiciones para la 2ª unidad de QQQ.",
+  "headline": "Venta amplia pese a un CPI en línea (S&P −2,9%, QQQ −3,3%, oro −4%): la 2ª unidad de QQQ queda pospuesta y PENG cierra a 2,3% de su stop. Sin órdenes para mañana.",
   "news": [
     {
       "title": "Nvidia presentó el 10-Q en plazo: advierte multas por exportaciones e investigaciones; Huang cobra USD 1",
@@ -341,7 +341,7 @@
       "event": "CPI de noviembre (consenso: general −0,1% m/m y 3,7% i.a.; núcleo +0,2% m/m y 2,9% i.a.)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "En línea 45% (núcleo 0,2%): neutro",
+      "scenario": "En línea (general −0,1% m/m, 3,7% i.a.; núcleo 0,2% m/m), pero el mercado cayó −3% (inflación que no baja + IA). Parcial.",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -359,8 +359,8 @@
           "tone": "bueno"
         }
       ],
-      "plan": "Caliente y QQQ cierra <640,5 (−2%): 2ª unidad de QQQ pasa al 18/12. En línea o frío: la revisión del 11/12 la confirma si QQQ cierra >640. Stops sin cambios.",
-      "status": "Próximo"
+      "plan": "Cumplido: QQQ cerró 632 <640 → 2ª unidad pospuesta a la revisión del 18/12.",
+      "status": "Resuelto"
     },
     {
       "id": "C-027",
@@ -369,7 +369,7 @@
       "event": "Vence el financiamiento del gobierno de EE.UU. (~16% de cierre)",
       "impact": "Bajo",
       "assets": "SPY, QQQ, BIL",
-      "scenario": "—",
+      "scenario": "~16% de cierre (6/12); al 7/12 sin acuerdo. Sin confirmación verificada de prórroga al 10/12.",
       "scenarios": [],
       "plan": "No hacer nada; si cierra, pueden demorarse datos.",
       "status": "Próximo"
@@ -573,7 +573,7 @@
           "met": false
         }
       ],
-      "note": "146,37 (9/12, +0,9%): sin gatillo, lejos de 160 y arriba de 138-142. Invalida cierre <136,70."
+      "note": "140,71 (10/12, −3,9%): entró en la zona 138-142; falta ver que aguante (cierre de vuelta arriba). Invalida cierre <136,70."
     },
     {
       "asset": "AVAV",
@@ -599,7 +599,7 @@
           "met": true
         }
       ],
-      "note": "Gatillo cumplido 9/12: 139,98 (+33,7%) con volumen 7,9x. Decide la revisión del 11/12 (3 acciones ~USD 420); no se persigue, ya superó el objetivo 130 de P-020. Invalida <85."
+      "note": "139,92 (10/12, 0,0%): sostuvo la suba pese a la venta. Decide la revisión del 11/12 (3 acciones ~USD 420); ya superó el objetivo 130 de P-020. Invalida <85."
     },
     {
       "asset": "LULU",
@@ -621,7 +621,7 @@
           "met": false
         }
       ],
-      "note": "Descartada 8/12: cuarto recorte de la guía de ingresos. 9/12: 99,65 (+3,8%), rebote sin cambio de tesis. P-022 sigue abierta hasta su vencimiento."
+      "note": "Descartada 8/12: cuarto recorte de guía. 10/12: 94,17 (−5,5%). P-022 sigue abierta hasta su vencimiento."
     },
     {
       "asset": "RIVN",
@@ -647,7 +647,7 @@
           "met": false
         }
       ],
-      "note": "10,805 (9/12, −8,8%): el Autonomy Day (robotaxi D2 para Uber desde 2028) se vendió. Gatillo >13 lejos; invalida <10,28 (a −4,9%). P-021."
+      "note": "11,015 (10/12, +1,9%). Gatillo >13 lejos; invalida <10,28 (a −6,7%). P-021."
     },
     {
       "asset": "IAG",
@@ -677,7 +677,7 @@
           "met": true
         }
       ],
-      "note": "18,72 (9/12, +2,7%). Oro −1,5% en la noche antes del CPI: gatillo >20 o rebote desde 17,00-17,50. Invalida <15,50. P-023."
+      "note": "17,62 (10/12, −5,9%) con el oro −4%: se acerca a la zona 17,00-17,50; gatillo si rebota desde ahí y vuelve >17,50. Invalida <15,50. P-023."
     }
   ],
   "predictions": {
@@ -1140,7 +1140,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar: CNN y alternative.me siguen bloqueados para la tarea (último dato 27/11 y 30/11). Hoy: VIX 20,7 y BTC −4% en 24 h (~48.200) indican que el miedo sigue alto."
+    "note": "Índices sin actualizar (CNN y alternative.me bloqueados para la tarea). Hoy ~95% del S&P bajó y BTC cayó <48.000: miedo alto; SPY y PENG quedan cerca de sus stops."
   },
   "news_date": "2026-12-10"
 }
