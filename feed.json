@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T21:44:39Z",
-  "updated_by": "Cierre 10/12",
+  "updated_at": "2026-12-11T11:19:52Z",
+  "updated_by": "Pre-apertura 11/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -86,14 +86,14 @@
       "thesis": "−11,3% desde la entrada (39,02, −4,6%; mínimo 38,915). Stop 38,12 a −2,3%: probable salida por regla si sigue la venta de semis. Invalida <36; Micron 17/12."
     }
   },
-  "headline": "Venta amplia pese a un CPI en línea (S&P −2,9%, QQQ −3,3%, oro −4%): la 2ª unidad de QQQ queda pospuesta y PENG cierra a 2,3% de su stop. Sin órdenes para mañana.",
+  "headline": "Tercera rueda de venta por IA: futuros Nasdaq −1% tras el freno de Nscale; PENG a ~3% de su stop y el Brent (~87) cerca del umbral 85 de YPF/VIST. Sin órdenes para hoy.",
   "news": [
     {
-      "title": "Nvidia presentó el 10-Q en plazo: advierte multas por exportaciones e investigaciones; Huang cobra USD 1",
-      "summary": "Nvidia presentó el 10-Q demorado el 9/12 después del cierre, dentro del plazo de gracia. Mantiene las debilidades materiales de control interno, advierte posibles multas materiales por envíos a Taiwán sujetos a controles de exportación y varias investigaciones. Sin reexpresión reportada. NVDA +0,5% en el pre-market.",
-      "why": "Era condición para la 2ª unidad de QQQ y queda cumplida (3 de 5). Las multas siguen como riesgo del pilar 'flujo/múltiplos' de QQQ y pesan sobre semis (PENG, a 7% de su stop).",
-      "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
-      "source": "MarketWatch",
+      "title": "Nscale frena el centro de datos para Anthropic por falta de financiamiento",
+      "summary": "Nscale (respaldada por Nvidia) está deteniendo la construcción de su campus Monarch en West Virginia, pensado para Anthropic, porque el financiamiento del proyecto no se concretó; su directorio evalúa vender el sitio. Futuros Nasdaq 100 −1/−1,2%, VIX ~26, Europa −2% y Kospi −4%.",
+      "why": "Golpea el pilar 'gasto en IA' de QQQ y el 'rebote de semis' de PENG, que abre a ~3% de su trailing (38,12). La duda pasa del retorno de la IA a cómo se financia la infraestructura.",
+      "url": "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/",
+      "source": "Premarket Daily",
       "assets": [
         "QQQ",
         "PENG",
@@ -101,59 +101,29 @@
       ]
     },
     {
-      "title": "Futuros en baja antes del CPI: Adobe −5%, Broadcom sube y el oro cae 1,5%",
-      "summary": "Futuros S&P −0,6%, Nasdaq 100 −1% y Dow −0,5/−0,7% antes del CPI de noviembre (10:30 ARG; núcleo esperado +0,2% m/m tras tres 0,3%). Adobe −5,3% por guía anual debajo; Broadcom +1,5/4% tras subir su guía de IA. Oro −1,5% (~3.755-3.775), 10 años 4,94%, Brent ~89-90.",
-      "why": "El CPI decide la 2ª unidad de QQQ: si sale caliente y QQQ cierra <640,5 se pospone al 18/12. GLD (mayor posición de riesgo del Conservador) arranca −1,5% después de su máximo de ayer.",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026",
-      "source": "Saxo",
-      "assets": [
-        "QQQ",
-        "SPY",
-        "GLD",
-        "BIL"
-      ]
-    },
-    {
-      "title": "Bonos argentinos resisten la Fed: riesgo país 911 pb y Merval +2,3%",
-      "summary": "Tras la suba de la Fed, el Merval ganó 2,3% en pesos (3% en dólares) y el riesgo país cerró en 911 pb (942 el 7/12). Mayorista 1.625, MEP ~1.658 y CCL ~1.737. YPF cerró 33,29 (+2,2%) y VIST 50,61 (+2,8%).",
-      "why": "El riesgo país bajo 1.000 sostiene el pilar de YPF y VIST, que se alejan de sus invalidadores (<30,70 y <48). Próximo test: IPC de INDEC el 15/12.",
-      "url": "https://diarioneuquino.com.ar/los-bonos-argentinos-resistieron-la-suba-de-tasas-de-la-fed-el-merval-gano-23-y-el-riesgo-pais-cerro-en-911-puntos/",
-      "source": "Diario Neuquino",
+      "title": "Petróleo en baja: Brent ~86-88 por apuestas a más oferta del Golfo",
+      "summary": "El Brent cae a la zona de 86-88 y el WTI a ~78-80: CENTCOM informa exportaciones récord desde el Golfo Pérsico y Goldman espera que lleguen al 98% del promedio de 2025, pese a los ataques iraníes a buques. Los datos de seguimiento de tanqueros muestran flujos menores, así que hay dudas.",
+      "why": "El pilar 'Brent >85' de YPF y VIST queda a 1-3 USD del umbral; ambas indican −3% antes de la apertura. Brent <85 dos días o VIST cierre <48 activan la venta por regla.",
+      "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply",
+      "source": "FinScans",
       "assets": [
         "YPF",
         "VIST"
       ]
+    },
+    {
+      "title": "Trump extenderá la tregua comercial con China y se reunirá con Xi en el G20",
+      "summary": "Trump dijo el 10/12 que EE.UU. y China extenderán la tregua que vencía el 10/1 (sin nueva fecha) y que verá a Xi la semana próxima en el G20 de Doral, Florida. EE.UU. posterga nuevos aranceles a chips chinos. Los aranceles 301 al resto de los socios siguen propuestos.",
+      "why": "Baja el riesgo del catalizador C-010 (Alto): subimos la extensión de 50% a 75%. Alivia a QQQ y reabre la discusión sobre EEM, que sigue sin orden mientras el dólar esté fuerte.",
+      "url": "https://www.ttnews.com/articles/trump-china-extend-truce",
+      "source": "Transport Topics / AP",
+      "assets": [
+        "QQQ",
+        "SPY"
+      ]
     }
   ],
   "catalysts": [
-    {
-      "id": "C-006",
-      "date": "2026-12-04",
-      "time": "10:30",
-      "event": "Empleo de noviembre",
-      "impact": "Alto",
-      "assets": "QQQ, IWM, SPY, GLD, BIL",
-      "scenario": "Mixto: nóminas −6k pero desempleo 4,0%; 10 años −10 pb; QQQ −2,6% por la venta de IA",
-      "scenarios": [
-        {
-          "label": "Fuerte, más subas (malo)",
-          "prob": 0.3,
-          "tone": "malo"
-        },
-        {
-          "label": "En línea (neutro)",
-          "prob": 0.5,
-          "tone": "neutro"
-        },
-        {
-          "label": "Débil, alivio (bueno)",
-          "prob": 0.2,
-          "tone": "bueno"
-        }
-      ],
-      "plan": "Cumplido: sin compras antes de la Fed.",
-      "status": "Resuelto"
-    },
     {
       "id": "C-028",
       "date": "2026-12-07",
@@ -365,13 +335,24 @@
     {
       "id": "C-027",
       "date": "2026-12-11",
-      "time": "Fin del día",
-      "event": "Vence el financiamiento del gobierno de EE.UU. (~16% de cierre)",
+      "time": "23:59",
+      "event": "Vence el financiamiento del gobierno de EE.UU. (la Cámara aprobó prórroga al 19/3; falta el Senado)",
       "impact": "Bajo",
       "assets": "SPY, QQQ, BIL",
-      "scenario": "~16% de cierre (6/12); al 7/12 sin acuerdo. Sin confirmación verificada de prórroga al 10/12.",
-      "scenarios": [],
-      "plan": "No hacer nada; si cierra, pueden demorarse datos.",
+      "scenario": "Se aprueba o lapso breve sin efecto 80%",
+      "scenarios": [
+        {
+          "label": "Se aprueba o lapso breve (neutro)",
+          "prob": 0.8,
+          "tone": "neutro"
+        },
+        {
+          "label": "Cierre de días/semanas (malo)",
+          "prob": 0.2,
+          "tone": "malo"
+        }
+      ],
+      "plan": "No hacer nada. Si hay cierre, se demoran PPI (15/12) y ventas minoristas (16/12); stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -518,28 +499,28 @@
       "id": "C-010",
       "date": "2027-01-10",
       "time": "A confirmar",
-      "event": "Vence la tregua EE.UU.-China; aranceles 301 en consulta",
+      "event": "Tregua EE.UU.-China (Trump anunció que la extiende; reunión con Xi en el G20 la semana próxima)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY",
-      "scenario": "Extensión o negociación 50%",
+      "scenario": "Se formaliza la extensión 75%",
       "scenarios": [
         {
           "label": "Extensión (bueno)",
-          "prob": 0.5,
+          "prob": 0.75,
           "tone": "bueno"
         },
         {
           "label": "Avanzan aranceles (malo)",
-          "prob": 0.35,
+          "prob": 0.15,
           "tone": "malo"
         },
         {
           "label": "Escalada (malo)",
-          "prob": 0.15,
+          "prob": 0.1,
           "tone": "malo"
         }
       ],
-      "plan": "Sin compras de QQQ ni emergentes esa semana si no hay acuerdo. Stops sin cambios.",
+      "plan": "Sin compras de QQQ ni emergentes la semana del 10/1 si no hay acuerdo. Si el G20 formaliza la extensión, la revisión del 18/12 puede reabrir EEM (con dólar débil). Stops sin cambios.",
       "status": "Próximo"
     }
   ],
@@ -599,7 +580,7 @@
           "met": true
         }
       ],
-      "note": "139,92 (10/12, 0,0%): sostuvo la suba pese a la venta. Decide la revisión del 11/12 (3 acciones ~USD 420); ya superó el objetivo 130 de P-020. Invalida <85."
+      "note": "139,92 (10/12, 0,0%): sostuvo la suba pese a la venta. Decide la revisión de hoy 11/12 (3 acciones ~USD 420); ya superó el objetivo 130 de P-020. Invalida <85."
     },
     {
       "asset": "LULU",
@@ -1013,23 +994,11 @@
       ]
     },
     "crypto": {
-      "value": 19,
+      "value": 5,
       "label": "Miedo extremo",
       "source": "alternative.me",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-09",
       "history": [
-        {
-          "date": "2026-11-01",
-          "value": 34
-        },
-        {
-          "date": "2026-11-02",
-          "value": 37
-        },
-        {
-          "date": "2026-11-03",
-          "value": 26
-        },
         {
           "date": "2026-11-04",
           "value": 34
@@ -1137,10 +1106,22 @@
         {
           "date": "2026-11-30",
           "value": 19
+        },
+        {
+          "date": "2026-12-02",
+          "value": 12
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5
         }
       ]
     },
-    "note": "Índices sin actualizar (CNN y alternative.me bloqueados para la tarea). Hoy ~95% del S&P bajó y BTC cayó <48.000: miedo alto; SPY y PENG quedan cerca de sus stops."
+    "note": "CNN no se pudo leer (bloqueado); cripto en 5 el 9/12 (alternative.me vía CryptoBriefing), 27 días seguidos en miedo extremo. VIX ~26-27. Con este ánimo los stops cercanos (PENG a 3%, SPY a 3%) pueden ejecutarse en cualquier rueda."
   },
-  "news_date": "2026-12-10"
+  "news_date": "2026-12-11"
 }
