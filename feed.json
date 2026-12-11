@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T11:19:52Z",
-  "updated_by": "Pre-apertura 11/12",
+  "updated_at": "2026-12-11T22:27:55Z",
+  "updated_by": "Revisión semanal 11/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -23,9 +23,9 @@
     },
     "Agresivo": {
       "allocated": 2500,
-      "cash": 1029.12,
+      "cash": 1333.43,
       "stop_pct": 20,
-      "realized": -153.73
+      "realized": -201.42
     }
   },
   "assets": {
@@ -34,59 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "CPI en línea y 10 años ~4,92%: 'tasa corta alta' intacta. 91,475 (0,0%) en un día de S&P −2,9%. Sin stop por regla."
+      "thesis": "Semana +0,1% mientras SPY −3,1%: 'tasa corta alta' y 'volatilidad baja' en camino (Fed 4,00-4,25%, 2 subas más en 2027). Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "−2,3% desde la entrada (703,47, −2,9%): venta amplia pese al CPI en línea. Trailing 8% (stop 682,01, a −3,1%)."
+      "thesis": "Semana −3,1%, −1,8% desde la entrada (707,09). 'Amplitud' y 'tasas' en riesgo, sin dato de ganancias. Trailing 682,01 a −3,5%."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+2,1% desde la entrada (338,21, −4,1%, cerró en el mínimo). Causa no verificada (toma de ganancias). Stop 324,67 (a −4,0%)."
+      "thesis": "+3,1% desde la entrada (341,51); semana −1,8% tras tocar 352,90. 'Inflación' en camino, 'geopolítica' se debilita (Brent −5%). Stop 324,67 (−4,9%)."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−3,3% desde la entrada (632,21). Cierre <640: la 2ª unidad no se confirma; se reevalúa el 18/12 (después de Oracle y Micron). Stop 594,41 (a −6%)."
+      "thesis": "−2,0% desde la entrada (640,95). IA con datos mixtos (AVGO +8,6% hoy), 'flujo/múltiplos' y 'tasas' en riesgo. 2ª unidad: se decide el 18/12. Stop 594,41 (−7,3%)."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+0,1% desde la entrada (18,51, −1,7%), sin noticias. Trailing 20% (stop 15,19 ≈ invalidador <15). P-007 objetivo 21."
+      "thesis": "−1,6% desde la entrada (18,20), semana −3,9% sin noticias. 'Momentum' atrasado, lejos del invalidador <15. Stop 15,19."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−3,8% desde la entrada (33,35, +0,2%): aguantó la venta de EE.UU. Próximo: IPC INDEC 15/12. Invalida <30,70; stop 27,80."
+      "thesis": "−4,2% desde la entrada (33,20). El CEO compró acciones; Brent ~85-86 (−5%) pone en riesgo el pilar 'Brent >85'. Invalida <30,70 o Brent <80. IPC 15/12."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−4,3% desde la entrada (50,74, +0,3%). Invalida cierre <48 (a −5,4%); stop 43,16."
+      "thesis": "−7,0% desde la entrada (49,30, mínimo 48,24). Brent ~85-86: pilar en riesgo serio. Cierre <48 (a −2,6%) o 2° cierre del Brent <85 → venta. Stop 43,16."
     },
-    "PENG": {
+    "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
-      "name": "Penguin Solutions",
+      "name": "AeroVironment",
+      "conviction": "Media",
+      "thesis": "Orden pendiente: limitada GTC 3 a 133 (no persigue el +34% post-balance). Guía FY27 subida y backlog USD 2.000M. Invalida <112 o recorte de guía."
+    },
+    "FSLR": {
+      "profile": "Agresivo",
+      "market": "EE.UU.",
+      "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "−11,3% desde la entrada (39,02, −4,6%; mínimo 38,915). Stop 38,12 a −2,3%: probable salida por regla si sigue la venta de semis. Invalida <36; Micron 17/12."
+      "thesis": "Orden pendiente: limitada DAY 2 a 145,27. Arancel 232 favorece la fabricación local; el retroceso a 140-142 aguantó. Invalida <136,70."
+    },
+    "IAG": {
+      "profile": "Agresivo",
+      "market": "Commodities",
+      "name": "IAMGOLD",
+      "conviction": "Baja",
+      "thesis": "Orden pendiente: limitada DAY 20 a 17,83. Retroceso a 17,27 aguantó; costo de Côté baja desde 2027. Suma exposición al oro con GLD. Invalida <15,50."
     }
   },
-  "headline": "Tercera rueda de venta por IA: futuros Nasdaq −1% tras el freno de Nscale; PENG a ~3% de su stop y el Brent (~87) cerca del umbral 85 de YPF/VIST. Sin órdenes para hoy.",
+  "headline": "Semana −1,9% (SPY −3,1%, BTC −3,3%); desde el inicio −3,3% vs SPY −1,9%. El stop sacó a PENG antes de romper su invalidador; el lunes se programan 3 entradas del Agresivo (AVAV, FSLR, IAG) y VIST/YPF quedan en alerta por el Brent ~85.",
   "news": [
     {
       "title": "Nscale frena el centro de datos para Anthropic por falta de financiamiento",
@@ -161,7 +175,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "GATILLO CUMPLIDO 9/12: cierre 139,98 (+33,7%) con volumen 7,9x. La revisión del 11/12 decide la limitada de 3 acciones (~USD 420; riesgo de entrar tras +34%).",
+      "plan": "Revisión 11/12: limitada GTC 3 AVAV a 133 (retroceso, sin perseguir), vigente hasta el 18/12.",
       "status": "Resuelto"
     },
     {
@@ -339,7 +353,7 @@
       "event": "Vence el financiamiento del gobierno de EE.UU. (la Cámara aprobó prórroga al 19/3; falta el Senado)",
       "impact": "Bajo",
       "assets": "SPY, QQQ, BIL",
-      "scenario": "Se aprueba o lapso breve sin efecto 80%",
+      "scenario": "Resultado sin verificar al cierre del 11/12 (la Cámara aprobó prórroga al 19/3; el Senado seguía negociando). La pre-apertura del lunes lo confirma.",
       "scenarios": [
         {
           "label": "Se aprueba o lapso breve (neutro)",
@@ -380,7 +394,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Si decepciona y QQQ cae >2%: no agregar QQQ esa semana; si recorta capex, revisar 'gasto en IA' (QQQ) y PENG. Stops sin cambios.",
+      "plan": "Sin posición directa. Si decepciona y QQQ cae >2% al día siguiente: no agregar QQQ esa semana. Si recorta capex: revisar 'gasto en IA' de QQQ. Stops sin cambios.",
       "status": "Próximo"
     },
     {
@@ -436,7 +450,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Si >2,2% y riesgo país >1.000: sin ARGT y alerta en YPF/VIST. Si ≤1,9% y riesgo país <1.000: sin acción.",
+      "plan": "Si >2,2% y riesgo país >1.000: sin ARGT y alerta en YPF/VIST. Si ≤1,9%, riesgo país <1.000 y Brent >85: la revisión del 18/12 evalúa 5 ARGT.",
       "status": "Próximo"
     },
     {
@@ -473,7 +487,7 @@
       "time": "18:05",
       "event": "Micron: balance 1T FY27 (guía 61.500M, BPA 38,15); DDR5 spot −21% en noviembre",
       "impact": "Medio",
-      "assets": "PENG, QQQ",
+      "assets": "QQQ (PENG vendida)",
       "scenario": "Guía fuerte 45% (PENG +5-10%)",
       "scenarios": [
         {
@@ -492,7 +506,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Si habla de normalización de DRAM o guía 2T menor: venta de PENG por tesis rota (cierre 17/12). Si guía fuerte: mantener.",
+      "plan": "PENG ya salió por stop el 11/12 (38,04). Micron sirve para el pilar 'gasto en IA' de QQQ, la 2ª unidad (18/12) y una eventual reentrada en PENG con tesis nueva.",
       "status": "Próximo"
     },
     {
@@ -524,21 +538,49 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [],
+  "planned_orders": [
+    {
+      "date": "2026-12-14",
+      "asset": "AVAV",
+      "profile": "Agresivo",
+      "side": "Compra",
+      "type": "Limitada GTC",
+      "qty": 3,
+      "limit": 133.0
+    },
+    {
+      "date": "2026-12-14",
+      "asset": "FSLR",
+      "profile": "Agresivo",
+      "side": "Compra",
+      "type": "Limitada DAY",
+      "qty": 2,
+      "limit": 145.27
+    },
+    {
+      "date": "2026-12-14",
+      "asset": "IAG",
+      "profile": "Agresivo",
+      "side": "Compra",
+      "type": "Limitada DAY",
+      "qty": 20,
+      "limit": 17.83
+    }
+  ],
   "watchlist": [
     {
       "asset": "FSLR",
       "name": "First Solar",
       "trigger": "Cierre >160 con volumen >3,5M, o pullback a 138-142 que aguante",
       "status": "Observando",
-      "state": "esperando",
+      "state": "activado",
       "levels": {
         "trigger": 160.0,
         "zone": [
           138.0,
           142.0
         ],
-        "target": 180.0
+        "target": 170.0
       },
       "conditions": [
         {
@@ -550,11 +592,11 @@
           "met": false
         },
         {
-          "text": "o aguanta 138-142",
-          "met": false
+          "text": "o aguanta 138-142 y cierra >142",
+          "met": true
         }
       ],
-      "note": "140,71 (10/12, −3,9%): entró en la zona 138-142; falta ver que aguante (cierre de vuelta arriba). Invalida cierre <136,70."
+      "note": "144,55 (11/12, +2,7%): aguantó la zona (mínimos 140,56-141,50) y cerró >142. Orden: limitada DAY 2 a 145,27 el lunes. P-025."
     },
     {
       "asset": "AVAV",
@@ -564,7 +606,7 @@
       "state": "activado",
       "levels": {
         "trigger": 112.0,
-        "target": 130.0
+        "target": 160.0
       },
       "conditions": [
         {
@@ -580,7 +622,7 @@
           "met": true
         }
       ],
-      "note": "139,92 (10/12, 0,0%): sostuvo la suba pese a la venta. Decide la revisión de hoy 11/12 (3 acciones ~USD 420); ya superó el objetivo 130 de P-020. Invalida <85."
+      "note": "135,74 (11/12, −3,0%). Orden: limitada GTC 3 a 133 (no persigue el salto), hasta el 18/12. P-024 objetivo 160. Invalida <112."
     },
     {
       "asset": "LULU",
@@ -602,7 +644,7 @@
           "met": false
         }
       ],
-      "note": "Descartada 8/12: cuarto recorte de guía. 10/12: 94,17 (−5,5%). P-022 sigue abierta hasta su vencimiento."
+      "note": "Descartada 8/12: cuarto recorte de guía. 11/12: 95,65. Sale de la lista la semana próxima. P-022 abierta."
     },
     {
       "asset": "RIVN",
@@ -628,21 +670,21 @@
           "met": false
         }
       ],
-      "note": "11,015 (10/12, +1,9%). Gatillo >13 lejos; invalida <10,28 (a −6,7%). P-021."
+      "note": "11,99 (11/12, +8,9%) con 1,8x volumen. Gatillo >13 a +8%; invalida <10,28. P-021."
     },
     {
       "asset": "IAG",
       "name": "IAMGOLD",
       "trigger": "Cierre >20,00 o retroceso a 17,00-17,50 que aguante",
       "status": "Observando",
-      "state": "esperando",
+      "state": "activado",
       "levels": {
         "trigger": 20.0,
         "zone": [
           17.0,
           17.5
         ],
-        "target": 23.0
+        "target": 21.0
       },
       "conditions": [
         {
@@ -650,15 +692,15 @@
           "met": false
         },
         {
-          "text": "o aguanta 17,00-17,50",
-          "met": false
+          "text": "o aguanta 17,00-17,50 y cierra >17,50",
+          "met": true
         },
         {
           "text": "Oro > 3.400",
           "met": true
         }
       ],
-      "note": "17,62 (10/12, −5,9%) con el oro −4%: se acerca a la zona 17,00-17,50; gatillo si rebota desde ahí y vuelve >17,50. Invalida <15,50. P-023."
+      "note": "Mínimo 17,265 y cierre 17,74 (11/12) con 1,5x volumen. Orden: limitada DAY 20 a 17,83 el lunes. P-026 objetivo 21."
     }
   ],
   "predictions": {
@@ -724,15 +766,6 @@
         "entry": 17.93,
         "target": 21,
         "due": "2027-02-26",
-        "probability": 0.45
-      },
-      {
-        "id": "P-008",
-        "asset": "IWM",
-        "direction": "Sube",
-        "entry": 273.85,
-        "target": 280,
-        "due": "2026-12-11",
         "probability": 0.45
       },
       {
@@ -860,11 +893,38 @@
         "target": 23,
         "due": "2027-02-26",
         "probability": 0.4
+      },
+      {
+        "id": "P-024",
+        "asset": "AVAV",
+        "direction": "Sube",
+        "entry": 135.74,
+        "target": 160,
+        "due": "2027-02-26",
+        "probability": 0.4
+      },
+      {
+        "id": "P-025",
+        "asset": "FSLR",
+        "direction": "Sube",
+        "entry": 144.55,
+        "target": 170,
+        "due": "2027-02-26",
+        "probability": 0.4
+      },
+      {
+        "id": "P-026",
+        "asset": "IAG",
+        "direction": "Sube",
+        "entry": 17.74,
+        "target": 21,
+        "due": "2027-02-26",
+        "probability": 0.4
       }
     ],
-    "closed": 1,
+    "closed": 2,
     "hits": 1,
-    "brier": 0.3025
+    "brier": 0.2525
   },
   "phase1": "Fase 1 (simulada en planilla, 17 al 24/11): cartera -3,31% · S&P 500 -2,39% · BTC -8,04%",
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
@@ -1121,7 +1181,7 @@
         }
       ]
     },
-    "note": "CNN no se pudo leer (bloqueado); cripto en 5 el 9/12 (alternative.me vía CryptoBriefing), 27 días seguidos en miedo extremo. VIX ~26-27. Con este ánimo los stops cercanos (PENG a 3%, SPY a 3%) pueden ejecutarse en cualquier rueda."
+    "note": "Miedo extremo en acciones y cripto (cripto 5 el 9/12). Con este ánimo los stops cercanos (SPY a −3,5%, GLD a −4,9%) pueden ejecutarse en cualquier rueda; el de PENG ya se ejecutó el 11/12."
   },
   "news_date": "2026-12-11"
 }
