@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T21:49:54Z",
-  "updated_by": "Planificación 13/12",
+  "updated_at": "2026-12-14T11:19:02Z",
+  "updated_by": "Pre-apertura 14/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -100,40 +100,40 @@
       "thesis": "Orden pendiente: limitada DAY 20 a 17,83. Retroceso a 17,27 aguantó; costo de Côté baja desde 2027. Suma exposición al oro con GLD. Invalida <15,50."
     }
   },
-  "headline": "Semana de examen para la IA y los bancos centrales: Oracle (lun) y Micron (jue) deciden la 2ª unidad de QQQ; IPC argentino (mar) y Brent ~85 deciden VIST/YPF; el lunes se envían AVAV, FSLR e IAG.",
+  "headline": "Oracle (hoy tras el cierre) y la cena Trump-Xi en el G20 marcan el tono de IA y comercio; Brent rebota a 85,5 y aleja a VIST/YPF del invalidador; enviadas AVAV, FSLR e IAG.",
   "news": [
     {
-      "title": "Nscale frena el centro de datos para Anthropic por falta de financiamiento",
-      "summary": "Nscale (respaldada por Nvidia) está deteniendo la construcción de su campus Monarch en West Virginia, pensado para Anthropic, porque el financiamiento del proyecto no se concretó; su directorio evalúa vender el sitio. Futuros Nasdaq 100 −1/−1,2%, VIX ~26, Europa −2% y Kospi −4%.",
-      "why": "Golpea el pilar 'gasto en IA' de QQQ y el 'rebote de semis' de PENG, que abre a ~3% de su trailing (38,12). La duda pasa del retorno de la IA a cómo se financia la infraestructura.",
-      "url": "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/",
-      "source": "Premarket Daily",
+      "title": "Oracle reporta hoy: el próximo examen para el trade de IA",
+      "summary": "Oracle publica su 2T FY27 después del cierre. Consenso: BPA aj. 1,88 (whisper 1,97) e ingresos USD 21.310M (+33%). La acción cayó ~42% desde el último balance por dudas sobre flujo libre negativo (−5B) y un capex de 90-95B financiado con deuda.",
+      "why": "Define el pilar 'gasto en IA' de QQQ y la 2ª unidad del Moderado: si decepciona y QQQ cierra el 15/12 <630, no se agrega QQQ esta semana.",
+      "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+      "source": "Finviz",
       "assets": [
         "QQQ",
-        "PENG",
         "SPY"
       ]
     },
     {
-      "title": "Petróleo en baja: Brent ~86-88 por apuestas a más oferta del Golfo",
-      "summary": "El Brent cae a la zona de 86-88 y el WTI a ~78-80: CENTCOM informa exportaciones récord desde el Golfo Pérsico y Goldman espera que lleguen al 98% del promedio de 2025, pese a los ataques iraníes a buques. Los datos de seguimiento de tanqueros muestran flujos menores, así que hay dudas.",
-      "why": "El pilar 'Brent >85' de YPF y VIST queda a 1-3 USD del umbral; ambas indican −3% antes de la apertura. Brent <85 dos días o VIST cierre <48 activan la venta por regla.",
-      "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply",
-      "source": "FinScans",
+      "title": "G20 en Doral: cena Trump-Xi con la tregua comercial en juego",
+      "summary": "La cumbre del G20 arranca hoy en Miami (14-15/12) con una cena bilateral Trump-Xi. EE.UU. baja expectativas: se prioriza una extensión corta de la tregua que vence el 10/1, y el caso de chips de Nvidia desviados a China presiona por más controles.",
+      "why": "Un acuerdo con fecha favorece QQQ/EEM; un choque (chips, Taiwán) golpea QQQ y sube GLD. FSLR: excepciones al arancel 232 serían su invalidador.",
+      "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+      "source": "CBS News",
       "assets": [
-        "YPF",
-        "VIST"
+        "QQQ",
+        "FSLR",
+        "GLD"
       ]
     },
     {
-      "title": "Trump extenderá la tregua comercial con China y se reunirá con Xi en el G20",
-      "summary": "Trump dijo el 10/12 que EE.UU. y China extenderán la tregua que vencía el 10/1 (sin nueva fecha) y que verá a Xi la semana próxima en el G20 de Doral, Florida. EE.UU. posterga nuevos aranceles a chips chinos. Los aranceles 301 al resto de los socios siguen propuestos.",
-      "why": "Baja el riesgo del catalizador C-010 (Alto): subimos la extensión de 50% a 75%. Alivia a QQQ y reabre la discusión sobre EEM, que sigue sin orden mientras el dólar esté fuerte.",
-      "url": "https://www.ttnews.com/articles/trump-china-extend-truce",
-      "source": "Transport Topics / AP",
+      "title": "El Brent rebota a USD 85,5 tras su mínimo de 4 meses",
+      "summary": "El Brent sube 0,8% a 85,5 y el WTI 0,7% a 77,7 por ataques de los hutíes a infraestructura saudí, después de caer más de 7% la semana pasada por dudas sobre la demanda y la desescalada con Irán.",
+      "why": "VIST y YPF tienen el pilar 'Brent >85' en riesgo: el rebote evita, por ahora, el segundo cierre <85 que dispararía la salida de VIST.",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns",
+      "source": "HDFC Sky",
       "assets": [
-        "QQQ",
-        "SPY"
+        "VIST",
+        "YPF"
       ]
     }
   ],
@@ -168,20 +168,20 @@
       "event": "G20 en Doral (14-15/12): reunión Trump-Xi para formalizar la extensión de la tregua (vence 10/1)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY, FSLR, GLD",
-      "scenario": "Extensión formal con fecha 60% (QQQ/EEM +1/+2%, en parte en precio)",
+      "scenario": "Extensión corta o vaga 45% / formal con fecha 45% (EE.UU. bajó expectativas)",
       "scenarios": [
         {
           "label": "Extensión con fecha (bueno)",
-          "prob": 0.6,
+          "prob": 0.45,
           "tone": "bueno"
         },
         {
-          "label": "Declaración vaga (neutro)",
-          "prob": 0.3,
+          "label": "Corta o vaga (neutro)",
+          "prob": 0.45,
           "tone": "neutro"
         },
         {
-          "label": "Choque Taiwán/chips (malo)",
+          "label": "Choque chips/Taiwán (malo)",
           "prob": 0.1,
           "tone": "malo"
         }
@@ -192,8 +192,8 @@
     {
       "id": "C-021",
       "date": "2026-12-14",
-      "time": "18:05",
-      "event": "Oracle: balance 2T FY27 (guía BPA 1,85-1,93; opciones ~13-16%, reacción típica ~11%)",
+      "time": "19:00",
+      "event": "Oracle: balance 2T FY27 tras el cierre (BPA 1,88, ingresos 21.310M; opciones ~13-16%)",
       "impact": "Medio",
       "assets": "QQQ",
       "scenario": "Mixto 40% (ORCL ±8%, QQQ sin cambio)",
@@ -522,35 +522,7 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-14",
-      "asset": "AVAV",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada GTC",
-      "qty": 3,
-      "limit": 133.0
-    },
-    {
-      "date": "2026-12-14",
-      "asset": "FSLR",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 2,
-      "limit": 145.27
-    },
-    {
-      "date": "2026-12-14",
-      "asset": "IAG",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 20,
-      "limit": 17.83
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "FSLR",
@@ -580,7 +552,7 @@
           "met": true
         }
       ],
-      "note": "144,55 (11/12). Limitada DAY 2 a 145,27 se envía el lunes 14/12. Ojo G20 (C-031): excepciones al arancel 232 serían invalidador. P-025."
+      "note": "144,55 (11/12). Enviada 14/12: limitada DAY 2 a 145,27. Ojo G20 (C-031): excepciones al arancel 232 serían invalidador. P-025."
     },
     {
       "asset": "AVAV",
@@ -606,7 +578,7 @@
           "met": true
         }
       ],
-      "note": "135,74 (11/12, −3,0%). Orden: limitada GTC 3 a 133 (no persigue el salto), hasta el 18/12. P-024 objetivo 160. Invalida <112."
+      "note": "135,74 (11/12). Enviada 14/12: limitada GTC 3 a 133 (no persigue), hasta el 18/12. P-024 objetivo 160. Invalida <112."
     },
     {
       "asset": "RIVN",
@@ -662,7 +634,7 @@
           "met": true
         }
       ],
-      "note": "Mínimo 17,265 y cierre 17,74 (11/12) con 1,5x volumen. Orden: limitada DAY 20 a 17,83 el lunes. P-026 objetivo 21."
+      "note": "17,74 (11/12). Enviada 14/12: limitada DAY 20 a 17,83. Oro ~3.700 (−0,6/−1% hoy), lejos de 3.400. P-026."
     },
     {
       "asset": "KMX",
@@ -1024,10 +996,10 @@
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
   "sentiment": {
     "stocks": {
-      "value": 24.89,
+      "value": 24,
       "label": "Miedo extremo",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-11",
       "history": [
         {
           "date": "2026-10-20",
@@ -1144,19 +1116,19 @@
         {
           "date": "2026-11-27",
           "value": 24.89
+        },
+        {
+          "date": "2026-12-11",
+          "value": 24
         }
       ]
     },
     "crypto": {
-      "value": 5,
+      "value": 7,
       "label": "Miedo extremo",
       "source": "alternative.me",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-13",
       "history": [
-        {
-          "date": "2026-11-04",
-          "value": 34
-        },
         {
           "date": "2026-11-05",
           "value": 50
@@ -1272,10 +1244,14 @@
         {
           "date": "2026-12-09",
           "value": 5
+        },
+        {
+          "date": "2026-12-13",
+          "value": 7
         }
       ]
     },
-    "note": "Miedo extremo en acciones y cripto (cripto 5 el 9/12). Con este ánimo los stops cercanos (SPY a −3,5%, GLD a −4,9%) pueden ejecutarse en cualquier rueda; el de PENG ya se ejecutó el 11/12."
+    "note": "Miedo extremo en acciones (24) y cripto (7). Con este ánimo los stops cercanos (SPY a −3,6%, GLD a −3,8%) pueden saltar en cualquier rueda; las 3 entradas nuevas del Agresivo van con limitadas, sin perseguir."
   },
-  "news_date": "2026-12-11"
+  "news_date": "2026-12-14"
 }
