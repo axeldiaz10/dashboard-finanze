@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T11:19:02Z",
-  "updated_by": "Pre-apertura 14/12",
+  "updated_at": "2026-12-14T21:55:00Z",
+  "updated_by": "Cierre 14/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -23,7 +23,7 @@
     },
     "Agresivo": {
       "allocated": 2500,
-      "cash": 1333.43,
+      "cash": 298.44,
       "stop_pct": 20,
       "realized": -201.42
     }
@@ -34,73 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "'Tasa corta alta' y 'volatilidad baja' en camino. Semana: PPI/ventas 15-16/12, BoJ 18/12, PCE 23/12. Distribución mensual sin acreditar. Sin stop por regla."
+      "thesis": "'Tasa corta alta' y 'volatilidad baja' en camino. 91,52 (0,0%). PPI 15/12, ventas 16/12, BoJ 18/12, PCE 23/12. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "−2,1% desde la entrada (705,35). 'Amplitud' y 'tasas' en riesgo. Semana cargada: G20, Oracle, PPI/ventas, Micron, BoJ, triple vencimiento; PCE 23/12. Stop 682,01."
+      "thesis": "−3,2% desde la entrada (697,40, −1,1% hoy). 'Amplitud' y 'tasas' en riesgo. Stop 682,01 a −2,2%: el más cercano de la cartera. PPI 15/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+2,9% desde la entrada (340,67). Lo mueven BoJ 18/12 (yen), PPI/PCE (tasas reales) y Medio Oriente. Si entra IAG sube la exposición al oro. Stop 324,67."
+      "thesis": "+1,3% desde la entrada (335,40, −1,5% hoy). BoJ 18/12 (yen) y PPI/PCE (tasas reales). Con IAG sube la exposición al oro. Stop 324,67 a −3,2%."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−2,1% desde la entrada (640,19). Oracle 14/12 y Micron 17/12 (implícitos ~13-16%) deciden la 2ª unidad el 18/12; no si QQQ <630. Stop 594,41."
+      "thesis": "−3,4% desde la entrada (631,77, −1,3% hoy). Oracle mixto: supera pero el backlog cae y el capex explota; si cierra el 15/12 <630, no hay 2ª unidad esta semana. Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "−1,7% desde la entrada (18,18). Sin catalizador propio hasta el balance de febrero; lejos del invalidador <15. Stop 15,19."
+      "thesis": "+3,8% desde la entrada (19,20, +5,6% hoy, máximo de 52 semanas) sin noticias. P-007 a 1,4% del umbral 19,47. Stop subido a 15,46."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−4,8% desde la entrada (32,98). IPC 15/12 (REM 1,8%), Brent ~85-88 y riesgo país ~932; vencimientos soberanos 9/1. Invalida <30,70 o Brent <80."
+      "thesis": "−1,3% desde la entrada (34,20, +3,7% hoy). IPC mañana 15/12 (REM 1,8%), Brent y riesgo país; vencimientos 9/1. Invalida <30,70 o Brent <80."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−7,0% desde la entrada (49,28). Primera en salir si cierra <48 o el Brent cierra 2 días <85. IPC 15/12. Stop 43,16."
+      "thesis": "−7,5% desde la entrada (49,02). Invalidador (<48) a −2,1%: primera en salir si lo cruza o el Brent cierra 2 días <85. IPC 15/12. Stop 43,16."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "Orden pendiente: limitada GTC 3 a 133 (no persigue el +34% post-balance). Guía FY27 subida y backlog USD 2.000M. Invalida <112 o recorte de guía."
+      "thesis": "Entró 3 a 133,00; cerró 130,14 (−4,1%) sin noticias, en día de venta tech. Guía FY27 subida, backlog USD 2.000M. Invalida <112. Stop 106,83."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "Orden pendiente: limitada DAY 2 a 145,27. Arancel 232 favorece la fabricación local; el retroceso a 140-142 aguantó. Invalida <136,70."
+      "thesis": "Entró 2 a 145,13; cerró 143,37 (−0,8%). Arancel 232 favorece la fabricación local; el G20 (cena Trump-Xi 15/12) es el riesgo. Invalida <136,70. Stop 114,69."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "Orden pendiente: limitada DAY 20 a 17,83. Retroceso a 17,27 aguantó; costo de Côté baja desde 2027. Suma exposición al oro con GLD. Invalida <15,50."
+      "thesis": "Entró 20 a 17,29 prom.; cerró 16,97 (−4,3%) con el oro −1,5%: beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,91."
     }
   },
-  "headline": "Oracle (hoy tras el cierre) y la cena Trump-Xi en el G20 marcan el tono de IA y comercio; Brent rebota a 85,5 y aleja a VIST/YPF del invalidador; enviadas AVAV, FSLR e IAG.",
+  "headline": "Oracle mixto (supera, pero backlog en baja y capex récord) deja a QQQ en 631,77, al borde del umbral 630; mañana PPI, IPC argentino y cena Trump-Xi. Entraron AVAV, FSLR e IAG.",
   "news": [
     {
       "title": "Oracle reporta hoy: el próximo examen para el trade de IA",
@@ -139,36 +139,13 @@
   ],
   "catalysts": [
     {
-      "id": "C-027",
-      "date": "2026-12-11",
-      "time": "23:59",
-      "event": "Vence el financiamiento del gobierno de EE.UU. (la Cámara aprobó prórroga al 19/3; falta el Senado)",
-      "impact": "Bajo",
-      "assets": "SPY, QQQ, BIL",
-      "scenario": "Sin cierre: el Senado aprobó la prórroga y Trump la firmó (fondos hasta marzo). Anticipamos bien (Sí).",
-      "scenarios": [
-        {
-          "label": "Se aprueba o lapso breve (neutro)",
-          "prob": 0.8,
-          "tone": "neutro"
-        },
-        {
-          "label": "Cierre de días/semanas (malo)",
-          "prob": 0.2,
-          "tone": "malo"
-        }
-      ],
-      "plan": "No hacer nada. Si hay cierre, se demoran PPI (15/12) y ventas minoristas (16/12); stops sin cambios.",
-      "status": "Resuelto"
-    },
-    {
       "id": "C-031",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "A confirmar",
       "event": "G20 en Doral (14-15/12): reunión Trump-Xi para formalizar la extensión de la tregua (vence 10/1)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY, FSLR, GLD",
-      "scenario": "Extensión corta o vaga 45% / formal con fecha 45% (EE.UU. bajó expectativas)",
+      "scenario": "Cumbre en curso; la cena Trump-Xi es el martes 15/12 a la noche y la Casa Blanca no espera anuncios; un funcionario anticipa que se extendería la tregua (SCMP). Más probable: extensión corta o vaga (45%).",
       "scenarios": [
         {
           "label": "Extensión con fecha (bueno)",
@@ -196,7 +173,7 @@
       "event": "Oracle: balance 2T FY27 tras el cierre (BPA 1,88, ingresos 21.310M; opciones ~13-16%)",
       "impact": "Medio",
       "assets": "QQQ",
-      "scenario": "Mixto 40% (ORCL ±8%, QQQ sin cambio)",
+      "scenario": "Mixto (40%, el más probable): supera en ingresos (22.090M), BPA (2,04) y nube (+80%) con guía arriba, pero el RPO cae a 638B (desde 664B) y capex 30.800M con flujo libre −24.400M. ORCL +6% after-hours y se recortó a ~+3,8%. Anticipamos bien (Sí).",
       "scenarios": [
         {
           "label": "Tranquiliza (bueno)",
@@ -215,7 +192,7 @@
         }
       ],
       "plan": "Sin posición directa. Si decepciona y QQQ cierra el 15/12 <630: no se agrega QQQ esta semana y se revisa el pilar 'gasto en IA'. Stops sin cambios. P-027.",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-025",
@@ -525,62 +502,6 @@
   "planned_orders": [],
   "watchlist": [
     {
-      "asset": "FSLR",
-      "name": "First Solar",
-      "trigger": "Cierre >160 con volumen >3,5M, o pullback a 138-142 que aguante",
-      "status": "Observando",
-      "state": "activado",
-      "levels": {
-        "trigger": 160.0,
-        "zone": [
-          138.0,
-          142.0
-        ],
-        "target": 170.0
-      },
-      "conditions": [
-        {
-          "text": "Arancel 232 vigente (desde 4/12)",
-          "met": true
-        },
-        {
-          "text": "Cierre > 160 con vol. > 3,5M",
-          "met": false
-        },
-        {
-          "text": "o aguanta 138-142 y cierra >142",
-          "met": true
-        }
-      ],
-      "note": "144,55 (11/12). Enviada 14/12: limitada DAY 2 a 145,27. Ojo G20 (C-031): excepciones al arancel 232 serían invalidador. P-025."
-    },
-    {
-      "asset": "AVAV",
-      "name": "AeroVironment",
-      "trigger": "Cierre >112 el 9 o 10/12 con volumen ≥1,5x y guía FY27 mantenida (balance 8/12)",
-      "status": "Observando",
-      "state": "activado",
-      "levels": {
-        "trigger": 112.0,
-        "target": 160.0
-      },
-      "conditions": [
-        {
-          "text": "Balance 8/12 sin recorte de guía",
-          "met": true
-        },
-        {
-          "text": "Cierre > 112",
-          "met": true
-        },
-        {
-          "text": "con volumen ≥1,5x",
-          "met": true
-        }
-      ],
-      "note": "135,74 (11/12). Enviada 14/12: limitada GTC 3 a 133 (no persigue), hasta el 18/12. P-024 objetivo 160. Invalida <112."
-    },
-    {
       "asset": "RIVN",
       "name": "Rivian",
       "trigger": "Cierre >13,00 con volumen ≥1,5x después del Autonomy Day (9/12)",
@@ -607,36 +528,6 @@
       "note": "11,99 (11/12, +8,9%) con 1,8x volumen. Gatillo >13 a +8,4%; invalida <10,28. Guía 2027 en febrero. P-021."
     },
     {
-      "asset": "IAG",
-      "name": "IAMGOLD",
-      "trigger": "Cierre >20,00 o retroceso a 17,00-17,50 que aguante",
-      "status": "Observando",
-      "state": "activado",
-      "levels": {
-        "trigger": 20.0,
-        "zone": [
-          17.0,
-          17.5
-        ],
-        "target": 21.0
-      },
-      "conditions": [
-        {
-          "text": "Cierre > 20,00",
-          "met": false
-        },
-        {
-          "text": "o aguanta 17,00-17,50 y cierra >17,50",
-          "met": true
-        },
-        {
-          "text": "Oro > 3.400",
-          "met": true
-        }
-      ],
-      "note": "17,74 (11/12). Enviada 14/12: limitada DAY 20 a 17,83. Oro ~3.700 (−0,6/−1% hoy), lejos de 3.400. P-026."
-    },
-    {
       "asset": "KMX",
       "name": "CarMax",
       "trigger": "Cierre >55,00 el 17 o 18/12 con volumen ≥1,5x y comps ≥+8% (balance 17/12)",
@@ -660,7 +551,7 @@
           "met": false
         }
       ],
-      "note": "Nueva 13/12: situación especial, comps +13% con nuevo CEO y sentimiento muy bajista. 51,84 (11/12). Invalida comps <+3% o cierre <47,86. P-030."
+      "note": "50,59 (14/12, −2,4%). Balance jue 17/12 antes de la apertura. Invalida comps <+3% o cierre <47,86. P-030."
     },
     {
       "asset": "MLYS",
@@ -686,7 +577,7 @@
           "met": false
         }
       ],
-      "note": "Nueva 13/12: PDUFA 22/12, caja ~50% de la cap. y −54% en 3 meses. Binaria: no se entra antes. Sin perseguir >17,90. P-031."
+      "note": "13,10 (14/12). PDUFA 22/12, binaria: no se entra antes. Sin perseguir >17,90. P-031."
     },
     {
       "asset": "COGT",
@@ -712,7 +603,7 @@
           "met": true
         }
       ],
-      "note": "Nueva 13/12: −35% por el REMS en NonAdvSM; GIST ya aprobado, caja USD 791M. PDUFA del 30/12 se extendería. Invalida <22. P-032."
+      "note": "25,86 (14/12, +3,8%), gatillo >27 a +4,4%. PDUFA del 30/12 se extendería. Invalida <22. P-032."
     }
   ],
   "predictions": {
@@ -1251,7 +1142,7 @@
         }
       ]
     },
-    "note": "Miedo extremo en acciones (24) y cripto (7). Con este ánimo los stops cercanos (SPY a −3,6%, GLD a −3,8%) pueden saltar en cualquier rueda; las 3 entradas nuevas del Agresivo van con limitadas, sin perseguir."
+    "note": "Último dato: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12); hoy no se pudo actualizar. Con este ánimo, SPY (stop a −2,2%) y GLD (a −3,2%) son los stops más expuestos."
   },
   "news_date": "2026-12-14"
 }
