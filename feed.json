@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T11:19:44Z",
-  "updated_by": "Pre-apertura 15/12",
+  "updated_at": "2026-12-15T21:50:07Z",
+  "updated_by": "Cierre 15/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,73 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "'Tasa corta alta' y 'volatilidad baja' en camino. 91,52 (0,0%). PPI 15/12, ventas 16/12, BoJ 18/12, PCE 23/12. Sin stop por regla."
+      "thesis": "'Tasa corta alta' en camino: PPI núcleo +0,4% y ~80% de chances de otra suba. 91,52 (0,0%). Ventas minoristas 16/12, BoJ 18/12, PCE 23/12. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "−3,2% desde la entrada (697,40, −1,1% hoy). 'Amplitud' y 'tasas' en riesgo. Stop 682,01 a −2,2%: el más cercano de la cartera. PPI 15/12."
+      "thesis": "−4,3% desde la entrada (689,21, −1,3% hoy: PPI núcleo caliente y se desinfló el rebote de Oracle). Stop 682,01 a −1,0%: otro día así lo ejecuta."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+1,3% desde la entrada (335,40, −1,5% hoy). BoJ 18/12 (yen) y PPI/PCE (tasas reales). Con IAG sube la exposición al oro. Stop 324,67 a −3,2%."
+      "thesis": "+2,5% desde la entrada (339,46, +1,1% hoy, subió pese al PPI). BoJ 18/12 y PCE 23/12. Con IAG sube la exposición al oro. Stop 324,67 a −4,4%."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "−3,4% desde la entrada (631,77, −1,3% hoy). Oracle mixto: supera pero el backlog cae y el capex explota; si cierra el 15/12 <630, no hay 2ª unidad esta semana. Stop 594,41."
+      "thesis": "−4,0% desde la entrada (627,68, −0,9% hoy). Cerró <630: con Micron 17/12 decide si hay 2ª unidad (no si MU cae >10%). Stop 594,41."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+3,8% desde la entrada (19,20, +5,6% hoy, máximo de 52 semanas) sin noticias. P-007 a 1,4% del umbral 19,47. Stop subido a 15,46."
+      "thesis": "+9,5% desde la entrada (20,24, +5,5% hoy, máximo de 52 semanas) sin noticias. P-007 hoy acertaría (umbral 19,47). Stop subido a 16,40."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Baja",
-      "thesis": "−1,3% desde la entrada (34,20, +3,7% hoy). IPC mañana 15/12 (REM 1,8%), Brent y riesgo país; vencimientos 9/1. Invalida <30,70 o Brent <80."
+      "thesis": "−0,7% desde la entrada (34,40). IPC 1,5% (REM 1,8%) y riesgo país ~957 a favor; Brent 83 rompe un pilar, pero el invalidador es Brent <80. Se mantiene. Stop 27,93."
     },
     "VIST": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "−7,5% desde la entrada (49,02). Invalidador (<48) a −2,1%: primera en salir si lo cruza o el Brent cierra 2 días <85. IPC 15/12. Stop 43,16."
+      "thesis": "SALE a la apertura del 16/12: Brent <85 por 2º día (83,17) rompe el pilar y se cumple la alerta escrita. Cerró 48,43, −8,6% desde la entrada."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "Entró 3 a 133,00; cerró 130,14 (−4,1%) sin noticias, en día de venta tech. Guía FY27 subida, backlog USD 2.000M. Invalida <112. Stop 106,83."
+      "thesis": "−4,5% desde la entrada (127,00, −2,0% hoy) en día de venta amplia; noticia menor positiva (P550 verificado MOSA para el Ejército). Invalida <112. Stop 107,84."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "Entró 2 a 145,13; cerró 143,37 (−0,8%). Arancel 232 favorece la fabricación local; el G20 (cena Trump-Xi 15/12) es el riesgo. Invalida <136,70. Stop 114,69."
+      "thesis": "−4,7% desde la entrada (138,26, −3,6% hoy). Invalidador <136,70 a −1,1%: un cierre debajo programa la venta. G20 (cena Trump-Xi) sin resultado. Stop 118,13."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "Entró 20 a 17,29 prom.; cerró 16,97 (−4,3%) con el oro −1,5%: beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,91."
+      "thesis": "−1,5% desde la entrada (17,03, +0,4%) con el oro firme (GLD +1,1%). Beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,97."
     }
   },
-  "headline": "Oracle levanta los futuros (+0,5/+0,7%) y QQQ se aleja del umbral 630; la alerta del día es el petróleo: Brent <85 por segundo día pondría a VIST en salida. Hoy PPI 10:30, IPC argentino 16:00 y cena Trump-Xi.",
+  "headline": "VIST sale mañana a la apertura (Brent 83, 2º día <85). Riesgo inmediato: SPY a 1% de su stop y FSLR a 1,1% de su invalidador; esta noche se conoce la cena Trump-Xi y mañana ventas minoristas.",
   "news": [
     {
       "title": "Oracle supera y los futuros de EE.UU. rebotan antes del PPI",
@@ -144,7 +144,7 @@
       "event": "G20 en Doral (14-15/12): reunión Trump-Xi para formalizar la extensión de la tregua (vence 10/1)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY, FSLR, GLD",
-      "scenario": "Cena Trump-Xi hoy a la noche, sin acuerdo firmado; la Casa Blanca la plantea como 'repaso' para extender la tregua. Nvidia frenó envíos de chips aprobados a China. Más probable: extensión corta o vaga (45%).",
+      "scenario": "Cena Trump-Xi hoy a la noche, sin acuerdo al cierre. EEM −2,9% en el día. Más probable: extensión corta o vaga (45%). Lo evalúa la pre-apertura del 16/12.",
       "scenarios": [
         {
           "label": "Extensión con fecha (bueno)",
@@ -197,10 +197,10 @@
       "id": "C-025",
       "date": "2026-12-15",
       "time": "10:30",
-      "event": "EE.UU.: PPI de noviembre (15/12; general −0,2% m/m, núcleo +0,2%) y ventas minoristas (16/12 10:30; 0,6%, sin autos 0,7%)",
+      "event": "EE.UU.: PPI de noviembre (15/12: general −0,1%, núcleo +0,4%) y ventas minoristas (16/12 10:30; 0,6%, sin autos 0,7%)",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL",
-      "scenario": "En línea 50%: sin efecto. Consenso más blando que lo cargado antes; 10 años 4,87%, lejos del umbral 5,05%.",
+      "scenario": "PPI salió 'fuerte': núcleo +0,4% vs +0,2%. S&P −1,3%, 10 años 4,84% (debajo del umbral 5,05%). Falta ventas minoristas mañana; en línea 50%.",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -228,7 +228,7 @@
       "event": "Argentina: INDEC publica la inflación de noviembre (REM 1,8%; consultoras 1,6-1,9%; CABA 1,6%)",
       "impact": "Medio",
       "assets": "YPF, VIST, ARGT",
-      "scenario": "≤1,8% 55% (YPF/VIST 0/+3% si el Brent no cae). Llega con riesgo país 973 y Brent <85: pesan más que el IPC.",
+      "scenario": "Resuelto: IPC 1,5% (REM 1,8%), el más bajo de 2026; riesgo país ~957. YPF −0,2% y VIST −1,3%: pesó el Brent (83,17). Anticipamos bien (Sí).",
       "scenarios": [
         {
           "label": "≤1,8% (bueno)",
@@ -247,6 +247,34 @@
         }
       ],
       "plan": "Si >2,2% y riesgo país >1.000: sin ARGT y alerta en YPF/VIST. Si ≤1,9%, riesgo país <1.000 y Brent >85: la revisión del 18/12 evalúa 5 ARGT. P-029.",
+      "status": "Resuelto"
+    },
+    {
+      "id": "C-039",
+      "date": "2026-12-16",
+      "time": "A confirmar",
+      "event": "Argentina: precisiones de Caputo tras la reunión con Bessent (Miami, 15/12)",
+      "impact": "Medio",
+      "assets": "YPF, VIST, ARGT",
+      "scenario": "Declaraciones sin instrumento concreto 45% (neutro) o anuncio de financiamiento 45%; riesgo país ~957.",
+      "scenarios": [
+        {
+          "label": "Anuncio concreto (bueno)",
+          "prob": 0.45,
+          "tone": "bueno"
+        },
+        {
+          "label": "Sin instrumento (neutro)",
+          "prob": 0.45,
+          "tone": "neutro"
+        },
+        {
+          "label": "Nada o desmentida (malo)",
+          "prob": 0.1,
+          "tone": "malo"
+        }
+      ],
+      "plan": "No hacer nada antes. Riesgo país >1.000 dos días: revisar salida de YPF. La venta de VIST no cambia (es por Brent).",
       "status": "Próximo"
     },
     {
@@ -498,7 +526,17 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [],
+  "planned_orders": [
+    {
+      "date": "2026-12-16",
+      "asset": "VIST",
+      "profile": "Agresivo",
+      "side": "Venta",
+      "type": "Mercado DAY (cancelar antes el trailing)",
+      "qty": 4,
+      "limit": null
+    }
+  ],
   "watchlist": [
     {
       "asset": "RIVN",
@@ -524,7 +562,7 @@
           "met": false
         }
       ],
-      "note": "11,915 (14/12, −0,6%). Gatillo >13 a +9,1%; invalida <10,28. Guía 2027 en febrero. P-021."
+      "note": "11,595 (15/12, −2,7%). Gatillo >13 a +12,1%; invalida <10,28. Guía 2027 en febrero. P-021."
     },
     {
       "asset": "KMX",
@@ -550,7 +588,7 @@
           "met": false
         }
       ],
-      "note": "50,59 (14/12, −2,4%). Balance jue 17/12 antes de la apertura. Invalida comps <+3% o cierre <47,86. P-030."
+      "note": "48,08 (15/12, −5,0%) ⚠ a 0,5% del invalidador <47,86 antes del balance del jue 17/12. P-030."
     },
     {
       "asset": "MLYS",
@@ -576,7 +614,7 @@
           "met": false
         }
       ],
-      "note": "13,10 (14/12). PDUFA 22/12, binaria: no se entra antes. Sin perseguir >17,90. P-031."
+      "note": "13,24 (15/12, +1,1%). PDUFA 22/12, binaria: no se entra antes. Sin perseguir >17,90. P-031."
     },
     {
       "asset": "COGT",
@@ -602,7 +640,7 @@
           "met": true
         }
       ],
-      "note": "25,86 (14/12, +3,8%), gatillo >27 a +4,4%. PDUFA del 30/12 se extendería. Invalida <22. P-032."
+      "note": "26,39 (15/12, +2,0%), gatillo >27 a +2,3%. PDUFA del 30/12 se extendería. Invalida <22. P-032."
     }
   ],
   "predictions": {
@@ -1141,7 +1179,7 @@
         }
       ]
     },
-    "note": "Sin dato nuevo hoy (fuentes no accesibles); último: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12). BTC cayó a ~44.000 (−3/−7%) sin posiciones cripto. Stops más cerca: SPY (−2,7%) y GLD (−4,3%)."
+    "note": "Sin dato nuevo hoy (fuentes no accesibles); último: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12). VIX 25,4 (+3%). Stops más cerca: SPY (−1,0%) y GLD (−4,4%)."
   },
   "news_date": "2026-12-15"
 }
