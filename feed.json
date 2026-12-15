@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T21:55:00Z",
-  "updated_by": "Cierre 14/12",
+  "updated_at": "2026-12-15T11:19:44Z",
+  "updated_by": "Pre-apertura 15/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -100,37 +100,36 @@
       "thesis": "Entró 20 a 17,29 prom.; cerró 16,97 (−4,3%) con el oro −1,5%: beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,91."
     }
   },
-  "headline": "Oracle mixto (supera, pero backlog en baja y capex récord) deja a QQQ en 631,77, al borde del umbral 630; mañana PPI, IPC argentino y cena Trump-Xi. Entraron AVAV, FSLR e IAG.",
+  "headline": "Oracle levanta los futuros (+0,5/+0,7%) y QQQ se aleja del umbral 630; la alerta del día es el petróleo: Brent <85 por segundo día pondría a VIST en salida. Hoy PPI 10:30, IPC argentino 16:00 y cena Trump-Xi.",
   "news": [
     {
-      "title": "Oracle reporta hoy: el próximo examen para el trade de IA",
-      "summary": "Oracle publica su 2T FY27 después del cierre. Consenso: BPA aj. 1,88 (whisper 1,97) e ingresos USD 21.310M (+33%). La acción cayó ~42% desde el último balance por dudas sobre flujo libre negativo (−5B) y un capex de 90-95B financiado con deuda.",
-      "why": "Define el pilar 'gasto en IA' de QQQ y la 2ª unidad del Moderado: si decepciona y QQQ cierra el 15/12 <630, no se agrega QQQ esta semana.",
-      "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
-      "source": "Finviz",
+      "title": "Oracle supera y los futuros de EE.UU. rebotan antes del PPI",
+      "summary": "Oracle facturó USD 22.090M (+38%) con BPA 2,04 vs 1,88 esperado y nube +80%; la acción sube ~3% fuera de hora. Los futuros del S&P suben 0,5-0,7% tras la caída de 1,2% del lunes; el backlog bajó a 638.000M y el capex fue récord.",
+      "why": "QQQ (Moderado) cerró en 631,77, a 1,77 del umbral 630 del plan C-021: un rebote lo aleja y mantiene viva la 2ª unidad para la revisión del 18/12.",
+      "url": "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
+      "source": "Bloomberg vía Swissinfo",
       "assets": [
         "QQQ",
         "SPY"
       ]
     },
     {
-      "title": "G20 en Doral: cena Trump-Xi con la tregua comercial en juego",
-      "summary": "La cumbre del G20 arranca hoy en Miami (14-15/12) con una cena bilateral Trump-Xi. EE.UU. baja expectativas: se prioriza una extensión corta de la tregua que vence el 10/1, y el caso de chips de Nvidia desviados a China presiona por más controles.",
-      "why": "Un acuerdo con fecha favorece QQQ/EEM; un choque (chips, Taiwán) golpea QQQ y sube GLD. FSLR: excepciones al arancel 232 serían su invalidador.",
-      "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-      "source": "CBS News",
+      "title": "Nvidia frena envíos a China de chips que cumplen los controles, horas antes de la cena Trump-Xi",
+      "summary": "Según Reuters, Nvidia avisó a clientes chinos que suspende envíos de varios chips de IA aprobados (L20, RTX Pro) sin explicar por qué. Kospi −3% y SK Hynix −5%. Trump y Xi cenan hoy en el G20 de Doral sin acuerdo firmado para extender la tregua que vence el 10/1.",
+      "why": "Suma riesgo al escenario 'choque' del G20 (C-031): pega en QQQ y, si hay excepciones al arancel 232, en FSLR. El resultado se conoce después del cierre.",
+      "url": "https://political.org/2026/12/14/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/",
+      "source": "Reuters vía Political.org",
       "assets": [
         "QQQ",
-        "FSLR",
-        "GLD"
+        "FSLR"
       ]
     },
     {
-      "title": "El Brent rebota a USD 85,5 tras su mínimo de 4 meses",
-      "summary": "El Brent sube 0,8% a 85,5 y el WTI 0,7% a 77,7 por ataques de los hutíes a infraestructura saudí, después de caer más de 7% la semana pasada por dudas sobre la demanda y la desescalada con Irán.",
-      "why": "VIST y YPF tienen el pilar 'Brent >85' en riesgo: el rebote evita, por ahora, el segundo cierre <85 que dispararía la salida de VIST.",
-      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns",
-      "source": "HDFC Sky",
+      "title": "Brent bajo USD 85 por el excedente 2027 y riesgo país en 973",
+      "summary": "El Brent liquidó ~84,8 el lunes y opera ~83,8 hoy (−1,2%) después de que la AIE previera excedente en 2027. En Argentina el riesgo país subió a 973 (máximo 979) a la espera de la reunión Caputo-Bessent; el IPC de noviembre sale hoy a las 16:00.",
+      "why": "Dos pilares de VIST e YPF (Brent >85 y riesgo país <1.000) quedan en riesgo: si el Brent cierra hoy otra vez <85, el cierre programa la venta de VIST.",
+      "url": "https://www.nationthailand.com/news/world/40074640",
+      "source": "Nation Thailand",
       "assets": [
         "VIST",
         "YPF"
@@ -145,7 +144,7 @@
       "event": "G20 en Doral (14-15/12): reunión Trump-Xi para formalizar la extensión de la tregua (vence 10/1)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY, FSLR, GLD",
-      "scenario": "Cumbre en curso; la cena Trump-Xi es el martes 15/12 a la noche y la Casa Blanca no espera anuncios; un funcionario anticipa que se extendería la tregua (SCMP). Más probable: extensión corta o vaga (45%).",
+      "scenario": "Cena Trump-Xi hoy a la noche, sin acuerdo firmado; la Casa Blanca la plantea como 'repaso' para extender la tregua. Nvidia frenó envíos de chips aprobados a China. Más probable: extensión corta o vaga (45%).",
       "scenarios": [
         {
           "label": "Extensión con fecha (bueno)",
@@ -198,10 +197,10 @@
       "id": "C-025",
       "date": "2026-12-15",
       "time": "10:30",
-      "event": "EE.UU.: PPI de noviembre (15/12; 0,2% m/m, núcleo 0,3%) y ventas minoristas (16/12 10:30; 0,6%, sin autos 0,7%)",
+      "event": "EE.UU.: PPI de noviembre (15/12; general −0,2% m/m, núcleo +0,2%) y ventas minoristas (16/12 10:30; 0,6%, sin autos 0,7%)",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL",
-      "scenario": "En línea 50%: sin efecto",
+      "scenario": "En línea 50%: sin efecto. Consenso más blando que lo cargado antes; 10 años 4,87%, lejos del umbral 5,05%.",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -229,7 +228,7 @@
       "event": "Argentina: INDEC publica la inflación de noviembre (REM 1,8%; consultoras 1,6-1,9%; CABA 1,6%)",
       "impact": "Medio",
       "assets": "YPF, VIST, ARGT",
-      "scenario": "≤1,8% 55% (YPF/VIST 0/+3% si el Brent no cae)",
+      "scenario": "≤1,8% 55% (YPF/VIST 0/+3% si el Brent no cae). Llega con riesgo país 973 y Brent <85: pesan más que el IPC.",
       "scenarios": [
         {
           "label": "≤1,8% (bueno)",
@@ -525,7 +524,7 @@
           "met": false
         }
       ],
-      "note": "11,99 (11/12, +8,9%) con 1,8x volumen. Gatillo >13 a +8,4%; invalida <10,28. Guía 2027 en febrero. P-021."
+      "note": "11,915 (14/12, −0,6%). Gatillo >13 a +9,1%; invalida <10,28. Guía 2027 en febrero. P-021."
     },
     {
       "asset": "KMX",
@@ -1142,7 +1141,7 @@
         }
       ]
     },
-    "note": "Último dato: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12); hoy no se pudo actualizar. Con este ánimo, SPY (stop a −2,2%) y GLD (a −3,2%) son los stops más expuestos."
+    "note": "Sin dato nuevo hoy (fuentes no accesibles); último: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12). BTC cayó a ~44.000 (−3/−7%) sin posiciones cripto. Stops más cerca: SPY (−2,7%) y GLD (−4,3%)."
   },
-  "news_date": "2026-12-14"
+  "news_date": "2026-12-15"
 }
