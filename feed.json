@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T21:50:07Z",
-  "updated_by": "Cierre 15/12",
+  "updated_at": "2026-12-16T11:15:14Z",
+  "updated_by": "Pre-apertura 16/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -76,7 +76,7 @@
       "market": "EE.UU. / ADR argentino",
       "name": "Vista Energy",
       "conviction": "Baja",
-      "thesis": "SALE a la apertura del 16/12: Brent <85 por 2º día (83,17) rompe el pilar y se cumple la alerta escrita. Cerró 48,43, −8,6% desde la entrada."
+      "thesis": "VENTA ENVIADA 16/12: limitada DAY 4 a 48,14 (Brent <85 dos días rompió el pilar). Sin trailing mientras tanto; si no se ejecuta, el cierre la reprograma."
     },
     "AVAV": {
       "profile": "Agresivo",
@@ -100,39 +100,40 @@
       "thesis": "−1,5% desde la entrada (17,03, +0,4%) con el oro firme (GLD +1,1%). Beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,97."
     }
   },
-  "headline": "VIST sale mañana a la apertura (Brent 83, 2º día <85). Riesgo inmediato: SPY a 1% de su stop y FSLR a 1,1% de su invalidador; esta noche se conoce la cena Trump-Xi y mañana ventas minoristas.",
+  "headline": "VIST se vende hoy (limitada 48,14; Brent sigue <85). Futuros arriba por Oracle (+9,9%) y chips; a las 10:30 ventas minoristas con consenso bajado a 0,0%. SPY a 1,5% de su stop.",
   "news": [
     {
-      "title": "Oracle supera y los futuros de EE.UU. rebotan antes del PPI",
-      "summary": "Oracle facturó USD 22.090M (+38%) con BPA 2,04 vs 1,88 esperado y nube +80%; la acción sube ~3% fuera de hora. Los futuros del S&P suben 0,5-0,7% tras la caída de 1,2% del lunes; el backlog bajó a 638.000M y el capex fue récord.",
-      "why": "QQQ (Moderado) cerró en 631,77, a 1,77 del umbral 630 del plan C-021: un rebote lo aleja y mantiene viva la 2ª unidad para la revisión del 18/12.",
-      "url": "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
-      "source": "Bloomberg vía Swissinfo",
+      "title": "Futuros de EE.UU. rebotan por chips y Oracle antes de las ventas minoristas",
+      "summary": "Tras la caída del martes (S&P −1,3%, Dow −1,6% y sin ganancias en 2026), los futuros suben: Nasdaq 100 +1,1%, S&P +0,7%. Oracle subió 9,9% en la rueda y Nvidia rebota ~1,5% en el pre-market. A las 10:30 ARG salen ventas minoristas de noviembre (consenso 0,0%).",
+      "why": "SPY (Conservador) quedó a ~1,5% de su trailing (682,01) y QQQ debajo de 630: un rebote los aleja del stop; un dato fuerte que suba tasas los acerca.",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+      "source": "TipRanks",
       "assets": [
-        "QQQ",
-        "SPY"
+        "SPY",
+        "QQQ"
       ]
     },
     {
-      "title": "Nvidia frena envíos a China de chips que cumplen los controles, horas antes de la cena Trump-Xi",
-      "summary": "Según Reuters, Nvidia avisó a clientes chinos que suspende envíos de varios chips de IA aprobados (L20, RTX Pro) sin explicar por qué. Kospi −3% y SK Hynix −5%. Trump y Xi cenan hoy en el G20 de Doral sin acuerdo firmado para extender la tregua que vence el 10/1.",
-      "why": "Suma riesgo al escenario 'choque' del G20 (C-031): pega en QQQ y, si hay excepciones al arancel 232, en FSLR. El resultado se conoce después del cierre.",
-      "url": "https://political.org/2026/12/14/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/",
-      "source": "Reuters vía Political.org",
+      "title": "Trump y Xi cenan en Doral sin firmar la extensión de la tregua",
+      "summary": "La cena de 2,5 horas terminó sin acuerdo escrito ni comunicado de la Casa Blanca. Xinhua habló de 'consenso importante' y cooperación en chips; el representante comercial Greer espera una renovación, probablemente corta, antes del 10/1.",
+      "why": "Se dio el escenario neutro (vaga/corta): no hay excepciones al arancel 232, así que el pilar de FSLR sigue intacto; EEM no se reabre y el riesgo del 10/1 sigue vivo para QQQ.",
+      "url": "https://cbnc.com/trump-xi-doral-dinner-truce-rare-earths-xinhua-readout/",
+      "source": "CBNC",
       "assets": [
         "QQQ",
-        "FSLR"
+        "FSLR",
+        "EEM"
       ]
     },
     {
-      "title": "Brent bajo USD 85 por el excedente 2027 y riesgo país en 973",
-      "summary": "El Brent liquidó ~84,8 el lunes y opera ~83,8 hoy (−1,2%) después de que la AIE previera excedente en 2027. En Argentina el riesgo país subió a 973 (máximo 979) a la espera de la reunión Caputo-Bessent; el IPC de noviembre sale hoy a las 16:00.",
-      "why": "Dos pilares de VIST e YPF (Brent >85 y riesgo país <1.000) quedan en riesgo: si el Brent cierra hoy otra vez <85, el cierre programa la venta de VIST.",
-      "url": "https://www.nationthailand.com/news/world/40074640",
-      "source": "Nation Thailand",
+      "title": "Bessent ratifica el swap con Argentina y el riesgo país baja a 947",
+      "summary": "Tras reunirse con Caputo en Miami, Bessent confirmó la continuidad del swap renovado en octubre y hablaron de manejo de deuda 2027; visitará el país a comienzos de 2027. No hubo instrumento nuevo para el pago del 9/1. El riesgo país cerró 947 (−26) y los bancos ADR subieron 6-7%.",
+      "why": "Refuerza el pilar 'riesgo país <1.000' de YPF (se mantiene). No cambia la venta de VIST, que es por el Brent <85.",
+      "url": "https://www.baenegocios.com/economia/bessent-confirmo-la-continuidad-del-swap-con-argentina-y-anticipo-que-visitara-el-pais-en-2027/",
+      "source": "BAE Negocios",
       "assets": [
-        "VIST",
-        "YPF"
+        "YPF",
+        "VIST"
       ]
     }
   ],
@@ -144,7 +145,7 @@
       "event": "G20 en Doral (14-15/12): reunión Trump-Xi para formalizar la extensión de la tregua (vence 10/1)",
       "impact": "Alto",
       "assets": "QQQ, EEM, SPY, FSLR, GLD",
-      "scenario": "Cena Trump-Xi hoy a la noche, sin acuerdo al cierre. EEM −2,9% en el día. Más probable: extensión corta o vaga (45%). Lo evalúa la pre-apertura del 16/12.",
+      "scenario": "Resultado: cena sin extensión escrita; Xinhua habla de consenso y cooperación en chips; Greer espera renovación corta antes del 10/1. Se dio \"corta o vaga\" (45%). Sin excepciones al arancel 232.",
       "scenarios": [
         {
           "label": "Extensión con fecha (bueno)",
@@ -163,7 +164,7 @@
         }
       ],
       "plan": "No hacer nada antes. Extensión formal → C-010 resuelto y la revisión del 18/12 puede reabrir EEM. Choque → sin compras de QQQ/EEM la semana siguiente. Si hay excepciones al arancel 232: revisar FSLR.",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-021",
@@ -195,12 +196,12 @@
     },
     {
       "id": "C-025",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "10:30",
-      "event": "EE.UU.: PPI de noviembre (15/12: general −0,1%, núcleo +0,4%) y ventas minoristas (16/12 10:30; 0,6%, sin autos 0,7%)",
+      "event": "EE.UU.: ventas minoristas de noviembre (hoy 10:30; consenso 0,0%, sin autos −0,1%), luego producción industrial 11:15 y PMI 11:45. PPI ya salió fuerte (núcleo +0,4%)",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL",
-      "scenario": "PPI salió 'fuerte': núcleo +0,4% vs +0,2%. S&P −1,3%, 10 años 4,84% (debajo del umbral 5,05%). Falta ventas minoristas mañana; en línea 50%.",
+      "scenario": "En línea 50%. El PPI fuerte del 15/12 no llevó el 10 años sobre 5,05% (hoy ~4,84%). Consenso bajado: un dato ≥+0,4% cuenta como fuerte.",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -256,7 +257,7 @@
       "event": "Argentina: precisiones de Caputo tras la reunión con Bessent (Miami, 15/12)",
       "impact": "Medio",
       "assets": "YPF, VIST, ARGT",
-      "scenario": "Declaraciones sin instrumento concreto 45% (neutro) o anuncio de financiamiento 45%; riesgo país ~957.",
+      "scenario": "Resultado: Bessent ratificó el swap renovado en octubre y habló de deuda 2027, sin instrumento nuevo para el 9/1. Riesgo país 947 (−26). Entre anuncio y declaraciones.",
       "scenarios": [
         {
           "label": "Anuncio concreto (bueno)",
@@ -275,7 +276,7 @@
         }
       ],
       "plan": "No hacer nada antes. Riesgo país >1.000 dos días: revisar salida de YPF. La venta de VIST no cambia (es por Brent).",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-026",
@@ -526,17 +527,7 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-16",
-      "asset": "VIST",
-      "profile": "Agresivo",
-      "side": "Venta",
-      "type": "Mercado DAY (cancelar antes el trailing)",
-      "qty": 4,
-      "limit": null
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "RIVN",
@@ -588,7 +579,7 @@
           "met": false
         }
       ],
-      "note": "48,08 (15/12, −5,0%) ⚠ a 0,5% del invalidador <47,86 antes del balance del jue 17/12. P-030."
+      "note": "48,08 (15/12, −5,0%) ⚠ a 0,5% del invalidador <47,86. Balance mañana 17/12 antes de la apertura (C-035). P-030."
     },
     {
       "asset": "MLYS",
@@ -640,7 +631,7 @@
           "met": true
         }
       ],
-      "note": "26,39 (15/12, +2,0%), gatillo >27 a +2,3%. PDUFA del 30/12 se extendería. Invalida <22. P-032."
+      "note": "26,39 (15/12, +2,0%), gatillo >27 a +2,3%. 15/12 presentó IND de CGT1145 (Alpaca News, sin efecto en la tesis). PDUFA del 30/12 se extendería. Invalida <22. P-032."
     }
   ],
   "predictions": {
@@ -1052,15 +1043,11 @@
       ]
     },
     "crypto": {
-      "value": 7,
+      "value": 5,
       "label": "Miedo extremo",
-      "source": "alternative.me",
-      "as_of": "2026-12-13",
+      "source": "alternative.me (vía CryptoBriefing)",
+      "as_of": "2026-12-15",
       "history": [
-        {
-          "date": "2026-11-05",
-          "value": 50
-        },
         {
           "date": "2026-11-06",
           "value": 28
@@ -1176,10 +1163,14 @@
         {
           "date": "2026-12-13",
           "value": 7
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5
         }
       ]
     },
-    "note": "Sin dato nuevo hoy (fuentes no accesibles); último: miedo extremo en acciones (24, 11/12) y cripto (7, 13/12). VIX 25,4 (+3%). Stops más cerca: SPY (−1,0%) y GLD (−4,4%)."
+    "note": "Miedo extremo en acciones (CNN 24, último dato 11/12; VIX ~24) y cripto (5). Con miedo extremo, rebotes como el de hoy son frecuentes pero frágiles: SPY a 1,5% de su stop (682,01)."
   },
-  "news_date": "2026-12-15"
+  "news_date": "2026-12-16"
 }
