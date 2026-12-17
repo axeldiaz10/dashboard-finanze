@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T11:15:14Z",
-  "updated_by": "Pre-apertura 16/12",
+  "updated_at": "2026-12-17T11:14:26Z",
+  "updated_by": "Pre-apertura 17/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -23,9 +23,9 @@
     },
     "Agresivo": {
       "allocated": 2500,
-      "cash": 298.44,
+      "cash": 493.0,
       "stop_pct": 20,
-      "realized": -201.42
+      "realized": -218.86
     }
   },
   "assets": {
@@ -71,13 +71,6 @@
       "conviction": "Baja",
       "thesis": "−0,7% desde la entrada (34,40). IPC 1,5% (REM 1,8%) y riesgo país ~957 a favor; Brent 83 rompe un pilar, pero el invalidador es Brent <80. Se mantiene. Stop 27,93."
     },
-    "VIST": {
-      "profile": "Agresivo",
-      "market": "EE.UU. / ADR argentino",
-      "name": "Vista Energy",
-      "conviction": "Baja",
-      "thesis": "VENTA ENVIADA 16/12: limitada DAY 4 a 48,14 (Brent <85 dos días rompió el pilar). Sin trailing mientras tanto; si no se ejecuta, el cierre la reprograma."
-    },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
@@ -100,40 +93,37 @@
       "thesis": "−1,5% desde la entrada (17,03, +0,4%) con el oro firme (GLD +1,1%). Beta alta al oro, suma a GLD. Invalida <15,50 u oro <3.400. Stop 13,97."
     }
   },
-  "headline": "VIST se vende hoy (limitada 48,14; Brent sigue <85). Futuros arriba por Oracle (+9,9%) y chips; a las 10:30 ventas minoristas con consenso bajado a 0,0%. SPY a 1,5% de su stop.",
+  "headline": "Micron reporta hoy después del cierre con los chips en alza (futuros Nasdaq 100 +1,35%). CarMax superó (comps +13,5%): su gatillo es cierre >55. Sin órdenes pendientes; SPY a 2,0% de su stop.",
   "news": [
     {
-      "title": "Futuros de EE.UU. rebotan por chips y Oracle antes de las ventas minoristas",
-      "summary": "Tras la caída del martes (S&P −1,3%, Dow −1,6% y sin ganancias en 2026), los futuros suben: Nasdaq 100 +1,1%, S&P +0,7%. Oracle subió 9,9% en la rueda y Nvidia rebota ~1,5% en el pre-market. A las 10:30 ARG salen ventas minoristas de noviembre (consenso 0,0%).",
-      "why": "SPY (Conservador) quedó a ~1,5% de su trailing (682,01) y QQQ debajo de 630: un rebote los aleja del stop; un dato fuerte que suba tasas los acerca.",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
-      "source": "TipRanks",
-      "assets": [
-        "SPY",
-        "QQQ"
-      ]
-    },
-    {
-      "title": "Trump y Xi cenan en Doral sin firmar la extensión de la tregua",
-      "summary": "La cena de 2,5 horas terminó sin acuerdo escrito ni comunicado de la Casa Blanca. Xinhua habló de 'consenso importante' y cooperación en chips; el representante comercial Greer espera una renovación, probablemente corta, antes del 10/1.",
-      "why": "Se dio el escenario neutro (vaga/corta): no hay excepciones al arancel 232, así que el pilar de FSLR sigue intacto; EEM no se reabre y el riesgo del 10/1 sigue vivo para QQQ.",
-      "url": "https://cbnc.com/trump-xi-doral-dinner-truce-rare-earths-xinhua-readout/",
-      "source": "CBNC",
+      "title": "Futuros arriba por chips: Anthropic negociaría USD 17.000M para comprar chips de Nvidia; Micron reporta hoy",
+      "summary": "Futuros S&P +0,9% y Nasdaq 100 +1,35% en la madrugada, liderados por Nvidia, Micron, AMD y Broadcom tras la versión de que Anthropic negocia con bancos ~USD 17.000M para comprar chips. Micron publica después del cierre (guía 61.500M y BPA 38,15) con MU +7,7% el 16/12.",
+      "why": "QQQ es la posición del Moderado y la decisión sobre su 2ª unidad (revisión del 18/12) depende de cómo reaccione el mercado a Micron (C-017). Que MU llegue tras subir ~6% en dos días aumenta el riesgo de 'vender con la noticia'.",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846",
+      "source": "FXStreet",
       "assets": [
         "QQQ",
-        "FSLR",
-        "EEM"
+        "SPY"
       ]
     },
     {
-      "title": "Bessent ratifica el swap con Argentina y el riesgo país baja a 947",
-      "summary": "Tras reunirse con Caputo en Miami, Bessent confirmó la continuidad del swap renovado en octubre y hablaron de manejo de deuda 2027; visitará el país a comienzos de 2027. No hubo instrumento nuevo para el pago del 9/1. El riesgo país cerró 947 (−26) y los bancos ADR subieron 6-7%.",
-      "why": "Refuerza el pilar 'riesgo país <1.000' de YPF (se mantiene). No cambia la venta de VIST, que es por el Brent <85.",
-      "url": "https://www.baenegocios.com/economia/bessent-confirmo-la-continuidad-del-swap-con-argentina-y-anticipo-que-visitara-el-pais-en-2027/",
-      "source": "BAE Negocios",
+      "title": "CarMax supera con holgura: comparables +13,5% y BPA ajustado 0,76 vs 0,40 esperado",
+      "summary": "Ingresos USD 6.680M (+15,3%), unidades usadas comparables +13,5% y BPA ajustado 0,76 (+46%). Mejora la guía de márgenes del año (baja por unidad <150 USD, antes <200). En contra: ganancia por unidad −74 USD y la financiera CAF −17,7%.",
+      "why": "KMX es candidata del radar: ya cumplió la condición de comps ≥+8%. Falta que cierre >55 (hoy o mañana) con volumen ≥1,5x; desde 49,43 necesita +11%. Si se cumple, la revisión del 18/12 programa 7 acciones del Agresivo.",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-carmax-reports-third-quarter-fiscal-2027-results",
+      "source": "Business Wire",
       "assets": [
-        "YPF",
-        "VIST"
+        "KMX"
+      ]
+    },
+    {
+      "title": "Riesgo país baja a 908 (−39) y toca 899 tras la ratificación del swap con EE.UU.",
+      "summary": "Bonos en dólares +2/+2,6%, CCL 1.755 (−0,5%) y MEP 1.658. Merval −0,6% en pesos. El mercado sigue premiando el apoyo del Tesoro de EE.UU. de cara al pago del 9/1.",
+      "why": "Refuerza el pilar 'riesgo país <1.000' de YPF (margen de 92 pb, el mejor desde la entrada), aunque YPF cerró −1,1%: el precio todavía no acompaña. Aleja el invalidador de 'riesgo país >1.000 dos días'.",
+      "url": "https://fm899.com.ar/el-riesgo-pais-se-acerca-a-los-900-puntos-tras-la-renovacion-del-swap-con-el-tesoro-de-estados-unidos/",
+      "source": "FM 89.9",
+      "assets": [
+        "YPF"
       ]
     }
   ],
@@ -201,7 +191,7 @@
       "event": "EE.UU.: ventas minoristas de noviembre (hoy 10:30; consenso 0,0%, sin autos −0,1%), luego producción industrial 11:15 y PMI 11:45. PPI ya salió fuerte (núcleo +0,4%)",
       "impact": "Medio",
       "assets": "SPY, QQQ, IWM, GLD, BIL",
-      "scenario": "En línea 50%. El PPI fuerte del 15/12 no llevó el 10 años sobre 5,05% (hoy ~4,84%). Consenso bajado: un dato ≥+0,4% cuenta como fuerte.",
+      "scenario": "Resuelto: PPI núcleo +0,4% (fuerte) y ventas minoristas 0,0% en línea (control +0,7%). S&P +1,17% el 16/12 por chips; 10 años ~4,90%, lejos de 5,05%. Anticipamos: Parcial.",
       "scenarios": [
         {
           "label": "En línea (neutro)",
@@ -220,7 +210,7 @@
         }
       ],
       "plan": "No hacer nada. Si el 10 años cierra >5,05%: ninguna compra nueva del Moderado esa semana. Stops sin cambios.",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-016",
@@ -282,7 +272,7 @@
       "id": "C-026",
       "date": "2026-12-17",
       "time": "09:00",
-      "event": "BoE y BCE (17/12; BCE: suba a 2,75% esperada) y BoJ (18/12; suba a 1,50% al ~93%)",
+      "event": "BoE 09:00 ARG (4,00% → 4,25% al ~75%), BCE 10:15 ARG (2,50% → 2,75%, unánime) y BoJ 18/12 (1,25% → 1,50%)",
       "impact": "Medio",
       "assets": "GLD, QQQ, EEM, BTC",
       "scenario": "BoJ sube en línea, tono neutral 65%: efecto acotado",
@@ -313,7 +303,7 @@
       "event": "CarMax (KMX): balance 3T FY27 antes de la apertura (BPA 0,40, whisper 0,53; ingresos 6.490M)",
       "impact": "Medio",
       "assets": "KMX (candidata)",
-      "scenario": "Comps ≥+8% 40% (KMX +8/+12%)",
+      "scenario": "Salió el escenario bueno (40%): comps +13,5%, BPA aj. 0,76 vs 0,40, ingresos 6.680M. Falta la reacción: el gatillo es cierre >55 (+11% desde 49,43) con volumen ≥1,5x.",
       "scenarios": [
         {
           "label": "Comps ≥+8% (bueno)",
@@ -338,10 +328,10 @@
       "id": "C-017",
       "date": "2026-12-17",
       "time": "18:05",
-      "event": "Micron: balance 1T FY27 (BPA 38,28, ingresos 62.040M; whisper 39,86; opciones ±13,6%)",
+      "event": "Micron: balance 1T FY27 hoy después del cierre (BPA 38,28, ingresos 62.040M; opciones ±13,6%). MU +7,7% el 16/12",
       "impact": "Medio",
       "assets": "QQQ",
-      "scenario": "Supera y guía 2T ≥1T 45% (MU 0/+10%: ya rebotó)",
+      "scenario": "Supera y guía 2T ≥1T 45% (MU 0/+10%: llega tras subir ~6% en dos días, riesgo de vender con la noticia)",
       "scenarios": [
         {
           "label": "Supera (bueno)",
@@ -553,7 +543,7 @@
           "met": false
         }
       ],
-      "note": "11,595 (15/12, −2,7%). Gatillo >13 a +12,1%; invalida <10,28. Guía 2027 en febrero. P-021."
+      "note": "11,64 (16/12, +0,4%). Gatillo >13 a +11,7%. 16/12 presentó el D2 para rideshare (comunicado). Invalida <10,28. P-021."
     },
     {
       "asset": "KMX",
@@ -568,7 +558,7 @@
       "conditions": [
         {
           "text": "Balance 17/12 con comps ≥+8%",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 55,00",
@@ -579,7 +569,7 @@
           "met": false
         }
       ],
-      "note": "48,08 (15/12, −5,0%) ⚠ a 0,5% del invalidador <47,86. Balance mañana 17/12 antes de la apertura (C-035). P-030."
+      "note": "Superó (17/12): comps +13,5%, BPA aj. 0,76 vs 0,40. Cerró 49,43 (+2,8%) el 16/12; gatillo >55 a +11,3% (hoy o mañana, con volumen ≥1,5x). P-030."
     },
     {
       "asset": "MLYS",
@@ -605,7 +595,7 @@
           "met": false
         }
       ],
-      "note": "13,24 (15/12, +1,1%). PDUFA 22/12, binaria: no se entra antes. Sin perseguir >17,90. P-031."
+      "note": "12,91 (16/12, −2,5%). PDUFA 22/12, binaria: no se entra antes. Sin perseguir >17,90. Invalida <11. P-031."
     },
     {
       "asset": "COGT",
@@ -631,7 +621,7 @@
           "met": true
         }
       ],
-      "note": "26,39 (15/12, +2,0%), gatillo >27 a +2,3%. 15/12 presentó IND de CGT1145 (Alpaca News, sin efecto en la tesis). PDUFA del 30/12 se extendería. Invalida <22. P-032."
+      "note": "26,07 (16/12, −1,2%), gatillo >27 a +3,6%. PDUFA del 30/12 se extendería. Invalida <22. P-032."
     }
   ],
   "predictions": {
@@ -917,8 +907,8 @@
     "stocks": {
       "value": 24,
       "label": "Miedo extremo",
-      "source": "CNN Fear & Greed",
-      "as_of": "2026-12-11",
+      "source": "CNN Fear & Greed (vía Benzinga)",
+      "as_of": "2026-12-14",
       "history": [
         {
           "date": "2026-10-20",
@@ -1037,7 +1027,7 @@
           "value": 24.89
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "value": 24
         }
       ]
@@ -1170,7 +1160,7 @@
         }
       ]
     },
-    "note": "Miedo extremo en acciones (CNN 24, último dato 11/12; VIX ~24) y cripto (5). Con miedo extremo, rebotes como el de hoy son frecuentes pero frágiles: SPY a 1,5% de su stop (682,01)."
+    "note": "Acciones en miedo extremo (24) y cripto en miedo extremo: el rebote del 16/12 por chips todavía no cambia el ánimo. SPY quedó a 2,0% de su stop (682): un día malo lo ejecuta."
   },
-  "news_date": "2026-12-16"
+  "news_date": "2026-12-17"
 }
