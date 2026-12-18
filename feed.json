@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T21:44:55Z",
-  "updated_by": "Cierre 17/12",
+  "updated_at": "2026-12-18T11:19:39Z",
+  "updated_by": "Pre-apertura 18/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -97,40 +97,44 @@
       "market": "EE.UU.",
       "name": "CarMax",
       "conviction": "Media",
-      "thesis": "Orden pendiente: gatillo cumplido (cierre 56,27, +13,8%, volumen 3,7x; comps +13,5%, BPA 0,76 vs 0,40). Limitada DAY 7 a ~56,55 mañana, sin perseguir >58. Invalida comps <+3% o <47,86. P-033."
+      "thesis": "Orden enviada: limitada DAY 7 a 56,55 (gatillo cumplido el 17/12: +13,8%, comps +13,5%, BPA 0,76 vs 0,40). Si no entra, vence. Invalida: comps <+3% o cierre <47,86. P-033."
     }
   },
-  "headline": "Mañana: Micron superó pero cae ~6% after-hours tras un +14% en 2 días; KMX activó su gatillo (limitada de 7 a ~56,55). BoJ y triple vencimiento el 18/12: volatilidad probable (confianza media).",
+  "headline": "Resaca tras el +3,2% del S&P: futuros Nasdaq −0,5% por Micron (−5% pre-market) y triple vencimiento récord (USD 7,6 billones) con gamma negativa: rueda volátil. BoJ subió a 1,50% sin sobresaltos. Enviada la compra de 7 KMX a 56,55.",
   "news": [
     {
-      "title": "Futuros arriba por chips: Anthropic negociaría USD 17.000M para comprar chips de Nvidia; Micron reporta hoy",
-      "summary": "Futuros S&P +0,9% y Nasdaq 100 +1,35% en la madrugada, liderados por Nvidia, Micron, AMD y Broadcom tras la versión de que Anthropic negocia con bancos ~USD 17.000M para comprar chips. Micron publica después del cierre (guía 61.500M y BPA 38,15) con MU +7,7% el 16/12.",
-      "why": "QQQ es la posición del Moderado y la decisión sobre su 2ª unidad (revisión del 18/12) depende de cómo reaccione el mercado a Micron (C-017). Que MU llegue tras subir ~6% en dos días aumenta el riesgo de 'vender con la noticia'.",
-      "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846",
-      "source": "FXStreet",
+      "title": "Micron superó y subió la guía, pero cae ~5% antes de la apertura y arrastra al Nasdaq",
+      "summary": "Ingresos +366% i.a. y margen bruto 87%, con guía 2T de ~USD 68.000M; parte del mercado esperaba más de 70.000M y teme que el margen haya tocado techo y por la debilidad de NAND y consumo. Futuros Nasdaq 100 −0,5% tras un +4% del índice el jueves.",
+      "why": "QQQ es la única posición del Moderado y la revisión de hoy decide su 2ª unidad. Una toma de ganancias en semis después de dos días de +8% es el riesgo de 'vender con la noticia' que teníamos escrito. Stop de QQQ en 594,41 (~11% abajo).",
+      "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
+      "source": "Investing.com / Newsquawk",
       "assets": [
         "QQQ",
         "SPY"
       ]
     },
     {
-      "title": "CarMax supera con holgura: comparables +13,5% y BPA ajustado 0,76 vs 0,40 esperado",
-      "summary": "Ingresos USD 6.680M (+15,3%), unidades usadas comparables +13,5% y BPA ajustado 0,76 (+46%). Mejora la guía de márgenes del año (baja por unidad <150 USD, antes <200). En contra: ganancia por unidad −74 USD y la financiera CAF −17,7%.",
-      "why": "KMX es candidata del radar: ya cumplió la condición de comps ≥+8%. Falta que cierre >55 (hoy o mañana) con volumen ≥1,5x; desde 49,43 necesita +11%. Si se cumple, la revisión del 18/12 programa 7 acciones del Agresivo.",
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-carmax-reports-third-quarter-fiscal-2027-results",
-      "source": "Business Wire",
+      "title": "Riesgo país se desploma a ~816 puntos con la aprobación del FMI y el swap con EE.UU.; YPF +6,7%",
+      "summary": "El riesgo país cayó ~7% (otra fuente: 832) a su mínimo desde el 2/11 tras aprobarse la 3ª revisión del acuerdo con el FMI, la ratificación del swap y la inflación en baja. Merval +3,6% a 91.152 y CCL ~1.751.",
+      "why": "Refuerza el pilar 'riesgo país <1.000' de YPF (+4% desde la entrada, convicción Media) y despeja parte de la duda sobre los vencimientos del 9/1 (C-038). La revisión de hoy evalúa ARGT y volver a VIST.",
+      "url": "https://www.diariocuartopoder.com/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-se-dispararon-hasta-8/",
+      "source": "Diario Cuarto Poder",
       "assets": [
-        "KMX"
+        "YPF",
+        "VIST",
+        "ARGT"
       ]
     },
     {
-      "title": "Riesgo país baja a 908 (−39) y toca 899 tras la ratificación del swap con EE.UU.",
-      "summary": "Bonos en dólares +2/+2,6%, CCL 1.755 (−0,5%) y MEP 1.658. Merval −0,6% en pesos. El mercado sigue premiando el apoyo del Tesoro de EE.UU. de cara al pago del 9/1.",
-      "why": "Refuerza el pilar 'riesgo país <1.000' de YPF (margen de 92 pb, el mejor desde la entrada), aunque YPF cerró −1,1%: el precio todavía no acompaña. Aleja el invalidador de 'riesgo país >1.000 dos días'.",
-      "url": "https://fm899.com.ar/el-riesgo-pais-se-acerca-a-los-900-puntos-tras-la-renovacion-del-swap-con-el-tesoro-de-estados-unidos/",
-      "source": "FM 89.9",
+      "title": "Banco de Japón sube a 1,50%, máximo desde 1995; el yen se debilita y el oro cae 1,3%",
+      "summary": "Suba de 25 pb por 7-2 (dos votos por mantener), sin guía de ritmo. El yen subió un momento y después se dio vuelta (USD/JPY ~161,5): no hubo desarme del carry. El oro spot cae ~1,3% a ~3.651 con dólar firme (DXY 106,1) y 10 años 4,97%.",
+      "why": "El escenario malo de C-026 (yen +2%, QQQ −2%) no se dio, así que se envió la compra de KMX. El oro en baja pega a GLD (stop 324,67, ~3% abajo del precio indicado) e IAG; el invalidador de IAG (oro <3.400) queda lejos.",
+      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
+      "source": "Newsquawk",
       "assets": [
-        "YPF"
+        "GLD",
+        "IAG",
+        "QQQ"
       ]
     }
   ],
@@ -282,7 +286,7 @@
       "event": "BoE 09:00 ARG (4,00% → 4,25% al ~75%), BCE 10:15 ARG (2,50% → 2,75%, unánime) y BoJ 18/12 (1,25% → 1,50%)",
       "impact": "Medio",
       "assets": "GLD, QQQ, EEM, BTC",
-      "scenario": "BCE subió a 2,75% (en línea); BoE mantuvo 4,00% por 5-4 con >70% de suba en precio (sorpresa paloma). Falta BoJ (madrugada 18/12): suba a 1,50% en línea, tono neutral (65%).",
+      "scenario": "Resultado: BoJ subió a 1,50% por 7-2 sin guía de ritmo; el yen se debilitó (USD/JPY ~161,5). BCE en línea, BoE mantuvo (paloma). Se dio \"sube en línea, tono neutral\" (65%). Anticipamos bien (Sí).",
       "scenarios": [
         {
           "label": "BoJ en línea (neutro)",
@@ -301,7 +305,7 @@
         }
       ],
       "plan": "No hacer nada. Si el yen sube >2% el 18/12 y QQQ cae >2%: ninguna entrada nueva del radar ese día. Stops sin cambios.",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-035",
@@ -366,7 +370,7 @@
       "event": "Triple vencimiento, rebalanceo del S&P y reconstitución del Nasdaq 100 (entra Anthropic)",
       "impact": "Bajo",
       "assets": "SPY, QQQ",
-      "scenario": "Ruido de ±1% al cierre",
+      "scenario": "Ruido de ±1% al cierre. Vencen ~USD 7,6 billones en opciones (récord, Citi) con gamma negativa (Morgan Stanley): más volatilidad intradiaria.",
       "scenarios": [],
       "plan": "No hacer nada; sin limitadas DAY nuevas de ETFs ese día.",
       "status": "Próximo"
@@ -524,17 +528,7 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-18",
-      "asset": "KMX",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 7,
-      "limit": 56.55
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "RIVN",
@@ -586,7 +580,7 @@
           "met": true
         }
       ],
-      "note": "Cerró 56,27 (+13,8%) con volumen 3,7x el promedio: gatillo cumplido. Limitada DAY 7 a ~56,55 para el 18/12. P-033."
+      "note": "Gatillo cumplido el 17/12 (cierre 56,27, volumen 3,7x). Limitada DAY 7 a 56,55 enviada el 18/12 (AGR-KMX-LMT-202612180818). P-033."
     },
     {
       "asset": "MLYS",
@@ -638,7 +632,7 @@
           "met": true
         }
       ],
-      "note": "26,91 (17/12, +3,2%, volumen ~0,9x): gatillo >27 a +0,3%, necesita 2 cierres con volumen ≥1,5x. Invalida <22. P-032."
+      "note": "26,91 (17/12, +3,2%, volumen ~0,9x): gatillo >27 a +0,3%, necesita 2 cierres con volumen ≥1,5x. Ekitne entró a guías NCCN en GIST 2ª línea (16/12). Invalida <22. P-032."
     }
   ],
   "predictions": {
@@ -904,15 +898,11 @@
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
   "sentiment": {
     "stocks": {
-      "value": 24,
+      "value": 22,
       "label": "Miedo extremo",
       "source": "CNN Fear & Greed (vía Benzinga)",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 28.74
-        },
         {
           "date": "2026-10-21",
           "value": 30.26
@@ -1028,6 +1018,10 @@
         {
           "date": "2026-12-14",
           "value": 24
+        },
+        {
+          "date": "2026-12-15",
+          "value": 22
         }
       ]
     },
@@ -1159,7 +1153,7 @@
         }
       ]
     },
-    "note": "Índices no actualizados hoy (fuentes no accesibles desde la tarea). Rebote fuerte (S&P +3,3%) desde miedo extremo: SPY se alejó de su stop (a −5,2%)."
+    "note": "Último dato verificable de CNN: 22 (15/12), antes del rally del 17/12; cripto en miedo extremo con BTC ~44.500. Hoy la gamma negativa del vencimiento puede amplificar movimientos: los stops de SPY (−4,6%) y GLD (−3%) son los más cercanos."
   },
-  "news_date": "2026-12-17"
+  "news_date": "2026-12-18"
 }
