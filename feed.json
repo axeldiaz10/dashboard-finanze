@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T11:24:10Z",
-  "updated_by": "Pre-apertura 21/12",
+  "updated_at": "2026-12-21T21:55:00Z",
+  "updated_by": "Cierre 21/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,66 +34,66 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Tasa corta alta: Fed 4,00-4,25% y ~74% de otra suba el 27/1. 91,58 (−0,1% desde la entrada; distribución sin acreditar). PCE 23/12, minutas 30/12. Sin stop por regla."
+      "thesis": "Tasa corta alta: Fed 4,00-4,25% y ~80% de otra suba el 27/1. 91,585 (−0,1% desde la entrada; distribución sin acreditar). PCE 23/12, minutas 30/12. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+1,0% desde la entrada (727,31, semana +3,3%). Stop 682,01 a −6,2%. PCE 23/12 y minutas 30/12; semana corta con estacionalidad de fin de año a favor."
+      "thesis": "+1,6% desde la entrada (731,55, +0,6% hoy). Stop 682,01 a −6,8%. PCE 23/12 y minutas 30/12; semana corta con estacionalidad de fin de año a favor."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "+0,8% desde la entrada (334,01, −1,5% el viernes con dólar más firme). PCE y minutas mueven tasas reales. Con IAG suma exposición al oro. Stop 324,67 a −2,8%: vigilar."
+      "thesis": "0,0% desde la entrada (331,305, −0,8% hoy con el dólar firme). Stop 324,67 a −2,0%: ALERTA, una caída de 2% lo ejecuta. PCE y minutas mueven tasas reales. Con IAG suma exposición al oro."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "+3,6% desde la entrada (677,80; +7% en 3 ruedas con Nvidia-Anthropic). Anthropic entra al Nasdaq 100 el 21/12. 2ª unidad: la revisión del 24/12 si el PCE núcleo ≤0,2% y QQQ >660. Stop 596,64."
+      "thesis": "+3,7% desde la entrada (677,97, plano hoy). 2ª unidad: la revisión del 24/12 si el PCE núcleo ≤0,2% y QQQ >660. Stop 599,81 a −11,5%. P-027 acertó."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+11,5% desde la entrada (20,61) sin noticias. P-007 hoy acertaría (umbral 19,47). Sin catalizador propio hasta el balance de febrero. Stop 16,67."
+      "thesis": "+12,2% desde la entrada (20,75) sin noticias. P-007 hoy acertaría (umbral 19,47). Sin catalizador propio hasta el balance de febrero. Stop 16,67."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Media",
-      "thesis": "+4,3% desde la entrada (36,13). Riesgo país 805 (mínimo desde noviembre) con fondos identificados para el pago del 9/1; Brent ~88. Invalida <30,70. Stop 29,46. P-036."
+      "thesis": "+7,6% desde la entrada (37,27, +3,2%, máx. 37,495). Factor Argentina firme (riesgo país ~800) antes del pago del 9/1; Brent ~88-90. Invalida <30,70. Stop 30,00. P-036 a +0,8% del umbral."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "+3,3% desde la entrada (137,38, +2,6%) sin noticias propias. Sin evento en 2 semanas. Invalida <112. Stop 110,02."
+      "thesis": "+7,7% desde la entrada (143,275, +4,3%) sin noticias propias. Invalida <112. Stop 116,00. P-024 a +3,2% del umbral."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "+3,0% desde la entrada (149,52). Arancel 232 intacto, sin excepciones en el G20. Invalida <136,70. Stop 120,23."
+      "thesis": "+5,5% desde la entrada (153,18, +2,5%). Arancel 232 intacto. Invalida <136,70. Stop 124,00 (Alpaca lo subió). P-025 a +2,7% del umbral."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "−1,3% desde la entrada (17,06) siguiendo al oro. Guía 2027 en enero (fecha a confirmar). Invalida <15,50 u oro <3.400. Stop 13,97."
+      "thesis": "−1,3% desde la entrada (17,07) siguiendo al oro. Guía 2027 en enero (fecha a confirmar). Invalida <15,50 u oro <3.400. Stop 13,97."
     }
   },
-  "headline": "Lunes con futuros +0,1/+0,2% y Anthropic estrenándose en el Nasdaq 100. La semana la define el PCE del mié 23/12 (núcleo esperado 0,2% m/m; ~80% de suba de la Fed en enero en precio). Mañana: PDUFA de MLYS. Ojo GLD: stop a −2,8% con el oro débil.",
+  "headline": "Cartera +0,4% (9.864,55) con AVAV +4,3% y YPF en máximos; MLYS aprobada pero sube solo +8%. Mañana el cierre decide MLYS vs. RIVN (gatillo cumplido) y el miércoles manda el PCE. Ojo GLD: stop a −2,0%.",
   "news": [
     {
       "title": "Semana del PCE: el mercado ya da ~80% a una suba de la Fed el 27/1",
@@ -214,12 +214,12 @@
     },
     {
       "id": "C-036",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "time": "A confirmar",
       "event": "Mineralys (MLYS): PDUFA de lorundrostat (hipertensión)",
       "impact": "Medio",
       "assets": "MLYS (candidata)",
-      "scenario": "Aprobación amplia 60% (+20/+40%). 21/12: sin aviso de demora; MLYS en mínimo (12,66) y dudas por el lanzamiento flojo del rival de AstraZeneca.",
+      "scenario": "Resultado: la FDA aprobó Lohypto el 21/12 (un día antes), en combinación con otros antihipertensivos para hipertensión no controlada; sin REMS ni recuadro negro informados; lanzamiento a principios de enero. MLYS 13,71 (+8,3%, volumen 7,4x): reacción muy por debajo del +20/+40% esperado. Anticipamos: Parcial.",
       "scenarios": [
         {
           "label": "Aprobación amplia (bueno)",
@@ -237,7 +237,35 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición antes (binaria). Aprobación amplia + cierre del día siguiente >15,50 con volumen ≥2x → limitada de 25 acciones (~USD 390, Agresivo), sin perseguir >17,90. CRL o demora: Descartada. P-031.",
+      "plan": "Gatillo sin cumplir todavía: falta cierre >15,50 (+13%) con volumen ≥2x; lo decide el cierre del 22/12 (C-045). P-031.",
+      "status": "Resuelto"
+    },
+    {
+      "id": "C-045",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "event": "Agresivo: una sola entrada posible (USD 493): gatillo de MLYS (día siguiente a la aprobación) vs. RIVN, cuyo gatillo se cumplió hoy",
+      "impact": "Medio",
+      "assets": "MLYS, RIVN (candidatas)",
+      "scenario": "Lo más probable: MLYS no llega a 15,50 (85%) y, si RIVN sigue >13,00 (60%), se programa RIVN para el 23/12.",
+      "scenarios": [
+        {
+          "label": "MLYS cumple (entra MLYS)",
+          "prob": 0.15,
+          "tone": "bueno"
+        },
+        {
+          "label": "MLYS no; RIVN >13 (entra RIVN)",
+          "prob": 0.51,
+          "tone": "bueno"
+        },
+        {
+          "label": "Ninguno cumple (efectivo)",
+          "prob": 0.34,
+          "tone": "neutro"
+        }
+      ],
+      "plan": "Si MLYS cierra >15,50 con volumen ≥2x → limitada DAY 25 MLYS (sin perseguir >17,90). Si no y RIVN cierra >13,00 → limitada DAY 28 RIVN (último +0,5%, ~USD 390) con predicción y trailing 20%. KMX solo en retroceso a 56-57,50.",
       "status": "Próximo"
     },
     {
@@ -373,7 +401,7 @@
           "tone": "malo"
         }
       ],
-      "plan": "Sin posición. Gatillo sin cambios: cierre >13,00 con volumen ≥1,5x → 28 acciones (~USD 365) si la liquidez del Agresivo alcanza. <67k o cierre <10,28: Descartada.",
+      "plan": "Gatillo de Seguimiento CUMPLIDO el 21/12 (13,85, volumen 1,7x), antes del dato. La decisión pasa al cierre del 22/12 (C-045) por la prioridad de MLYS. Debajo de 67k o cierre <10,28: Descartada.",
       "status": "Próximo"
     },
     {
@@ -466,7 +494,7 @@
     {
       "asset": "MLYS",
       "name": "Mineralys Therapeutics",
-      "trigger": "Aprobación amplia de la FDA (22/12) y cierre del día siguiente >15,50 con volumen ≥2x",
+      "trigger": "Aprobación amplia de la FDA y cierre del día siguiente (22/12) >15,50 con volumen ≥2x",
       "status": "Observando",
       "state": "esperando",
       "levels": {
@@ -476,7 +504,7 @@
       "conditions": [
         {
           "text": "FDA aprueba con etiqueta amplia",
-          "met": false
+          "met": true
         },
         {
           "text": "Cierre > 15,50",
@@ -487,7 +515,7 @@
           "met": false
         }
       ],
-      "note": "12,66 (18/12, nuevo mínimo, −65% en el año). PDUFA MAÑANA 22/12, binaria: no se entra antes. Rival de AstraZeneca con lanzamiento flojo pesa. Sin perseguir >17,90. Invalida <11. P-031."
+      "note": "APROBADA el 21/12 (Lohypto, sin REMS informado; lanzamiento en enero). Cerró 13,71 (+8,3%, volumen 7,4x): reacción tibia; falta +13% para el gatillo, se decide al cierre del 22/12. Invalida <11. P-031."
     },
     {
       "asset": "KMX",
@@ -517,7 +545,7 @@
           "met": false
         }
       ],
-      "note": "60,26 (18/12), 4,8% sobre la zona 56-57,50: sin retroceso todavía. La limitada del 18/12 venció. No se persigue. Invalida <52. P-033."
+      "note": "58,95 (21/12, −2,2%; mín. 58,58), 2,5% sobre la zona 56-57,50: sin retroceso todavía. Stifel ajustó el precio objetivo (Alpaca News). No se persigue. Invalida <52. P-033."
     },
     {
       "asset": "COGT",
@@ -543,14 +571,14 @@
           "met": true
         }
       ],
-      "note": "26,39 (18/12), a 2,3% del gatillo 27,00. Sin fecha nueva de PDUFA (30/12, se espera extensión). Invalida <22. P-032."
+      "note": "27,015 (21/12): primer cierre >27,00 pero con volumen 0,4x el promedio: no cuenta. Sin fecha nueva de PDUFA. Invalida <22. P-032."
     },
     {
       "asset": "RIVN",
       "name": "Rivian",
       "trigger": "Cierre >13,00 con volumen ≥1,5x (entregas 4T ~4/1)",
       "status": "Observando",
-      "state": "esperando",
+      "state": "activado",
       "levels": {
         "trigger": 13.0,
         "target": 15.5
@@ -558,14 +586,14 @@
       "conditions": [
         {
           "text": "Cierre > 13,00",
-          "met": false
+          "met": true
         },
         {
           "text": "con volumen ≥1,5x",
-          "met": false
+          "met": true
         }
       ],
-      "note": "12,56 (18/12, +6,2%, volumen 1,4x). Gatillo a +3,5%. Entregas del 4T ~4/1 (a confirmar). Invalida <10,28. P-021."
+      "note": "GATILLO CUMPLIDO: 13,85 (21/12, +10,3%) con volumen 1,7x; causa no identificada. Una sola entrada posible en el Agresivo: decide el cierre del 22/12 (C-045), después de MLYS (prioridad 1). Invalida <10,28. P-021."
     },
     {
       "asset": "ARGT",
@@ -591,7 +619,7 @@
           "met": false
         }
       ],
-      "note": "72,09 (18/12). Condiciones de la revisión del 24/12: riesgo país 818 (<900) y Brent ~89-90 (>85) se cumplen hoy; falta confirmarlas al cierre del 23/12. P-039."
+      "note": "73,10 (21/12, +1,4%). Riesgo país ~800 (<900) y Brent ~88-90 (>85) se cumplen; falta confirmarlas al cierre del 23/12 para la revisión del 24/12. P-039."
     },
     {
       "asset": "PENG",
@@ -617,7 +645,7 @@
           "met": false
         }
       ],
-      "note": "43,45 (18/12). No se entra antes del balance del 5/1. Invalida <36. P-037."
+      "note": "42,00 (21/12, −3,3%). No se entra antes del balance del 5/1. Invalida <36. P-037."
     },
     {
       "asset": "GGAL",
@@ -647,7 +675,7 @@
           "met": false
         }
       ],
-      "note": "32,00 (18/12, +3,8%). Riesgo país 818. Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
+      "note": "32,24 (21/12, +0,8%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
     }
   ],
   "predictions": {
@@ -842,15 +870,6 @@
         "probability": 0.4
       },
       {
-        "id": "P-027",
-        "asset": "QQQ",
-        "direction": "Sube",
-        "entry": 640.19,
-        "target": 655,
-        "due": "2026-12-21",
-        "probability": 0.4
-      },
-      {
         "id": "P-028",
         "asset": "MU",
         "direction": "Sube",
@@ -959,9 +978,9 @@
         "probability": 0.4
       }
     ],
-    "closed": 5,
-    "hits": 2,
-    "brier": 0.251
+    "closed": 6,
+    "hits": 3,
+    "brier": 0.269
   },
   "phase1": "Fase 1 (simulada en planilla, 17 al 24/11): cartera -3,31% · S&P 500 -2,39% · BTC -8,04%",
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
@@ -1222,7 +1241,7 @@
         }
       ]
     },
-    "note": "CNN salió del miedo extremo (32 al 17/12, antes del +1,5% del viernes); cripto sigue en miedo extremo con BTC ~45.100 (−2,7%). Ningún stop amenazado salvo GLD (−2,8%)."
+    "note": "Índices sin actualizar hoy (fuentes no accesibles; último CNN 32 al 17/12, cripto miedo extremo). BTC 44.742 (−3,6% hoy). Ningún stop amenazado salvo GLD (−2,0%)."
   },
   "news_date": "2026-12-21"
 }
