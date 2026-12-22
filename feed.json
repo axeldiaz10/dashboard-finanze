@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T11:40:00Z",
-  "updated_by": "Pre-apertura 22/12",
+  "updated_at": "2026-12-22T21:46:46Z",
+  "updated_by": "Cierre 22/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,66 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Tasa corta alta: Fed 4,00-4,25% y ~80% de otra suba el 27/1. 91,585 (−0,1% desde la entrada; distribución sin acreditar). PCE 23/12, minutas 30/12. Sin stop por regla."
+      "thesis": "Tasa corta alta: Fed 4,00-4,25% y ~80% de otra suba el 27/1. 91,28 (−0,4% desde la entrada; −0,3% hoy, probable ex-distribución). PCE 23/12. Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+1,6% desde la entrada (731,55, +0,6% hoy). Stop 682,01 a −6,8%. PCE 23/12 y minutas 30/12; semana corta con estacionalidad de fin de año a favor."
+      "thesis": "+1,2% desde la entrada (728,62, −0,4%). Stop 682,01 a −6,4%. Confianza del consumidor 92,2 (muy debajo de lo esperado) sin efecto; PCE 23/12."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "−0,7% desde la entrada (328,75 en la indicación; oro −0,8% a ~3.593). Stop 324,67 a −1,2%: ALERTA. PCE 23/12 mueve tasas reales. Con IAG suma exposición al oro."
+      "thesis": "−0,5% desde la entrada (329,71, −0,5%) pese a la escalada con Irán. Stop 324,67 a −1,5%: ALERTA. El PCE 23/12 mueve tasas reales. Con IAG suma exposición al oro."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Baja",
-      "thesis": "+2,6% desde la entrada (670,75 en la indicación, −1,1%) por la ley de chips (C-046). Stop 599,81 a −10,6%. 2ª unidad el 24/12 solo con PCE núcleo ≤0,2%, QQQ >660 y sin represalia china."
+      "thesis": "+2,3% desde la entrada (669,16, −1,3%): ley de chips aprobada 331-0, falta la firma; NVDA −4,6%. Stop 599,81 a −10,4%. 2ª unidad el 24/12 solo con PCE núcleo ≤0,2%, cierre 23/12 >660 y sin represalia china."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+12,2% desde la entrada (20,75) sin noticias. P-007 hoy acertaría (umbral 19,47). Sin catalizador propio hasta el balance de febrero. Stop 16,67."
+      "thesis": "+13,1% desde la entrada (20,92, +0,8%), nuevo máximo 20,98 sin noticias. P-007 hoy acertaría (umbral 19,47). Stop 16,78."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Media",
-      "thesis": "+7,6% desde la entrada (37,27). Riesgo país 791 (mínimo desde noviembre) con el swap chino para el pago del 9/1; Brent ~91. Invalida <30,70. Stop 30,00. P-029 vence hoy (umbral 33,99: acertaría)."
+      "thesis": "+11,7% desde la entrada (38,69, +3,8%, máximo desde la compra) con Brent 93,90 (+3,6%, Irán). Stop 31,14 (lo subió Alpaca), ya sobre el invalidador 30,70. P-029 acertó."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "+5,4% desde la entrada (140,15 en la indicación, −2,2%) sin noticias propias. Invalida <112. Stop 116,00 a −17%. P-024."
+      "thesis": "+4,9% desde la entrada (139,48, −2,6%) sin noticias propias. Invalida <112. Stop 116,00 a −16,8%. P-024."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "+5,5% desde la entrada (153,18, +2,5%). Arancel 232 intacto. Invalida <136,70. Stop 124,00 (Alpaca lo subió). P-025 a +2,7% del umbral."
+      "thesis": "+5,0% desde la entrada (152,35, −0,5%). Arancel 232 intacto. Invalida <136,70 (a −10,3%). Stop 124,00. P-025."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "−2,6% desde la entrada (16,84 en la indicación) siguiendo al oro. Guía 2027 en enero. Invalida <15,50 u oro <3.400 (hoy ~3.593). Stop 13,97."
+      "thesis": "−1,5% desde la entrada (17,02, −0,3%) siguiendo al oro. Guía 2027 en enero. Invalida <15,50 (a −8,9%) u oro <3.400. Stop 13,97."
+    },
+    "RIVN": {
+      "profile": "Agresivo",
+      "market": "EE.UU.",
+      "name": "Rivian",
+      "conviction": "Baja",
+      "thesis": "Orden pendiente: limitada DAY 28 a 13,19 para el 23/12 (gatillo C-045: cierre 13,12 >13,00). No se persigue >13,85. Entregas 4T ~4/1. Invalida <10,28 o entregas <67k. P-040."
     }
   },
-  "headline": "Ley de chips a la firma de Trump: futuros Nasdaq 100 −0,8% y NVDA −4%; QQQ ~670 (stop a −10,6%). Oro −0,8%: GLD a −1,2% de su stop. Riesgo país 791 y Brent 91 sostienen YPF. Mañana manda el PCE.",
+  "headline": "Mañana 10:30 manda el PCE (núcleo ≤0,2% = alivio; ≥0,4% = sin entradas del Moderado). RIVN entra con limitada 13,19. GLD a −1,5% del stop; YPF en máximos con Brent 93,90.",
   "news": [
     {
       "title": "El Congreso aprueba los controles de exportación de chips: venta en semis antes de la apertura",
@@ -201,18 +208,6 @@
       "status": "Resuelto"
     },
     {
-      "id": "C-040",
-      "date": "2026-12-22",
-      "time": "12:00",
-      "event": "EE.UU.: confianza del consumidor, Paychex y KB Home; Argentina: EMAE (21/12) y balanza de pagos (22/12)",
-      "impact": "Bajo",
-      "assets": "SPY, IWM, YPF, ARGT",
-      "scenario": "Ruido: confianza del consumidor 12:00 ARG; ninguno cambia una tesis.",
-      "scenarios": [],
-      "plan": "No hacer nada. KB Home evaluada y descartada como candidata (hipotecas 7,15%, Fed que sube).",
-      "status": "Próximo"
-    },
-    {
       "id": "C-036",
       "date": "2026-12-21",
       "time": "A confirmar",
@@ -241,13 +236,25 @@
       "status": "Resuelto"
     },
     {
+      "id": "C-040",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "event": "EE.UU.: confianza del consumidor, Paychex y KB Home; Argentina: EMAE (21/12) y balanza de pagos (22/12)",
+      "impact": "Bajo",
+      "assets": "SPY, IWM, YPF, ARGT",
+      "scenario": "Resultado: confianza 92,2 vs ~101,6 esperado (−9,4 pts); KB Home con ingresos −9% i.a., debajo de lo estimado. Sin efecto en la cartera: anticipamos bien.",
+      "scenarios": [],
+      "plan": "No hacer nada. KB Home evaluada y descartada como candidata (hipotecas 7,15%, Fed que sube).",
+      "status": "Resuelto"
+    },
+    {
       "id": "C-045",
       "date": "2026-12-22",
       "time": "18:00",
       "event": "Agresivo: una sola entrada posible (USD 493): gatillo de MLYS (día siguiente a la aprobación) vs. RIVN, cuyo gatillo se cumplió hoy",
       "impact": "Medio",
       "assets": "MLYS, RIVN (candidatas)",
-      "scenario": "MLYS no cumple su gatillo (85%) → RIVN, si sostiene >13,00 al cierre (60%). La venta de riesgo de hoy (ley de chips) baja aún más la chance de MLYS.",
+      "scenario": "Resultado: MLYS 13,13 (no cumple >15,50); RIVN 13,12 sostiene >13,00 → limitada DAY 28 RIVN a 13,19 para el 23/12. Anticipamos bien.",
       "scenarios": [
         {
           "label": "MLYS cumple (entra MLYS)",
@@ -266,16 +273,44 @@
         }
       ],
       "plan": "Si MLYS cierra >15,50 con volumen ≥2x → limitada DAY 25 MLYS (sin perseguir >17,90). Si no y RIVN cierra >13,00 → limitada DAY 28 RIVN (último +0,5%, ~USD 390) con predicción y trailing 20%. KMX solo en retroceso a 56-57,50.",
+      "status": "Resuelto"
+    },
+    {
+      "id": "C-047",
+      "date": "2026-12-22",
+      "time": "A confirmar",
+      "event": "EE.UU.-Irán: escalada en el Golfo y prima de riesgo en el petróleo (Brent 93,90, +3,6%)",
+      "impact": "Medio",
+      "assets": "YPF, ARGT, GLD, IAG",
+      "scenario": "Tensión contenida, Brent 88-95 60%",
+      "scenarios": [
+        {
+          "label": "Contenida (neutro)",
+          "prob": 0.6,
+          "tone": "neutro"
+        },
+        {
+          "label": "Escalada, Brent >100 (mixto)",
+          "prob": 0.2,
+          "tone": "neutro"
+        },
+        {
+          "label": "Desescalada, Brent <85 (malo)",
+          "prob": 0.2,
+          "tone": "malo"
+        }
+      ],
+      "plan": "No hacer nada: YPF con trailing (stop 31,14). Brent <85 dos cierres → alerta del pilar petróleo y ARGT sin entrada. Escalada no cambia stops.",
       "status": "Próximo"
     },
     {
       "id": "C-046",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "time": "A confirmar",
       "event": "Ley de controles de exportación de chips (Senado 20/12, Cámara 21/12): pasa a la firma de Trump",
       "impact": "Medio",
       "assets": "QQQ, SPY, PENG",
-      "scenario": "Se firma sin cambios (75%): semis −3/−6% en la semana, QQQ −1/−2%.",
+      "scenario": "Se firma sin cambios 75%. 22/12: aprobada 331-0, falta la firma; China advierte represalias. NVDA −4,6%, QQQ −1,3%.",
       "scenarios": [
         {
           "label": "Se firma (malo)",
@@ -517,7 +552,17 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [],
+  "planned_orders": [
+    {
+      "date": "2026-12-23",
+      "asset": "RIVN",
+      "profile": "Agresivo",
+      "side": "Compra",
+      "type": "Limitada DAY",
+      "qty": 28,
+      "limit": 13.19
+    }
+  ],
   "watchlist": [
     {
       "asset": "MLYS",
@@ -540,10 +585,10 @@
         },
         {
           "text": "con volumen ≥2x",
-          "met": false
+          "met": true
         }
       ],
-      "note": "Aprobada el 21/12; cerró 13,71 (+8,3%). Hoy necesita +13% (>15,50) con volumen ≥2x: improbable con futuros del Nasdaq en baja. Se decide al cierre (C-045). Invalida <11. P-031."
+      "note": "Gatillo NO cumplido: cerró 13,13 (−4,2%) el 22/12 con volumen 2,9x, lejos de 15,50. Se reevalúa en la revisión del 24/12. Invalida <11. P-031."
     },
     {
       "asset": "KMX",
@@ -573,7 +618,7 @@
           "met": false
         }
       ],
-      "note": "58,95 (21/12, −2,2%; mín. 58,58), 2,5% sobre la zona 56-57,50: sin retroceso todavía. Stifel ajustó el precio objetivo (Alpaca News). No se persigue. Invalida <52. P-033."
+      "note": "59,08 (22/12, +0,2%; mín. 58,70), 2,7% sobre la zona 56-57,50: sin retroceso. No se persigue. Invalida <52. P-033."
     },
     {
       "asset": "COGT",
@@ -599,7 +644,7 @@
           "met": true
         }
       ],
-      "note": "27,015 (21/12): primer cierre >27,00 pero con volumen 0,4x el promedio: no cuenta. Sin fecha nueva de PDUFA. Invalida <22. P-032."
+      "note": "26,39 (22/12, −2,3%): se cortó la racha >27,00; volumen 0,5x. Presentó el IND de un inhibidor KRAS (Alpaca News). Sin fecha nueva de PDUFA. Invalida <22. P-032."
     },
     {
       "asset": "RIVN",
@@ -621,7 +666,7 @@
           "met": true
         }
       ],
-      "note": "GATILLO CUMPLIDO el 21/12 (13,85, volumen 1,7x; causa no identificada). Si MLYS no cumple y RIVN cierra hoy >13,00, el cierre programa 28 RIVN (~USD 390) para el 23/12 (C-045). Invalida <10,28."
+      "note": "Cerró 13,12 (−5,3%) el 22/12, sobre 13,00 por 12 centavos → limitada DAY 28 a 13,19 programada para el 23/12 (sin perseguir >13,85). Invalida <10,28. P-040."
     },
     {
       "asset": "ARGT",
@@ -643,11 +688,11 @@
           "met": true
         },
         {
-          "text": "Brent > 85 al cierre del 23/12",
+          "text": "Brent > 85 al cierre del 23/12 (93,90 hoy)",
           "met": false
         }
       ],
-      "note": "73,10 (21/12). Riesgo país 791 y Brent ~91 se cumplen hoy; falta confirmarlas al cierre del 23/12 para la revisión del 24/12. P-039."
+      "note": "73,99 (22/12, +1,2%). Brent 93,90 por Irán; riesgo país de hoy sin verificar. Se confirma al cierre del 23/12 para la revisión del 24/12. P-039."
     },
     {
       "asset": "PENG",
@@ -673,7 +718,7 @@
           "met": false
         }
       ],
-      "note": "42,00 (21/12). La ley de chips (C-046) presiona a semis; no se entra antes del balance del 5/1. Invalida <36. P-037."
+      "note": "39,28 (22/12, −6,5%) por la ley de chips (C-046). No se entra antes del balance del 5/1. Invalida <36. P-037."
     },
     {
       "asset": "GGAL",
@@ -703,7 +748,7 @@
           "met": false
         }
       ],
-      "note": "32,24 (21/12, +0,8%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
+      "note": "32,52 (22/12, +0,9%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
     }
   ],
   "predictions": {
@@ -907,15 +952,6 @@
         "probability": 0.4
       },
       {
-        "id": "P-029",
-        "asset": "YPF",
-        "direction": "Sube",
-        "entry": 32.98,
-        "target": 35,
-        "due": "2026-12-22",
-        "probability": 0.4
-      },
-      {
         "id": "P-030",
         "asset": "KMX",
         "direction": "Sube",
@@ -1004,11 +1040,20 @@
         "target": 80,
         "due": "2027-02-26",
         "probability": 0.4
+      },
+      {
+        "id": "P-040",
+        "asset": "RIVN",
+        "direction": "Sube",
+        "entry": 13.12,
+        "target": 15.5,
+        "due": "2027-02-26",
+        "probability": 0.35
       }
     ],
-    "closed": 6,
-    "hits": 3,
-    "brier": 0.269
+    "closed": 7,
+    "hits": 4,
+    "brier": 0.282
   },
   "phase1": "Fase 1 (simulada en planilla, 17 al 24/11): cartera -3,31% · S&P 500 -2,39% · BTC -8,04%",
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
@@ -1269,7 +1314,7 @@
         }
       ]
     },
-    "note": "Índices sin actualizar hoy (fuentes no accesibles desde la tarea; último CNN 32 'Miedo' al 17/12, cripto en miedo extremo). Con futuros del Nasdaq −0,8%, el stop más cercano es GLD (−1,2%)."
+    "note": "Sin actualización de índices hoy (fuentes no accesibles). Ley de chips y Brent arriba: rueda de venta en tecnología; GLD es la posición más cerca de su stop (−1,5%)."
   },
   "news_date": "2026-12-22"
 }
