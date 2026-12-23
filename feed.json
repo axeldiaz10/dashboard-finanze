@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T21:46:46Z",
-  "updated_by": "Cierre 22/12",
+  "updated_at": "2026-12-23T11:19:33Z",
+  "updated_by": "Pre-apertura 23/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -97,44 +97,45 @@
       "market": "EE.UU.",
       "name": "Rivian",
       "conviction": "Baja",
-      "thesis": "Orden pendiente: limitada DAY 28 a 13,19 para el 23/12 (gatillo C-045: cierre 13,12 >13,00). No se persigue >13,85. Entregas 4T ~4/1. Invalida <10,28 o entregas <67k. P-040."
+      "thesis": "Orden enviada 23/12: limitada DAY 28 a 13,19 (gatillo C-045). No se persigue. Entregas 4T ~4/1. Invalida <10,28 o entregas <67k. P-040."
     }
   },
-  "headline": "Mañana 10:30 manda el PCE (núcleo ≤0,2% = alivio; ≥0,4% = sin entradas del Moderado). RIVN entra con limitada 13,19. GLD a −1,5% del stop; YPF en máximos con Brent 93,90.",
+  "headline": "Hoy 10:30 manda el PCE (consenso núcleo 0,2% m/m): frío = alivio para QQQ y GLD; caliente (≥0,4%) = GLD puede saltar su stop (a −1,5%). RIVN enviada (limitada 13,19). Brent −3% por señal de desescalada con Irán.",
   "news": [
     {
-      "title": "El Congreso aprueba los controles de exportación de chips: venta en semis antes de la apertura",
-      "summary": "El Senado aprobó por unanimidad el 20/12 el paquete Export Controls Modernization Act (chips con verificación de ubicación, más límites a chips de IA para China y coordinación con aliados en equipos) y la Cámara lo aceleró el 21/12; va a la firma de Trump. China lo criticó. Futuros Nasdaq 100 −0,8%, NVDA −3,6/−4%, chips de Asia −3,2%, ASML −2%.",
-      "why": "Pega en el pilar 'flujo/múltiplos' de QQQ (Moderado, 1 unidad, stop a −10,6%) y suma una condición a la 2ª unidad del 24/12: QQQ >660 al cierre del 23/12 y sin represalia china. Nuevo catalizador C-046.",
-      "url": "https://www.swissinfo.ch/eng/selloff-in-chip-stocks-puts-year-end-rally-on-hold%3a-markets-wrap/92581178",
-      "source": "Bloomberg vía Swissinfo",
+      "title": "Futuros firmes antes del PCE: el mercado ya da ~83% a otra suba de la Fed en enero",
+      "summary": "Dow +0,3%, S&P +0,1% y Nasdaq plano antes del PCE de noviembre (10:30 ARG). Consenso: núcleo 0,2% m/m y 3,4% i.a. (sube desde 3,3%), general 3,7%; PIB 3T 4,3%. El 10 años está ~5,02% y el S&P cortó 4 subas el martes (−0,4%).",
+      "why": "Es el catalizador Alto del día (C-033). Núcleo ≤0,2% habilita la 2ª unidad de QQQ (Moderado) si cierra >660; ≥0,4% frena entradas del Moderado y pega en GLD, que está a 1,5% de su stop.",
+      "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/",
+      "source": "Invezz",
       "assets": [
         "QQQ",
         "SPY",
-        "PENG"
+        "GLD",
+        "BIL"
       ]
     },
     {
-      "title": "Riesgo país 791, mínimo desde noviembre: el Gobierno usará parte del swap con China para pagar en enero",
-      "summary": "El riesgo país bajó 14 puntos a 791 el lunes y los bonos subieron tras confirmarse que parte del swap con China irá al pago de USD ~4.400M del 9/1. YPF +3,2% en Nueva York. CCL 1.762 (+0,65%), MEP 1.673, oficial 1.655.",
-      "why": "Refuerza el escenario 'pago normal' (80%) de C-038 y el pilar riesgo país de YPF (Agresivo, +7,6%). Para ARGT (Moderado) ya se cumple 'riesgo país <900'; con el Brent ~91, la revisión del 24/12 puede programar la entrada si se sostiene al cierre del 23/12.",
-      "url": "https://www.diariouno.com.ar/economia/el-riesgo-pais-cayo-791-puntos-y-los-bonos-subieron-anuncios-del-gobierno-n1628131",
-      "source": "Diario Uno",
-      "assets": [
-        "YPF",
-        "ARGT",
-        "GGAL"
-      ]
-    },
-    {
-      "title": "Oro en baja con dólar firme y una Fed que sube: GLD queda a 1,2% de su stop",
-      "summary": "GLD cayó casi 1% el lunes por el dólar firme y la chance de una suba de la Fed en enero; esta mañana el oro spot cede otro 0,8% a ~USD 3.593 con el 10 años en 5,01%. El PCE de mañana es la próxima prueba para las tasas reales.",
-      "why": "El trailing 8% de GLD (Conservador) está en 324,67 y la indicación de Alpaca es 328,75: una caída de ~1,2% lo ejecuta. IAG (Agresivo, invalida con oro <3.400) también sigue al oro. Es una alerta, no una acción: el stop está para eso.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH",
-      "source": "Stocktwits",
+      "title": "Oro cerca del mínimo de 15 meses y el Brent corta 5 subas tras señal de desescalada con Irán",
+      "summary": "El oro spot está ~3.604 (+0,1%) después de 3 bajas, presionado por tasas altas y ventas reportadas de bancos centrales. El Brent cae >3% a ~91 después de que Trump dijera que no planea más ataques inmediatos a Irán.",
+      "why": "GLD (Conservador) tiene el stop a −1,5% y el pilar 'compras de bancos centrales' recibe su primer dato en contra. IAG sigue lejos de su invalidador (oro <3.400). YPF conserva 'Brent >85' pero pierde parte de la prima de guerra (C-047).",
+      "url": "https://www.pantheregroup.com/2026/12/23/gold-holds-steady-as-oil-prices-snap-five-day-rally/",
+      "source": "Panthere Group",
       "assets": [
         "GLD",
-        "IAG"
+        "IAG",
+        "YPF"
+      ]
+    },
+    {
+      "title": "S&P baja la calificación de Nvidia a AA- y la ley de chips espera la firma de Trump",
+      "summary": "S&P Global bajó a Nvidia un escalón (AA-, perspectiva negativa) por debilidades de control interno e investigaciones por exportaciones. La ley de controles de chips, aprobada por el Congreso, espera la firma de Trump, que expresó reservas por su impacto en el mercado.",
+      "why": "Nvidia es la mayor posición de QQQ (Moderado, trailing a −10,4%). Si Trump demora la firma, el escenario de 'demora' (20%) de C-046 daría un rebote parcial; con firma, presión sobre semis.",
+      "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
+      "source": "MarketScreener",
+      "assets": [
+        "QQQ",
+        "SPY"
       ]
     }
   ],
@@ -282,7 +283,7 @@
       "event": "EE.UU.-Irán: escalada en el Golfo y prima de riesgo en el petróleo (Brent 93,90, +3,6%)",
       "impact": "Medio",
       "assets": "YPF, ARGT, GLD, IAG",
-      "scenario": "Tensión contenida, Brent 88-95 60%",
+      "scenario": "Tensión contenida, Brent 88-95 60%. 23/12: Brent −3% a ~91 tras decir Trump que no planea más ataques inmediatos.",
       "scenarios": [
         {
           "label": "Contenida (neutro)",
@@ -310,7 +311,7 @@
       "event": "Ley de controles de exportación de chips (Senado 20/12, Cámara 21/12): pasa a la firma de Trump",
       "impact": "Medio",
       "assets": "QQQ, SPY, PENG",
-      "scenario": "Se firma sin cambios 75%. 22/12: aprobada 331-0, falta la firma; China advierte represalias. NVDA −4,6%, QQQ −1,3%.",
+      "scenario": "Se firma sin cambios 75%. Aprobada 331-0; Trump expresó reservas por el impacto en el mercado (demora 20%). S&P bajó a Nvidia a AA-.",
       "scenarios": [
         {
           "label": "Se firma (malo)",
@@ -338,7 +339,7 @@
       "event": "EE.UU.: PCE de noviembre, PIB 3T (3ª), durables y viviendas nuevas (consenso núcleo +0,2% m/m, general 0,0%)",
       "impact": "Alto",
       "assets": "Toda la cartera",
-      "scenario": "Núcleo ≤0,2% m/m (55%): suba de enero baja de ~80%, QQQ +0,5/+1,5%. Consenso 21/12: núcleo 0,2-0,26% m/m, 3,3% i.a.; general 3,7% i.a.",
+      "scenario": "Núcleo ≤0,2% m/m (55%): suba de enero baja de ~83%, QQQ +0,5/+1,5%. Consenso 23/12: núcleo 0,2% m/m y 3,4% i.a.; general 3,7%; PIB 3T 4,3%; desempleo 190k.",
       "scenarios": [
         {
           "label": "Núcleo ≤0,2% (bueno)",
@@ -552,17 +553,7 @@
       "status": "Próximo"
     }
   ],
-  "planned_orders": [
-    {
-      "date": "2026-12-23",
-      "asset": "RIVN",
-      "profile": "Agresivo",
-      "side": "Compra",
-      "type": "Limitada DAY",
-      "qty": 28,
-      "limit": 13.19
-    }
-  ],
+  "planned_orders": [],
   "watchlist": [
     {
       "asset": "MLYS",
@@ -666,7 +657,7 @@
           "met": true
         }
       ],
-      "note": "Cerró 13,12 (−5,3%) el 22/12, sobre 13,00 por 12 centavos → limitada DAY 28 a 13,19 programada para el 23/12 (sin perseguir >13,85). Invalida <10,28. P-040."
+      "note": "Orden ENVIADA 23/12 08:17 ARG: limitada DAY 28 a 13,19 (último 13,12 +0,5%). Si no entra, vence 18:00 y no se persigue. Invalida <10,28. P-040."
     },
     {
       "asset": "ARGT",
@@ -684,15 +675,15 @@
           "met": true
         },
         {
-          "text": "Riesgo país < 900 (791)",
+          "text": "Riesgo país < 900 (793 el 22/12)",
           "met": true
         },
         {
-          "text": "Brent > 85 al cierre del 23/12 (93,90 hoy)",
+          "text": "Brent > 85 al cierre del 23/12 (~91 a la mañana)",
           "met": false
         }
       ],
-      "note": "73,99 (22/12, +1,2%). Brent 93,90 por Irán; riesgo país de hoy sin verificar. Se confirma al cierre del 23/12 para la revisión del 24/12. P-039."
+      "note": "73,99 (22/12). Riesgo país 793 (+1%) y Brent ~91 (−3%, señal de desescalada): ambas condiciones en camino; decide la revisión del 24/12."
     },
     {
       "asset": "PENG",
@@ -1059,15 +1050,11 @@
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
   "sentiment": {
     "stocks": {
-      "value": 32,
+      "value": 40,
       "label": "Miedo",
-      "source": "CNN Fear & Greed (vía aktiencheck.de y Benzinga)",
-      "as_of": "2026-12-17",
+      "source": "CNN Fear & Greed (vía aktiencheck.de)",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-10-23",
-          "value": 16.69
-        },
         {
           "date": "2026-10-26",
           "value": 29.83
@@ -1183,6 +1170,10 @@
         {
           "date": "2026-12-17",
           "value": 32
+        },
+        {
+          "date": "2026-12-18",
+          "value": 40
         }
       ]
     },
@@ -1314,7 +1305,7 @@
         }
       ]
     },
-    "note": "Sin actualización de índices hoy (fuentes no accesibles). Ley de chips y Brent arriba: rueda de venta en tecnología; GLD es la posición más cerca de su stop (−1,5%)."
+    "note": "Acciones en Miedo (40, sube desde 24) y cripto en Miedo extremo (último dato 5): sin reentrada en cripto. El riesgo inmediato es GLD, a −1,5% de su stop si el PCE sale caliente."
   },
-  "news_date": "2026-12-22"
+  "news_date": "2026-12-23"
 }
