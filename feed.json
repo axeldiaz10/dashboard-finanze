@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T11:20:11Z",
-  "updated_by": "Pre-apertura 24/12",
+  "updated_at": "2026-12-24T21:44:15Z",
+  "updated_by": "Cierre 24/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,73 +34,73 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Tasa corta alta: Fed 4,00-4,25% y suba de enero en precio. 91,285 (−0,4% desde la entrada, plano hoy). Sin stop por regla."
+      "thesis": "Tasa corta alta: Fed 4,00-4,25% y suba de enero en precio. 91,33 (−0,4% desde la entrada, +0,05% hoy). Sin stop por regla."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+2,0% desde la entrada (734,48, +0,8%) con PCE núcleo 0,2% m/m y tregua con China extendida al 10/7/2027. Stop 682,01 a −7,1%."
+      "thesis": "+2,8% desde la entrada (740,08, +0,8% en la media rueda de Nochebuena). Stop 682,01 a −7,9%."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
       "conviction": "Media",
-      "thesis": "0,0% desde la entrada (331,31, +0,5% tras el PCE). Stop 324,67 a −2,0%: ALERTA. Oro ~3.600 con el 10 años ~5,03%. Con IAG suma exposición al oro."
+      "thesis": "+0,4% desde la entrada (332,43, +0,3%). Stop 324,67 a −2,3%: ALERTA, una baja de ~2,5% lo ejecuta (salida por regla). Con IAG suma exposición al oro."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "+3,5% desde la entrada (677,21, +1,2%). PCE frío, tregua extendida y NVDA +4,3%: condiciones de la 2ª unidad cumplidas, la decide la revisión del 24/12. Stop 599,81 a −11,4%."
+      "thesis": "+4,1% desde la entrada (680,77, +0,5%; nuevo máximo intradía 683,48). Condiciones de la 2ª unidad cumplidas: la decide la revisión semanal para el lunes 28/12. Stop 601,46 a −11,6%."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+12,8% desde la entrada (20,85, −0,3%) sin noticias. P-007 hoy acertaría (umbral 19,47). Stop 17,05 a −18,2%."
+      "thesis": "+12,4% desde la entrada (20,78, −0,3%) sin noticias. P-007 hoy acertaría (umbral 19,47). Stop 17,05 a −17,9%."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Media",
-      "thesis": "+8,5% desde la entrada (37,58, −2,9%) con Brent ~90,8 (−3%, desescalada con Irán). Riesgo país 792 y anuncio de Milei de US$120.000M para 2027. Stop 31,14 a −17,1%."
+      "thesis": "+9,1% desde la entrada (37,795, +0,6%). Brent ~88 (>85) y riesgo país <800. Pago de bonos 9/1. Stop 31,14 a −17,6%."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "+3,5% desde la entrada (137,605, −1,3%) sin noticias propias. Invalida <112 (a −18,6%). Stop 116,00 a −15,7%. P-024."
+      "thesis": "+1,8% desde la entrada (135,415, −1,6%). JPMorgan mantiene Compra con objetivo 185. Invalida <112 (a −17,3%). Stop 116,00 a −14,3%. P-024."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "+3,8% desde la entrada (150,675, −1,1%). Tregua extendida sin excepciones informadas al arancel 232. Invalida <136,70 (a −9,3%). Stop 124,40. P-025."
+      "thesis": "+3,1% desde la entrada (149,65, −0,7%). Sin excepciones informadas al arancel 232. Invalida <136,70 (a −8,7%). Stop 124,40. P-025."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "+0,6% desde la entrada (17,39, +2,2%) siguiendo al oro. Guía 2027 en enero. Invalida <15,50 (a −10,9%) u oro <3.400. Stop 14,04 (lo subió Alpaca)."
+      "thesis": "+1,1% desde la entrada (17,48, +0,5%) siguiendo al oro. Guía 2027 en enero. Invalida <15,50 (a −11,3%) u oro <3.400. Stop 14,18."
     },
     "RIVN": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Rivian",
       "conviction": "Baja",
-      "thesis": "Entrada ejecutada 23/12: 28 a 13,06; cerró 13,08 (+0,1%). Stop 10,66 (trailing 20%). Entregas 4T ~4/1. Invalida <10,28 o entregas <67k. P-040."
+      "thesis": "+0,6% desde la entrada (13,145, +0,5%). Entregas 4T ~4/1 (invalida <67k o cierre <10,28). Stop 10,66 a −18,9%. P-040."
     }
   },
-  "headline": "Media rueda (cierra 15:00 ARG) y sin datos: la revisión de hoy decide la 2ª de QQQ y 5 ARGT. Ojo con el Brent (87,8, tercera baja) cerca del umbral 85 de YPF/ARGT y con GLD a −2% de su stop. Confianza media.",
+  "headline": "Lunes 28/12 sin órdenes programadas: la revisión semanal decide la 2ª unidad de QQQ y 5 ARGT (condiciones cumplidas). Riesgos: GLD a −2,3% de su stop y la firma o veto de la ley de chips antes del 1/1. Confianza media.",
   "news": [
     {
       "title": "Trump: la ley de chips 'probablemente cause una guerra comercial a gran escala'; evalúa vetarla antes del 1/1",
@@ -226,7 +226,7 @@
       "event": "EE.UU.-Irán: escalada en el Golfo y prima de riesgo en el petróleo (Brent 93,90, +3,6%)",
       "impact": "Medio",
       "assets": "YPF, ARGT, GLD, IAG",
-      "scenario": "Contenida, Brent 88-95 60%. Brent liquidó 88,45 (−3,2%) el 23/12 y ~87,8 en Asia el 24/12: en el piso del rango, a ~3 USD del umbral 85 (escenario desescalada).",
+      "scenario": "Contenida, Brent 88-95 60%. ~87,8 el 24/12 (liquidación no verificada): en el piso del rango, >85. YPF +0,6%.",
       "scenarios": [
         {
           "label": "Contenida (neutro)",
@@ -254,7 +254,7 @@
       "event": "Ley de controles de exportación de chips (Senado 20/12, Cámara 21/12): pasa a la firma de Trump",
       "impact": "Medio",
       "assets": "QQQ, SPY, PENG",
-      "scenario": "Se firma sin cambios 60%. 24/12: Trump dijo que la ley \"probablemente cause una guerra comercial a gran escala\" y evalúa firmar o vetar antes del 1/1; China amenaza con tierras raras si se firma.",
+      "scenario": "Se firma sin cambios 60%. 24/12: Trump dijo que la ley \"probablemente cause una guerra comercial a gran escala\" y evalúa firmar o vetar antes del 1/1; China amenaza con tierras raras si se firma. 24/12 cierre: sigue sin firma (Trump: 'veremos'); NVDA +0,8%, QQQ +0,5%.",
       "scenarios": [
         {
           "label": "Se firma (malo)",
@@ -310,10 +310,10 @@
       "event": "Nochebuena: NYSE cierra 15:00 ARG; 25/12 mercado cerrado",
       "impact": "Bajo",
       "assets": "Acciones y ETFs",
-      "scenario": "Volumen bajo. Confirmado (Alpaca): 11:30-15:00 ARG; 25/12 cerrado, vuelve el 28/12. Sin datos macro (desempleo salió el 23/12: 181k).",
+      "scenario": "Resultado: media rueda tranquila (cierre 15:00 ARG) con sesgo alcista: SPY +0,8%, QQQ +0,5%, IWM +0,5%, GLD +0,3%. Anticipamos bien (Sí). Vuelve el lunes 28/12.",
       "scenarios": [],
       "plan": "Las limitadas DAY del 24/12 vencen a las 15:00. La revisión del 25/12 se hace sin mercado (o se adelanta).",
-      "status": "Próximo"
+      "status": "Resuelto"
     },
     {
       "id": "C-037",
@@ -522,7 +522,7 @@
           "met": true
         }
       ],
-      "note": "13,54 (23/12, +3,1%), lejos de 15,50: gatillo no cumplido. Se reevalúa en la revisión del 24/12. Invalida <11. P-031."
+      "note": "13,18 (24/12, −2,7%), lejos de 15,50: gatillo no cumplido. Invalida <11. P-031."
     },
     {
       "asset": "KMX",
@@ -552,7 +552,7 @@
           "met": false
         }
       ],
-      "note": "59,76 (23/12, +1,2%), 3,9% sobre la zona 56-57,50: sin retroceso. No se persigue. Invalida <52. P-033."
+      "note": "60,67 (24/12, +1,5%), 5,5% sobre la zona 56-57,50: sin retroceso. No se persigue. Invalida <52. P-033."
     },
     {
       "asset": "COGT",
@@ -578,7 +578,7 @@
           "met": true
         }
       ],
-      "note": "26,665 (23/12, +1,0%), a 1,3% de 27,00; volumen bajo. Sin fecha nueva de PDUFA (C-037). Invalida <22. P-032."
+      "note": "26,70 (24/12, +0,1%), a 1,1% de 27,00; volumen muy bajo (media rueda). Sin fecha nueva de PDUFA (C-037). Invalida <22. P-032."
     },
     {
       "asset": "RIVN",
@@ -600,7 +600,7 @@
           "met": true
         }
       ],
-      "note": "Entrada EJECUTADA 23/12: 28 a 13,06 prom.; cerró 13,08. Ya es posición (trailing 20%, stop 10,66). Sale de la lista en la revisión."
+      "note": "Entrada EJECUTADA 23/12: 28 a 13,06 prom.; cerró 13,145 el 24/12. Ya es posición (trailing 20%, stop 10,66). Sale de la lista en la revisión."
     },
     {
       "asset": "ARGT",
@@ -626,7 +626,7 @@
           "met": true
         }
       ],
-      "note": "73,41 (23/12, −0,8%). Las 3 condiciones se cumplen (Brent liquidó 88,45, con margen menor). La revisión del 24/12 decide 5 ARGT; si el Brent pierde 85 antes de enviarla, no entra. Una sola entrada del factor Argentina por semana."
+      "note": "73,93 (24/12, +0,7%). Las 3 condiciones siguen (Brent ~88, riesgo país <800). Al cierre del 24/12 no hay orden programada: la decide la revisión semanal para el lunes 28/12. Una sola entrada del factor Argentina por semana."
     },
     {
       "asset": "PENG",
@@ -652,7 +652,7 @@
           "met": false
         }
       ],
-      "note": "40,49 (23/12, +3,1%) con el rebote de chips. No se entra antes del balance del 5/1. Invalida <36. P-037. P-019 falló (vencía hoy)."
+      "note": "39,84 (24/12, −1,6%). No se entra antes del balance del 5/1. Invalida <36. P-037."
     },
     {
       "asset": "GGAL",
@@ -682,7 +682,7 @@
           "met": false
         }
       ],
-      "note": "32,075 (23/12, −1,4%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
+      "note": "31,945 (24/12, −0,4%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
     }
   ],
   "predictions": {
@@ -868,15 +868,6 @@
         "probability": 0.4
       },
       {
-        "id": "P-028",
-        "asset": "MU",
-        "direction": "Sube",
-        "entry": 756.7,
-        "target": 820,
-        "due": "2026-12-24",
-        "probability": 0.4
-      },
-      {
         "id": "P-030",
         "asset": "KMX",
         "direction": "Sube",
@@ -976,9 +967,9 @@
         "probability": 0.35
       }
     ],
-    "closed": 8,
+    "closed": 9,
     "hits": 4,
-    "brier": 0.267
+    "brier": 0.255
   },
   "phase1": "Fase 1 (simulada en planilla, 17 al 24/11): cartera -3,31% · S&P 500 -2,39% · BTC -8,04%",
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
@@ -1239,7 +1230,7 @@
         }
       ]
     },
-    "note": "Acciones en Miedo (43, 21/12; a 2 puntos de Neutral) y cripto en Miedo extremo (10) pese al rebote de BTC: sin reentrada cripto. El miedo no es extremo: no cambia stops; GLD sigue a −2% del suyo."
+    "note": "Sin actualizar hoy (fuentes no accesibles desde la tarea): último dato acciones Miedo (43, 21/12) y cripto Miedo extremo (10, 23/12). No cambia stops; GLD sigue a −2,3% del suyo."
   },
   "news_date": "2026-12-24"
 }
