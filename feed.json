@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T21:44:15Z",
-  "updated_by": "Cierre 24/12",
+  "updated_at": "2026-12-25T11:40:00Z",
+  "updated_by": "Pre-apertura 25/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -100,57 +100,43 @@
       "thesis": "+0,6% desde la entrada (13,145, +0,5%). Entregas 4T ~4/1 (invalida <67k o cierre <10,28). Stop 10,66 a −18,9%. P-040."
     }
   },
-  "headline": "Lunes 28/12 sin órdenes programadas: la revisión semanal decide la 2ª unidad de QQQ y 5 ARGT (condiciones cumplidas). Riesgos: GLD a −2,3% de su stop y la firma o veto de la ley de chips antes del 1/1. Confianza media.",
+  "headline": "Navidad: mercado de EE.UU. cerrado, vuelve el lunes 28/12 sin órdenes programadas. Lo que mira la cartera: firma o veto de la ley de chips antes del 1/1 (QQQ) y Brent en 88, piso del rango que sostiene a YPF.",
   "news": [
     {
-      "title": "Trump: la ley de chips 'probablemente cause una guerra comercial a gran escala'; evalúa vetarla antes del 1/1",
-      "summary": "Trump dijo al WSJ que solo habría que proteger Blackwell y los chips de elite futuros. La ley (aprobada 331-0) sigue sin firma y vence el plazo el 1/1. China avisó que respondería, posiblemente con tierras raras, si se firma. Mientras, la tregua comercial se extendió al 10/7/2027.",
-      "why": "Es el riesgo que queda para QQQ (Moderado, la 2ª unidad se decide hoy) y para PENG (candidata). Un veto o demora es bueno para semis; una firma con represalia china pegaría en QQQ −1/−2% (C-046).",
-      "url": "https://thewallstreetrepublic.substack.com/p/a-trade-truce-extension-and-trumps",
-      "source": "The Wall Street Republic",
+      "title": "Trump, sin definir la ley de chips: plazo hasta el 1/1 y China amenaza con tierras raras",
+      "summary": "El Congreso aprobó por unanimidad controles más duros a la exportación de chips de IA a China. Trump tiene hasta el 1/1 para firmar o vetar ('We'll see') y, según el WSJ, cree que daña a la industria. China evalúa restringir o prohibir exportaciones de tierras raras si se promulga.",
+      "why": "Es el riesgo de corto plazo más grande para QQQ y SPY (semis). El 24/12 el SOX cayó 0,9% con el S&P en suba. Condiciona la 2ª unidad de QQQ del Moderado.",
+      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+      "source": "Reuters vía The Korea Times",
       "assets": [
         "QQQ",
-        "SPY",
-        "PENG"
+        "SPY"
       ]
     },
     {
-      "title": "El Brent liquidó 88,45 (−3,2%) y sigue cayendo a ~87,8: se desarma la prima de Irán",
-      "summary": "Tercera baja seguida desde 93,90 después de que Trump dijera que no planea más ataques a Irán, pese a nuevas explosiones en tanqueros en Ormuz. WTI 81,29. Asia sube con la tregua (Nikkei +0,7%, Taiex +2,1%).",
-      "why": "El pilar 'Brent >85' de YPF y una de las condiciones de ARGT quedan con ~3 USD de margen. Dos cierres <85 activan la alerta del pilar petróleo y frenan ARGT (C-047).",
-      "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-      "source": "AP (KSAT)",
+      "title": "Rally de Papá Noel: S&P 500 +0,7% y Dow +0,9% en la media rueda, con la tregua con China al 10/7/2027",
+      "summary": "Todos los sectores del S&P 500 cerraron en suba el 24/12 (S&P 7.430,93; Dow 50.539). Ayudó la extensión de seis meses de la tregua comercial entre EE.UU. y China. El 10 años sigue arriba del 5% (5,03%).",
+      "why": "SPY y QQQ quedan cerca de sus máximos (stops a −7,9% y −11,6%). Con tasas arriba del 5%, la suba se apoya en el comercio, no en la Fed.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+      "source": "The Motley Fool",
+      "assets": [
+        "SPY",
+        "QQQ"
+      ]
+    },
+    {
+      "title": "El petróleo se desinfla tras descartar Trump más ataques inmediatos a Irán: Brent 88,22",
+      "summary": "El Brent perdió la prima de la escalada en el Golfo y cerró el 24/12 en 88,22 (WTI 80,93), desde 93,90 el 22/12, después de que Trump dijera que no planea acciones militares inmediatas contra Irán.",
+      "why": "Está en el piso del escenario 'contenida' (88-95) y a 3,7% del umbral 85 del pilar petróleo de YPF (2 cierres <85 = alerta). También es condición para la entrada en ARGT.",
+      "url": "https://www.khaleejtimes.com/business/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran",
+      "source": "Khaleej Times",
       "assets": [
         "YPF",
         "ARGT"
       ]
-    },
-    {
-      "title": "Riesgo país 792 y Merval −0,9%: el 'muro' de US$120.000M de Milei no movió al mercado",
-      "summary": "El riesgo país cerró en 792 (−1), con una baja de casi 20% en diciembre; el Merval cortó 4 subas (95.069). El blue subió a $1.705 y el oficial quedó en $1.655. YPF −2,9% en Nueva York.",
-      "why": "El factor Argentina sigue firme antes del pago del 9/1 (C-038): se cumple la condición 'riesgo país <900' de ARGT y la tesis de YPF no está en riesgo por este lado.",
-      "url": "https://elargentino.com.ar/economia/23/12/2026/el-muro-de-milei-no-movio-al-mercado-el-riesgo-pais-cerro-en-792-puntos/",
-      "source": "El Argentino",
-      "assets": [
-        "YPF",
-        "ARGT",
-        "GGAL"
-      ]
     }
   ],
   "catalysts": [
-    {
-      "id": "C-032",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "event": "Triple vencimiento, rebalanceo del S&P y reconstitución del Nasdaq 100 (entra Anthropic)",
-      "impact": "Bajo",
-      "assets": "SPY, QQQ",
-      "scenario": "Resultado: ruido positivo (SPY +1,1%, QQQ +1,5%) sin rueda extrema. Anticipamos bien (Sí).",
-      "scenarios": [],
-      "plan": "No hacer nada; sin limitadas DAY nuevas de ETFs ese día.",
-      "status": "Resuelto"
-    },
     {
       "id": "C-036",
       "date": "2026-12-21",
@@ -226,7 +212,7 @@
       "event": "EE.UU.-Irán: escalada en el Golfo y prima de riesgo en el petróleo (Brent 93,90, +3,6%)",
       "impact": "Medio",
       "assets": "YPF, ARGT, GLD, IAG",
-      "scenario": "Contenida, Brent 88-95 60%. ~87,8 el 24/12 (liquidación no verificada): en el piso del rango, >85. YPF +0,6%.",
+      "scenario": "Contenida, Brent 88-95 60%. Brent 88,22 al cierre del 24/12 (Fed Up Report): piso del rango, a 3,7% de 85. Un cierre <88 saca al Brent de 'contenida'.",
       "scenarios": [
         {
           "label": "Contenida (neutro)",
@@ -254,7 +240,7 @@
       "event": "Ley de controles de exportación de chips (Senado 20/12, Cámara 21/12): pasa a la firma de Trump",
       "impact": "Medio",
       "assets": "QQQ, SPY, PENG",
-      "scenario": "Se firma sin cambios 60%. 24/12: Trump dijo que la ley \"probablemente cause una guerra comercial a gran escala\" y evalúa firmar o vetar antes del 1/1; China amenaza con tierras raras si se firma. 24/12 cierre: sigue sin firma (Trump: 'veremos'); NVDA +0,8%, QQQ +0,5%.",
+      "scenario": "Se firma sin cambios 60%. Plazo 1/1: si Trump no actúa es ley sin firma; el Senado hará sesiones breves para impedir el veto de bolsillo. Trump: 'We'll see'; China amenaza con tierras raras. 24/12: SOX −0,9%.",
       "scenarios": [
         {
           "label": "Se firma (malo)",
@@ -975,15 +961,11 @@
   "sheet_url": "https://claude.ai/artifact/DjPVMjNTKErWTQST8ZnNJY",
   "sentiment": {
     "stocks": {
-      "value": 43,
+      "value": 44,
       "label": "Miedo",
-      "source": "CNN Fear & Greed (vía aktiencheck.de, corregido)",
-      "as_of": "2026-12-21",
+      "source": "CNN Fear & Greed (vía Benzinga)",
+      "as_of": "2026-12-22",
       "history": [
-        {
-          "date": "2026-10-27",
-          "value": 32.89
-        },
         {
           "date": "2026-10-28",
           "value": 34.4
@@ -1099,6 +1081,10 @@
         {
           "date": "2026-12-21",
           "value": 43
+        },
+        {
+          "date": "2026-12-22",
+          "value": 44
         }
       ]
     },
@@ -1230,7 +1216,7 @@
         }
       ]
     },
-    "note": "Sin actualizar hoy (fuentes no accesibles desde la tarea): último dato acciones Miedo (43, 21/12) y cripto Miedo extremo (10, 23/12). No cambia stops; GLD sigue a −2,3% del suyo."
+    "note": "Acciones en Miedo (44, último dato 22/12) pese a los máximos del S&P; cripto en Miedo extremo (10, 23/12; sin dato nuevo). No cambia stops; GLD sigue a −2,3% del suyo."
   },
-  "news_date": "2026-12-24"
+  "news_date": "2026-12-25"
 }
