@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T21:47:29Z",
-  "updated_by": "Cierre 25/12",
+  "updated_at": "2026-12-25T22:29:04Z",
+  "updated_by": "Revisión semanal 25/12",
   "start": {
     "date": "2026-11-24",
     "capital": 10000,
@@ -34,73 +34,80 @@
       "market": "Letras EE.UU.",
       "name": "Letras del Tesoro 1-3 meses",
       "conviction": "Alta",
-      "thesis": "Tasa corta alta: Fed 4,00-4,25% y suba de enero en precio. 91,33 (−0,4% desde la entrada, +0,05% hoy). Sin stop por regla."
+      "thesis": "Tasa corta alta (Fed 4,00-4,25%, ~83% de suba el 27/1). 91,33: −0,3% en la semana, −0,4% desde la entrada (distribución sin acreditar). Sin stop por regla. En camino."
     },
     "SPY": {
       "profile": "Conservador",
       "market": "EE.UU.",
       "name": "S&P 500",
       "conviction": "Media",
-      "thesis": "+2,8% desde la entrada (740,08, +0,8% en la media rueda de Nochebuena). Stop 682,01 a −7,9%."
+      "thesis": "En camino: +1,8% en la semana y +2,8% desde la entrada (740,08), a 0,2% del máximo. Tasas ~5% en riesgo. Stop 682,01 a −7,9%."
     },
     "GLD": {
       "profile": "Conservador",
       "market": "Commodities",
       "name": "Oro",
-      "conviction": "Media",
-      "thesis": "+0,4% desde la entrada (332,43, +0,3%). Stop 324,67 a −2,3%: ALERTA, una baja de ~2,5% lo ejecuta (salida por regla). Con IAG suma exposición al oro."
+      "conviction": "Baja",
+      "thesis": "En riesgo (convicción baja a Baja): oro ~3.600 cerca del mínimo de 15 meses, tasas reales en alza. +0,4% desde la entrada. Stop 324,67 a −2,3%: si salta, es la salida por regla."
     },
     "QQQ": {
       "profile": "Moderado",
       "market": "EE.UU.",
       "name": "Nasdaq 100",
       "conviction": "Media",
-      "thesis": "+4,1% desde la entrada (680,77, +0,5%; nuevo máximo intradía 683,48). Condiciones de la 2ª unidad cumplidas: la decide la revisión semanal para el lunes 28/12. Stop 601,46 a −11,6%."
+      "thesis": "En camino: +4,1% desde la entrada (680,77). 2ª unidad programada para el lunes 28/12 (limitada DAY 684,17). Riesgos: minutas 30/12 y ley de chips (1/1). Stop 601,46."
     },
     "XERS": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Xeris Biopharma",
       "conviction": "Media",
-      "thesis": "+12,4% desde la entrada (20,78, −0,3%) sin noticias. P-007 hoy acertaría (umbral 19,47). Stop 17,05 a −17,9%."
+      "thesis": "En camino: +12,4% desde la entrada (20,78), consolida cerca del máximo sin noticias. P-007 hoy acertaría. Stop 17,05."
     },
     "YPF": {
       "profile": "Agresivo",
       "market": "EE.UU. / ADR argentino",
       "name": "YPF (ADR)",
       "conviction": "Media",
-      "thesis": "+9,1% desde la entrada (37,795, +0,6%). Brent ~88 (>85) y riesgo país <800. Pago de bonos 9/1. Stop 31,14 a −17,6%."
+      "thesis": "En camino: +4,6% en la semana, +9,1% desde la entrada (37,795). Riesgo país ~790; Brent 88 (pilar en riesgo). Pago 9/1. Stop 31,14."
     },
     "AVAV": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "AeroVironment",
       "conviction": "Media",
-      "thesis": "+1,8% desde la entrada (135,415, −1,6%). JPMorgan mantiene Compra con objetivo 185. Invalida <112 (a −17,3%). Stop 116,00 a −14,3%. P-024."
+      "thesis": "En camino: −1,4% en la semana, +1,8% desde la entrada (135,415). JPMorgan objetivo 185. Invalida <112. Stop 116,00."
     },
     "FSLR": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "First Solar",
       "conviction": "Baja",
-      "thesis": "+3,1% desde la entrada (149,65, −0,7%). Sin excepciones informadas al arancel 232. Invalida <136,70 (a −8,7%). Stop 124,40. P-025."
+      "thesis": "En camino (situación especial): +3,1% desde la entrada (149,65). Arancel 232 intacto. Invalida <136,70 (a −8,7%). Stop 124,40."
     },
     "IAG": {
       "profile": "Agresivo",
       "market": "Commodities",
       "name": "IAMGOLD",
       "conviction": "Baja",
-      "thesis": "+1,1% desde la entrada (17,48, +0,5%) siguiendo al oro. Guía 2027 en enero. Invalida <15,50 (a −11,3%) u oro <3.400. Stop 14,18."
+      "thesis": "En riesgo por el oro (~3.600, invalida <3.400) pero con fuerza relativa: +2,5% en la semana, +1,1% desde la entrada. Guía 2027 en enero. Stop 14,18."
     },
     "RIVN": {
       "profile": "Agresivo",
       "market": "EE.UU.",
       "name": "Rivian",
       "conviction": "Baja",
-      "thesis": "+0,6% desde la entrada (13,145, +0,5%). Entregas 4T ~4/1 (invalida <67k o cierre <10,28). Stop 10,66 a −18,9%. P-040."
+      "thesis": "En camino: sostiene >13,00 tres cierres; +0,6% desde la entrada (13,145). Entregas 4T ~4/1 (invalida <67k o cierre <10,28). Stop 10,66."
+    },
+    "ARGT": {
+      "profile": "Moderado",
+      "market": "Argentina",
+      "name": "Global X MSCI Argentina (ETF)",
+      "conviction": "Media",
+      "thesis": "Orden pendiente: 5 a 74,30 (limitada DAY lunes 28/12). Riesgo país ~790 y Brent 88 (>85). No se envía si Brent <85 o riesgo país >900. P-039."
     }
   },
-  "headline": "Feriado sin cambios: equity 9.871 (−1,3% desde el inicio vs S&P +2,9%). Lunes 28/12 sin órdenes programadas; manda la firma o veto de la ley de chips (plazo 1/1, Trump inclinado al veto) para QQQ, y el Brent en 88 para YPF.",
+  "headline": "Semana +0,5% (S&P +1,8%, BTC +9,6%); desde el inicio −1,3% vs S&P +2,9%. Lunes: el Moderado entra con la 2ª unidad de QQQ y 5 ARGT; el Agresivo sin liquidez para nuevas entradas.",
   "news": [
     {
       "title": "Trump, sin definir la ley de chips: plazo hasta el 1/1 y China amenaza con tierras raras",
@@ -240,7 +247,7 @@
       "event": "Ley de controles de exportación de chips (Senado 20/12, Cámara 21/12): pasa a la firma de Trump",
       "impact": "Medio",
       "assets": "QQQ, SPY, PENG",
-      "scenario": "Se firma sin cambios 60%. Plazo 1/1: si Trump no actúa es ley sin firma; el Senado hará sesiones breves para impedir el veto de bolsillo. Trump: 'We'll see'; China amenaza con tierras raras. 24/12: SOX −0,9%.",
+      "scenario": "Trump dijo el 23/12 que se inclina por vetarla (riesgo de 'guerra comercial'); plazo 1/1 a las 23:59. Probabilidades propias, confianza baja: firma 60%, demora 30%, veto 10%.",
       "scenarios": [
         {
           "label": "Se firma (malo)",
@@ -258,7 +265,7 @@
           "tone": "bueno"
         }
       ],
-      "plan": "No hacer nada: QQQ con trailing 12% (stop 599,81). La 2ª unidad del 24/12 exige además QQQ >660 al cierre del 23/12 y sin represalia china (tierras raras/tregua).",
+      "plan": "No hacer nada con QQQ (trailing 12%). La 2ª unidad (limitada DAY 684,17 del lunes) no se envía si Trump firma el fin de semana y los futuros del Nasdaq 100 caen >2%. PENG sin entrada antes del 5/1.",
       "status": "Próximo"
     },
     {
@@ -354,7 +361,7 @@
           "tone": "bueno"
         }
       ],
-      "plan": "No hacer nada antes. Si son halcón y QQQ cae >2% el 30/12: no se programa la 2ª unidad de QQQ esa semana. Stops sin cambios. P-035.",
+      "plan": "No hacer nada antes. La 2ª unidad de QQQ entra el lunes (antes de las minutas) solo como 2ª parte de la entrada escalonada (USD ~684). Si las minutas son halcón y QQQ cae >2% el 30/12: ninguna compra nueva del Moderado esa semana. Stops sin cambios. P-035.",
       "status": "Próximo"
     },
     {
@@ -482,14 +489,33 @@
       "status": "Resuelto"
     }
   ],
-  "planned_orders": [],
+  "planned_orders": [
+    {
+      "date": "2026-12-28",
+      "asset": "QQQ",
+      "profile": "Moderado",
+      "side": "Compra",
+      "type": "Limitada DAY",
+      "qty": 1,
+      "limit": 684.17
+    },
+    {
+      "date": "2026-12-28",
+      "asset": "ARGT",
+      "profile": "Moderado",
+      "side": "Compra",
+      "type": "Limitada DAY",
+      "qty": 5,
+      "limit": 74.3
+    }
+  ],
   "watchlist": [
     {
       "asset": "MLYS",
       "name": "Mineralys Therapeutics",
       "trigger": "Aprobación amplia de la FDA y cierre del día siguiente (22/12) >15,50 con volumen ≥2x",
-      "status": "Observando",
-      "state": "esperando",
+      "status": "Descartada",
+      "state": "descartada",
       "levels": {
         "trigger": 15.5,
         "target": 18.0
@@ -508,7 +534,7 @@
           "met": true
         }
       ],
-      "note": "13,18 (24/12, −2,7%), lejos de 15,50: gatillo no cumplido. Invalida <11. P-031."
+      "note": "Descartada en la revisión 25/12: el gatillo era del día siguiente a la aprobación (22/12) y no se cumplió (13,13 <15,50; 13,18 el 24/12). Sale de la lista la semana próxima."
     },
     {
       "asset": "KMX",
@@ -567,31 +593,9 @@
       "note": "26,70 (24/12, +0,1%), a 1,1% de 27,00; volumen muy bajo (media rueda). Sin fecha nueva de PDUFA (C-037). Invalida <22. P-032."
     },
     {
-      "asset": "RIVN",
-      "name": "Rivian",
-      "trigger": "Cierre >13,00 con volumen ≥1,5x (entregas 4T ~4/1)",
-      "status": "Observando",
-      "state": "activado",
-      "levels": {
-        "trigger": 13.0,
-        "target": 15.5
-      },
-      "conditions": [
-        {
-          "text": "Cierre > 13,00",
-          "met": true
-        },
-        {
-          "text": "con volumen ≥1,5x",
-          "met": true
-        }
-      ],
-      "note": "Entrada EJECUTADA 23/12: 28 a 13,06 prom.; cerró 13,145 el 24/12. Ya es posición (trailing 20%, stop 10,66). Sale de la lista en la revisión."
-    },
-    {
       "asset": "ARGT",
       "name": "Argentina (ETF, Moderado)",
-      "trigger": "Revisión 24/12: riesgo país <900 y Brent >85 al cierre del 23/12 → limitada DAY 5 (~USD 360)",
+      "trigger": "Riesgo país <900 y Brent >85 → limitada DAY 5 a 74,30 el lunes 28/12",
       "status": "Observando",
       "state": "activado",
       "levels": {
@@ -604,15 +608,15 @@
           "met": true
         },
         {
-          "text": "Riesgo país < 900 (792 el 23/12)",
+          "text": "Riesgo país < 900 (~790)",
           "met": true
         },
         {
-          "text": "Brent > 85 al cierre del 23/12 (88,45)",
+          "text": "Brent > 85 (88,22 el 24/12)",
           "met": true
         }
       ],
-      "note": "73,93 (24/12, +0,7%). Las 3 condiciones siguen (Brent ~88, riesgo país <800). Al cierre del 24/12 no hay orden programada: la decide la revisión semanal para el lunes 28/12. Una sola entrada del factor Argentina por semana."
+      "note": "Orden programada para el lunes 28/12 (5 a 74,30, ~USD 372, Moderado). No se envía si antes de la apertura el Brent está <85 o el riesgo país >900."
     },
     {
       "asset": "PENG",
@@ -668,7 +672,7 @@
           "met": false
         }
       ],
-      "note": "31,945 (24/12, −0,4%). Sin entrada antes del pago del 9/1; no se persigue. Invalida <27,80. P-038."
+      "note": "Esta semana no: entra ARGT (una sola entrada del factor Argentina por semana). Se reevalúa después del pago del 9/1."
     }
   ],
   "predictions": {
@@ -951,6 +955,15 @@
         "target": 15.5,
         "due": "2027-02-26",
         "probability": 0.35
+      },
+      {
+        "id": "P-041",
+        "asset": "QQQ",
+        "direction": "Sube",
+        "entry": 680.77,
+        "target": 715,
+        "due": "2027-02-26",
+        "probability": 0.45
       }
     ],
     "closed": 9,
